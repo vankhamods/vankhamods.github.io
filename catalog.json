@@ -1128,8 +1128,8 @@
    "name": "Motion Capture (beta)",
    "process": "",
    "bridge": "MotionCapture.exe",
-   "version": "0.5.5",
-   "changelog": "Beta for testers: webcam body control as a virtual Xbox controller or keyboard + mouse. 0.5.5: normal walking in place now holds W (before only high knees did), live knee-lift readout + Half body warning on the left stick card, W A S D light up. 0.5.4: new left stick source 'Walk in place' (walk in place = forward, stand turned = turn, lean back = back; full body only) and a World of Warcraft profile. 0.5.3: fixed the freeze when recording a movement. 0.5.2: W A S D can each get their own recorded movement (click the key in the keyboard layout). 0.5.1: the window stays open and shows the reason when it cannot start.",
+   "version": "0.5.6",
+   "changelog": "Beta for testers: webcam body control as a virtual Xbox controller or keyboard + mouse. 0.5.6: walking in place works with normal small steps (no high knees needed, even after a shaky calibration), W stays held between slow steps, back (S) now needs a clear lean back. 0.5.5: normal walking in place now holds W (before only high knees did), live knee-lift readout + Half body warning on the left stick card, W A S D light up. 0.5.4: new left stick source 'Walk in place' (walk in place = forward, stand turned = turn, lean back = back; full body only) and a World of Warcraft profile. 0.5.3: fixed the freeze when recording a movement. 0.5.2: W A S D can each get their own recorded movement (click the key in the keyboard layout). 0.5.1: the window stays open and shows the reason when it cannot start.",
    "after_install": "Click Start to open it.",
    "howto": [
     "Webcam body control: your movements press buttons on a virtual Xbox controller (or keyboard + mouse) in your game.",
@@ -1150,9 +1150,9 @@
     "service": "ViGEmBus",
     "file": "drivers/ViGEmBusSetup_x64.msi"
    },
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mocap-v0.5.5/mocap-0.5.5.zip",
-   "sha256": "091ed46b0c83a0bd554d05554e444d144e9f962165a3333442205f00e1b67142",
-   "size": 142811087,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mocap-v0.5.6/mocap-0.5.6.zip",
+   "sha256": "74e3c4d98e71b8eaae59377332cddc0105a5c233c8373253d48ee6f94fc98428",
+   "size": 142811459,
    "updated": "2026-11-29"
   }
  ]
