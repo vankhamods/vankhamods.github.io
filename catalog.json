@@ -1128,8 +1128,8 @@
    "name": "Motion Capture (beta)",
    "process": "",
    "bridge": "MotionCapture.exe",
-   "version": "0.5.1",
-   "changelog": "Beta for testers: webcam body control as a virtual Xbox controller or keyboard + mouse. 0.5.1: the window stays open and shows the reason when it cannot start.",
+   "version": "0.5.2",
+   "changelog": "Beta for testers: webcam body control as a virtual Xbox controller or keyboard + mouse. 0.5.2: W A S D can each get their own recorded movement (click the key in the keyboard layout). 0.5.1: the window stays open and shows the reason when it cannot start.",
    "after_install": "Click Start to open it.",
    "howto": [
     "Webcam body control: your movements press buttons on a virtual Xbox controller (or keyboard + mouse) in your game.",
@@ -1150,9 +1150,9 @@
     "service": "ViGEmBus",
     "file": "drivers/ViGEmBusSetup_x64.msi"
    },
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mocap-v0.5.1/mocap-0.5.1.zip",
-   "sha256": "ecb7c426837283bf6b5b9f577ffc41d7a39bea08611c302f60c99aecc591f1fe",
-   "size": 142807657,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mocap-v0.5.2/mocap-0.5.2.zip",
+   "sha256": "a3d2d2253b0ebc04dd87466da9595b04510d926cf268faa1d618756a08c82671",
+   "size": 142806607,
    "updated": "2026-11-29"
   }
  ]
