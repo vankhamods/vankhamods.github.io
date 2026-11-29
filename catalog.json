@@ -1128,8 +1128,8 @@
    "name": "Motion Capture (beta)",
    "process": "",
    "bridge": "MotionCapture.exe",
-   "version": "0.5.3",
-   "changelog": "Beta for testers: webcam body control as a virtual Xbox controller or keyboard + mouse. 0.5.3: fixed the freeze when recording a movement. 0.5.2: W A S D can each get their own recorded movement (click the key in the keyboard layout). 0.5.1: the window stays open and shows the reason when it cannot start.",
+   "version": "0.5.4",
+   "changelog": "Beta for testers: webcam body control as a virtual Xbox controller or keyboard + mouse. 0.5.4: new left stick source 'Walk in place' (walk in place = forward, stand turned = turn, lean back = back; full body only) and a World of Warcraft profile. 0.5.3: fixed the freeze when recording a movement. 0.5.2: W A S D can each get their own recorded movement (click the key in the keyboard layout). 0.5.1: the window stays open and shows the reason when it cannot start.",
    "after_install": "Click Start to open it.",
    "howto": [
     "Webcam body control: your movements press buttons on a virtual Xbox controller (or keyboard + mouse) in your game.",
@@ -1150,9 +1150,9 @@
     "service": "ViGEmBus",
     "file": "drivers/ViGEmBusSetup_x64.msi"
    },
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mocap-v0.5.3/mocap-0.5.3.zip",
-   "sha256": "21e226fe4613a9f95e089d1a2979b78728de69a1954814323c4775c967ecd459",
-   "size": 142808709,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mocap-v0.5.4/mocap-0.5.4.zip",
+   "sha256": "3d9f88433d08fb6126ba86b7b7163f2e210aec6c2952064551712f0b4e8bbcf1",
+   "size": 142808510,
    "updated": "2026-11-29"
   }
  ]
