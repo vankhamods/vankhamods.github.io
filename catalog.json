@@ -115,15 +115,16 @@
      "id": "item",
      "name": "Item",
      "cat": "Help",
-     "desc": "Give an item by name",
+     "desc": "Give an item (search the full item list)",
      "template": "item:{item}:{qty}",
      "params": [
       {
        "k": "item",
        "label": "Item",
-       "type": "text",
+       "type": "list",
        "default": "Hunk of Meat",
-       "hint": "item name"
+       "hint": "item name",
+       "src": "items/dwno.json"
       },
       {
        "k": "qty",
@@ -560,15 +561,16 @@
      "id": "item",
      "name": "Item",
      "cat": "Help",
-     "desc": "Give an item: 'random' or an item name like Grilled fish",
+     "desc": "Give an item (search the full item list)",
      "template": "item:{item}:{qty}",
      "params": [
       {
        "k": "item",
        "label": "Item",
-       "type": "text",
+       "type": "list",
        "default": "random",
-       "hint": "random or an item name"
+       "hint": "random or an item name",
+       "src": "items/coral.json"
       },
       {
        "k": "qty",
