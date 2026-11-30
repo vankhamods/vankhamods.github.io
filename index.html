@@ -187,7 +187,7 @@
   <h2>One app. Every mod. No extra apps for your gifts.</h2>
   <p class="sub">The free VankhaMods Launcher installs the mods, keeps them updated and connects straight to your TikTok LIVE.</p>
   <div class="features">
-    <div class="feat spot"><div class="ic">📡</div><h3>Gift setup built in</h3><p>No extra apps to install or configure: link gifts to effects and connect your LIVE right from the launcher. Already using TikFinity? Its webhooks work too.</p></div>
+    <div class="feat spot"><div class="ic">📡</div><h3>Gift setup built in</h3><p>No extra apps to install or configure: link gifts to effects and connect your LIVE right from the launcher. Already use another stream tool? Its webhook actions work too.</p></div>
     <div class="feat spot"><div class="ic">🎁</div><h3>Gifts, follows, likes, shares</h3><p>Any gift, follow, share, like goal or chat command can trigger any effect. You decide what costs what.</p></div>
     <div class="feat spot"><div class="ic">🔔</div><h3>OBS alerts and sounds</h3><p>A ready-made browser-source overlay shows who triggered what and plays the sound you picked.</p></div>
     <div class="feat spot"><div class="ic">🎯</div><h3>Goal bars</h3><p>Progress bars for coins, likes, follows and shares, each with its own OBS overlay.</p></div>
@@ -281,8 +281,8 @@ fetch("catalog.json?t=" + Date.now()).then((r) => r.json()).then((cat) => {
       <h3>${esc(m.name)}</h3><div class="meta">v${esc(m.version)}${m.updated ? " · updated " + esc(m.updated) : ""}</div>
       <p class="meta">${esc(m.changelog || "")}</p>
       ${chips ? `<div class="chips">${chips}</div>` : ""}
-      ${m.port ? `<details><summary>TikFinity webhook URLs (optional)</summary>
-      <p class="meta">The launcher connects to your LIVE by itself. Using TikFinity instead? Actions → Webhook. <code>{nickname}</code> puts the sender's name in the popup.</p>
+      ${m.port ? `<details><summary>Advanced: webhook URLs (for other tools)</summary>
+      <p class="meta">The launcher connects to your LIVE by itself. Using another stream tool? Point its Webhook action at these URLs. <code>{nickname}</code> puts the sender's name in the popup.</p>
       <table>${m.effects.map(([e, d]) => { const u = base + e + "?name={nickname}";
         return `<tr><td><code>${esc(u)}</code><button class="copy" data-u="${esc(u)}">copy</button></td><td>${esc(d)}</td></tr>`; }).join("")}</table></details>` : ""}
       <details><summary>How to use</summary><ol class="howto">${m.howto.map((h) => `<li>${esc(h)}</li>`).join("")}</ol></details></div></section>`;

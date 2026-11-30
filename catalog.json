@@ -11,15 +11,15 @@
    ],
    "bridge": "DWNOGift.exe",
    "version": "1.4.0",
-   "changelog": "TikFinity webhook with the gift sender's name in every popup; gift spam is queued, nothing is lost.",
+   "changelog": "Webhook triggers with the gift sender's name in every popup; gift spam is queued, nothing is lost.",
    "port": 21301,
    "after_install": "Start the game once: the first start with BepInEx takes 1-3 minutes (black screen). That is normal.",
    "howto": [
     "Click Start in the launcher (it opens DWNOGift.exe and the game). Keep the black DWNOGift window open while you stream.",
     "Triggers tab: add TikTok gifts, follows, shares, likes or chat commands and pick the effect each one triggers. Then click the TikTok button at the top, type your username and Connect after you go LIVE. The launcher must stay open (it keeps running in the background while you are live).",
     "The first game start with BepInEx takes 1-3 minutes on a black screen. That is normal.",
-    "Prefer TikFinity? TikFinity > Actions > Webhook: http://127.0.0.1:21301/<effect>?name={nickname}",
-    "Or use TikFinity key presses: hotkeys live in BepInEx\\config\\DWNO_GiftMod.txt in the game folder.",
+    "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21301/<effect>?name={nickname}",
+    "Or key presses (any stream tool): hotkeys live in BepInEx\\config\\DWNO_GiftMod.txt in the game folder.",
     "Never put the same gift on a webhook AND a key press, or it fires twice.",
     "Windows Smart App Control or an antivirus may block BepInEx or the .exe files (they are not code-signed). Allow them."
    ],
@@ -423,8 +423,8 @@
    "howto": [
     "Click Start in the launcher (it opens CoralGift.exe and the game). Keep the black CoralGift window open while you stream.",
     "Triggers tab: add TikTok gifts, follows, shares, likes or chat commands and pick the effect each one triggers. Then click the TikTok button at the top, type your username and Connect after you go LIVE. The launcher must stay open (it keeps running in the background while you are live).",
-    "Prefer TikFinity? TikFinity > Actions > Webhook: http://127.0.0.1:21300/<effect>?name={nickname}",
-    "Or use TikFinity key presses: hotkeys live in CoralGift.txt next to CoralGift.exe (created on the first start).",
+    "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21300/<effect>?name={nickname}",
+    "Or key presses (any stream tool): hotkeys live in CoralGift.txt next to CoralGift.exe (created on the first start).",
     "Never put the same gift on a webhook AND a key press, or it fires twice.",
     "The 'faint' effect ends the in-game day (the game saves and takes a gold penalty). Use it only if you want that."
    ],
@@ -1128,7 +1128,7 @@
     "Click Start (opens CTRGift.exe and the port's launcher). Keep the black CTRGift window open while you stream.",
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then Connect your LIVE with the TikTok button. Test a few effects in a race before you go live.",
     "Effects only run during a race. Gifts in menus or the pause menu wait up to 90 s for a race, one per second.",
-    "Prefer TikFinity? TikFinity > Actions > Webhook: http://127.0.0.1:21302/<effect>?name={nickname}",
+    "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21302/<effect>?name={nickname}",
     "Key presses: CTRGift.ini next to CTRGift.exe (created on the first start). Keys only fire while the game window is focused. Never put one gift on a webhook AND a key press.",
     "\"unexpected code ... (different game build?)\" in the CTRGift window means a wrong region, game version or port version. Effects stay off and your game is not changed."
    ],
@@ -1393,7 +1393,7 @@
     "Click Install, then Start (opens BullyGift.exe and the game). Keep the black BullyGift window open while you stream.",
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then Connect your LIVE with the TikTok button.",
     "Effects run while you play (not in menus or cutscenes); the viewer's name shows as a banner.",
-    "Prefer TikFinity? TikFinity > Actions > Webhook: http://127.0.0.1:21304/<effect>?name={nickname}",
+    "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21304/<effect>?name={nickname}",
     "Bully says 'side-by-side configuration is incorrect'? Click Repair: the mod includes the missing Microsoft runtime.",
     "Key presses: BullyGift.txt next to BullyGift.exe (created on the first start). Never put one gift on a webhook AND a key press."
    ],
@@ -2057,11 +2057,11 @@
   "lynk": ""
  },
  "launcher": {
-  "version": "2.5.0",
-  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v2.5.0/VankhaMods-Launcher.exe",
+  "version": "2.5.1",
+  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v2.5.1/VankhaMods-Launcher.exe",
   "updated": "2026-11-30",
-  "sha256": "50ab1b6398e0e131b11ebd1b026fed93b0ba6e78b00a992f6c4fa329363bf429",
-  "size": 17544427,
+  "sha256": "ae75a841a4a3592bf6d17b314f968141fe35d00d40b855dfe15e99f2356f1dd8",
+  "size": 17547294,
   "min_version": "2.3.3"
  },
  "apps": [
