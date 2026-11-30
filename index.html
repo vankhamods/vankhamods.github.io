@@ -61,7 +61,8 @@
 <script>
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const img = (m) => `https://cdn.cloudflare.steamstatic.com/steam/apps/${encodeURIComponent(m.appid)}/header.jpg`;
+const img = (m) => m.appid ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${encodeURIComponent(m.appid)}/header.jpg`
+  : "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 215"><rect width="460" height="215" fill="#1d2230"/><text x="230" y="140" font-size="110" text-anchor="middle">${m.icon || "🎮"}</text></svg>`);   // not on Steam: icon card
 
 fetch("catalog.json?t=" + Date.now()).then((r) => r.json()).then((cat) => {
   const L = cat.links || {}, lv = cat.launcher;
