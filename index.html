@@ -144,6 +144,9 @@
   .mod .banner::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(23,23,36,0) 0%, var(--card) 100%) }
   .mod .body { padding:0 20px 20px; margin-top:-46px; position:relative }
   .mod h3 { font-size:1.6rem; margin:0 } .meta { color:var(--dim); font-size:.9rem }
+  .gpage { display:inline-block; margin-top:10px; padding:8px 14px; border-radius:12px; font-weight:600; font-size:.9rem; text-decoration:none; color:#fff;
+           background:linear-gradient(135deg, var(--c2), var(--c3)); box-shadow:0 6px 20px rgba(254,44,85,.3); transition:transform .15s, box-shadow .15s }
+  .gpage:hover { transform:translateY(-2px); box-shadow:0 10px 26px rgba(254,44,85,.45) }
   .chips { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 4px }
   .chip { background:var(--card2); border:1px solid var(--line); border-radius:12px; padding:8px 12px; font-size:.9rem }
   .chip::first-letter { text-transform:uppercase }
@@ -255,6 +258,8 @@ const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const img = (m) => m.art?.header ? m.art.header : m.appid ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${encodeURIComponent(m.appid)}/header.jpg`
   : "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 215"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123a3e"/><stop offset="1" stop-color="#3a1426"/></linearGradient></defs><rect width="460" height="215" fill="url(#g)"/><text x="230" y="140" font-size="104" text-anchor="middle">${m.icon || "🎮"}</text></svg>`);   // not on Steam: icon card
+// same slug as hub_pages.py: the game's own page at /<slug>/
+const gameSlug = (m) => m.name.replace(/\s*\(.*?\)\s*$/, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-tiktok-gift-mod";
 const hero = (m) => m.art?.hero ? m.art.hero : m.appid ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${encodeURIComponent(m.appid)}/library_hero.jpg` : img(m);
 
 // hero demo: example alerts (real effects of the shipped mods)
@@ -303,6 +308,7 @@ fetch("catalog.json?t=" + Date.now()).then((r) => r.json()).then((cat) => {
       : (m.effects || []).map(([, d]) => `<span class="chip">${esc(d)}</span>`)).join("");
     return `<section class="mod" id="${esc(m.id)}"><div class="banner" style="background-image:url('${hero(m)}')"></div><div class="body">
       <h3>${esc(m.name)}</h3><div class="meta">v${esc(m.version)}${m.updated ? " · updated " + esc(m.updated) : ""}</div>
+      ${m.fx && m.fx.length ? `<a class="gpage" href="${gameSlug(m)}/">Full game page: all effects, setup and FAQ →</a>` : ""}
       <p class="meta">${esc(m.changelog || "")}</p>
       ${chips ? `<div class="chips">${chips}</div>` : ""}
       ${m.port ? `<details><summary>Advanced: webhook URLs (for other tools)</summary>
