@@ -1375,6 +1375,681 @@
    "sha256": "ac83985138d9cb9ac80a4e227171afa3ccc5f4d04782e6d0f8bf18aa886fe776",
    "size": 8117220,
    "updated": "2026-11-30"
+  },
+  {
+   "id": "bully",
+   "name": "Bully: Scholarship Edition",
+   "appid": "12200",
+   "dest": "",
+   "process": "Bully.exe",
+   "saves": [],
+   "bridge": "BullyGift.exe",
+   "version": "1.0",
+   "changelog": "First release: 50 effects - students attack or protect Jimmy, humiliations, forced costumes, trouble meter, weapons, explosions, weather.",
+   "port": 21304,
+   "after_install": "Get Derpy's Script Loader (Setup list) if you have not yet, then Start.",
+   "howto": [
+    "Install Derpy's Script Loader once (free, Nexus Mods): the Setup list has a Get it button. Copy derpy_script_loader.asi and the _derpy_script_loader folder into the Bully Scholarship Edition folder.",
+    "Click Install, then Start (opens BullyGift.exe and the game). Keep the black BullyGift window open while you stream.",
+    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then Connect your LIVE with the TikTok button.",
+    "Effects run while you play (not in menus or cutscenes); the viewer's name shows as a banner.",
+    "Prefer TikFinity? TikFinity > Actions > Webhook: http://127.0.0.1:21304/<effect>?name={nickname}",
+    "Bully says 'side-by-side configuration is incorrect'? Click Repair: the mod includes the missing Microsoft runtime.",
+    "Key presses: BullyGift.txt next to BullyGift.exe (created on the first start). Never put one gift on a webhook AND a key press."
+   ],
+   "effects": [
+    [
+     "attack:prefect:2",
+     "2 prefects attack Jimmy (bully, greaser, jock, preppie, nerd, gary, russell)"
+    ],
+    [
+     "ally:russell",
+     "Russell fights for Jimmy"
+    ],
+    [
+     "humiliate",
+     "Jimmy pukes, gets drunk, cries, cowers, laughs, dances or trips"
+    ],
+    [
+     "outfit:underwear:30",
+     "underwear only for 30 s (mascot, halloween, boxing, prison, fastfood...)"
+    ],
+    [
+     "trouble",
+     "trouble meter full: prefects come"
+    ],
+    [
+     "money:20",
+     "+$20 (money:-10 steals)"
+    ],
+    [
+     "weapon:slingshot:10",
+     "a weapon with ammo"
+    ],
+    [
+     "explosion",
+     "a blast knocks Jimmy down"
+    ],
+    [
+     "toilet",
+     "a toilet explodes"
+    ],
+    [
+     "fireworks",
+     "fireworks over Jimmy"
+    ],
+    [
+     "night",
+     "night and curfew (day = morning)"
+    ],
+    [
+     "freeze:4",
+     "Jimmy can't move for 4 s"
+    ],
+    [
+     "god:20",
+     "invincible for 20 s"
+    ],
+    [
+     "blackout:3",
+     "black screen for 3 s"
+    ],
+    [
+     "random:humiliate|money:20",
+     "gacha: one of them at random"
+    ]
+   ],
+   "configs": [
+    "BullyGift.txt"
+   ],
+   "fx": [
+    {
+     "id": "attack",
+     "name": "Attack",
+     "cat": "Chaos",
+     "desc": "Students spawn around Jimmy and attack him",
+     "template": "attack:{who}:{n}",
+     "params": [
+      {
+       "k": "who",
+       "label": "Who",
+       "type": "choice",
+       "options": [
+        {
+         "v": "prefect",
+         "l": "Prefects"
+        },
+        {
+         "v": "bully",
+         "l": "Bullies"
+        },
+        {
+         "v": "greaser",
+         "l": "Greasers"
+        },
+        {
+         "v": "jock",
+         "l": "Jocks"
+        },
+        {
+         "v": "preppie",
+         "l": "Preppies"
+        },
+        {
+         "v": "nerd",
+         "l": "Nerds"
+        },
+        {
+         "v": "gary",
+         "l": "Gary"
+        },
+        {
+         "v": "russell",
+         "l": "Russell"
+        },
+        {
+         "v": "random",
+         "l": "Random clique"
+        }
+       ],
+       "default": "bully"
+      },
+      {
+       "k": "n",
+       "label": "How many",
+       "type": "int",
+       "min": 1,
+       "max": 6,
+       "default": 2,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "trouble",
+     "name": "Trouble meter full",
+     "cat": "Chaos",
+     "desc": "Prefects come to bust Jimmy",
+     "template": "trouble",
+     "params": []
+    },
+    {
+     "id": "hurt",
+     "name": "Hurt",
+     "cat": "Chaos",
+     "desc": "Takes health (never kills)",
+     "template": "hurt:{hp}",
+     "params": [
+      {
+       "k": "hp",
+       "label": "Health",
+       "type": "int",
+       "min": 10,
+       "max": 150,
+       "default": 50,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "steal",
+     "name": "Steal money",
+     "cat": "Chaos",
+     "desc": "Takes dollars from Jimmy",
+     "template": "money:-{d}",
+     "params": [
+      {
+       "k": "d",
+       "label": "Dollars",
+       "type": "int",
+       "min": 1,
+       "max": 500,
+       "default": 10,
+       "unit": "$"
+      }
+     ]
+    },
+    {
+     "id": "freeze",
+     "name": "Freeze",
+     "cat": "Chaos",
+     "desc": "Jimmy can't move",
+     "template": "freeze:{s}",
+     "params": [
+      {
+       "k": "s",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 15,
+       "default": 4,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "explosion",
+     "name": "Explosion",
+     "cat": "Chaos",
+     "desc": "A blast next to Jimmy knocks him down",
+     "template": "explosion",
+     "params": []
+    },
+    {
+     "id": "blackout",
+     "name": "Blackout",
+     "cat": "Chaos",
+     "desc": "The screen goes black",
+     "template": "blackout:{s}",
+     "params": [
+      {
+       "k": "s",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 10,
+       "default": 3,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "fisheye",
+     "name": "Broken lens",
+     "cat": "Chaos",
+     "desc": "Extreme wide camera",
+     "template": "fisheye:{s}",
+     "params": [
+      {
+       "k": "s",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "humiliate",
+     "name": "Humiliation",
+     "cat": "Funny",
+     "desc": "Jimmy pukes, gets drunk, cries, cowers, laughs, dances or trips",
+     "template": "{a}",
+     "params": [
+      {
+       "k": "a",
+       "label": "Which",
+       "type": "choice",
+       "options": [
+        {
+         "v": "humiliate",
+         "l": "Random"
+        },
+        {
+         "v": "puke",
+         "l": "Puke"
+        },
+        {
+         "v": "drunk",
+         "l": "Drunk"
+        },
+        {
+         "v": "cry",
+         "l": "Cry"
+        },
+        {
+         "v": "cower",
+         "l": "Cower"
+        },
+        {
+         "v": "laugh",
+         "l": "Laugh"
+        },
+        {
+         "v": "dance",
+         "l": "Dance"
+        },
+        {
+         "v": "fall",
+         "l": "Trip and fall"
+        }
+       ],
+       "default": "humiliate"
+      }
+     ]
+    },
+    {
+     "id": "outfit",
+     "name": "Costume",
+     "cat": "Funny",
+     "desc": "Forces a costume on Jimmy; his clothes come back after the time",
+     "template": "outfit:{o}:{s}",
+     "params": [
+      {
+       "k": "o",
+       "label": "Costume",
+       "type": "choice",
+       "options": [
+        {
+         "v": "underwear",
+         "l": "Underwear only"
+        },
+        {
+         "v": "mascot",
+         "l": "School mascot"
+        },
+        {
+         "v": "halloween",
+         "l": "Skeleton (Halloween)"
+        },
+        {
+         "v": "boxing",
+         "l": "Boxer"
+        },
+        {
+         "v": "wrestling",
+         "l": "Wrestler"
+        },
+        {
+         "v": "gym",
+         "l": "Gym strip"
+        },
+        {
+         "v": "nutcracker",
+         "l": "Nutcracker"
+        },
+        {
+         "v": "orderly",
+         "l": "Asylum orderly"
+        },
+        {
+         "v": "fastfood",
+         "l": "Fast food costume"
+        },
+        {
+         "v": "prison",
+         "l": "Prisoner"
+        },
+        {
+         "v": "uniform",
+         "l": "School uniform"
+        },
+        {
+         "v": "random",
+         "l": "Random"
+        }
+       ],
+       "default": "underwear"
+      },
+      {
+       "k": "s",
+       "label": "Duration",
+       "type": "int",
+       "min": 5,
+       "max": 300,
+       "default": 30,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "toilet",
+     "name": "Toilet explosion",
+     "cat": "Funny",
+     "desc": "A toilet blows up next to Jimmy",
+     "template": "toilet",
+     "params": []
+    },
+    {
+     "id": "fireworks",
+     "name": "Fireworks",
+     "cat": "Funny",
+     "desc": "Fireworks over Jimmy",
+     "template": "fireworks",
+     "params": []
+    },
+    {
+     "id": "applause",
+     "name": "Applause",
+     "cat": "Funny",
+     "desc": "The crowd applauds",
+     "template": "applause",
+     "params": []
+    },
+    {
+     "id": "ally",
+     "name": "Bodyguard",
+     "cat": "Help",
+     "desc": "A student joins Jimmy and fights for him",
+     "template": "ally:{who}",
+     "params": [
+      {
+       "k": "who",
+       "label": "Who",
+       "type": "choice",
+       "options": [
+        {
+         "v": "prefect",
+         "l": "Prefects"
+        },
+        {
+         "v": "bully",
+         "l": "Bullies"
+        },
+        {
+         "v": "greaser",
+         "l": "Greasers"
+        },
+        {
+         "v": "jock",
+         "l": "Jocks"
+        },
+        {
+         "v": "preppie",
+         "l": "Preppies"
+        },
+        {
+         "v": "nerd",
+         "l": "Nerds"
+        },
+        {
+         "v": "gary",
+         "l": "Gary"
+        },
+        {
+         "v": "russell",
+         "l": "Russell"
+        }
+       ],
+       "default": "russell"
+      }
+     ]
+    },
+    {
+     "id": "money",
+     "name": "Money",
+     "cat": "Help",
+     "desc": "Gives dollars",
+     "template": "money:{d}",
+     "params": [
+      {
+       "k": "d",
+       "label": "Dollars",
+       "type": "int",
+       "min": 1,
+       "max": 500,
+       "default": 20,
+       "unit": "$"
+      }
+     ]
+    },
+    {
+     "id": "heal",
+     "name": "Full heal",
+     "cat": "Help",
+     "desc": "Full health",
+     "template": "heal",
+     "params": []
+    },
+    {
+     "id": "god",
+     "name": "Invincible",
+     "cat": "Help",
+     "desc": "Jimmy takes no damage",
+     "template": "god:{s}",
+     "params": [
+      {
+       "k": "s",
+       "label": "Duration",
+       "type": "int",
+       "min": 5,
+       "max": 120,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "sprint",
+     "name": "Endless sprint",
+     "cat": "Help",
+     "desc": "Run without getting tired",
+     "template": "sprint:{s}",
+     "params": [
+      {
+       "k": "s",
+       "label": "Duration",
+       "type": "int",
+       "min": 5,
+       "max": 120,
+       "default": 30,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "clean",
+     "name": "Clear trouble",
+     "cat": "Help",
+     "desc": "Trouble meter back to zero",
+     "template": "clean",
+     "params": []
+    },
+    {
+     "id": "weapon",
+     "name": "Weapon",
+     "cat": "Help",
+     "desc": "Gives a weapon with ammo",
+     "template": "weapon:{w}:{a}",
+     "params": [
+      {
+       "k": "w",
+       "label": "Weapon",
+       "type": "choice",
+       "options": [
+        {
+         "v": "slingshot",
+         "l": "Slingshot"
+        },
+        {
+         "v": "spudgun",
+         "l": "Spud gun"
+        },
+        {
+         "v": "stinkbomb",
+         "l": "Stink bomb"
+        },
+        {
+         "v": "rocket",
+         "l": "Bottle rocket launcher"
+        },
+        {
+         "v": "marbles",
+         "l": "Marbles"
+        },
+        {
+         "v": "itching",
+         "l": "Itching powder"
+        },
+        {
+         "v": "firecracker",
+         "l": "Firecracker"
+        },
+        {
+         "v": "random",
+         "l": "Random"
+        }
+       ],
+       "default": "slingshot"
+      },
+      {
+       "k": "a",
+       "label": "Ammo",
+       "type": "int",
+       "min": 1,
+       "max": 50,
+       "default": 10,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "bike",
+     "name": "Bike",
+     "cat": "Help",
+     "desc": "A bike appears next to Jimmy",
+     "template": "bike",
+     "params": []
+    },
+    {
+     "id": "time",
+     "name": "Time of day",
+     "cat": "World",
+     "desc": "Night (curfew) or morning",
+     "template": "{t}",
+     "params": [
+      {
+       "k": "t",
+       "label": "When",
+       "type": "choice",
+       "options": [
+        {
+         "v": "night",
+         "l": "Night"
+        },
+        {
+         "v": "day",
+         "l": "Morning"
+        }
+       ],
+       "default": "night"
+      }
+     ]
+    },
+    {
+     "id": "weather",
+     "name": "Weather",
+     "cat": "World",
+     "desc": "Changes the weather (gradually)",
+     "template": "weather:{w}",
+     "params": [
+      {
+       "k": "w",
+       "label": "Weather",
+       "type": "choice",
+       "options": [
+        {
+         "v": "2",
+         "l": "Rain"
+        },
+        {
+         "v": "4",
+         "l": "Storm"
+        },
+        {
+         "v": "5",
+         "l": "Fog"
+        },
+        {
+         "v": "0",
+         "l": "Clear"
+        }
+       ],
+       "default": "2"
+      }
+     ]
+    },
+    {
+     "id": "random",
+     "name": "Gacha",
+     "cat": "Gacha",
+     "desc": "One effect at random from your list (separate with |)",
+     "template": "random:{list}",
+     "params": [
+      {
+       "k": "list",
+       "label": "Effects",
+       "type": "text",
+       "default": "humiliate|attack:bully:2|outfit:underwear:30|money:20",
+       "hint": "effects separated by |"
+      }
+     ]
+    }
+   ],
+   "requires": [
+    {
+     "name": "Derpy's Script Loader (DSL)",
+     "file": "derpy_script_loader.asi",
+     "url": "https://www.nexusmods.com/bullyscholarshipedition/mods/43",
+     "how": "Free mod loader from Nexus Mods. Put derpy_script_loader.asi and the _derpy_script_loader folder into the game folder."
+    }
+   ],
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/bully-v1.0/bully-1.0.zip",
+   "sha256": "b95b6ae1edac0260ead0b79ade9fbd9973784394cc0939efcb68315e4dd24e9d",
+   "size": 10169444,
+   "updated": "2026-11-30"
   }
  ],
  "links": {
