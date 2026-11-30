@@ -1366,6 +1366,11 @@
    "icon": "🏎️",
    "marker": "CTR-NitroFueled-PC.exe",
    "game_exe": "CTR-NitroFueled-PC.exe",
+   "art": {
+    "header": "img/ctr-header.jpg",
+    "cover": "img/ctr-cover.jpg",
+    "hero": "img/ctr-hero.jpg"
+   },
    "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/ctr-v1.0/ctr-1.0.zip",
    "sha256": "ac83985138d9cb9ac80a4e227171afa3ccc5f4d04782e6d0f8bf18aa886fe776",
    "size": 8117220,
@@ -1377,11 +1382,11 @@
   "lynk": ""
  },
  "launcher": {
-  "version": "2.3.3",
-  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v2.3.3/VankhaMods-Launcher.exe",
+  "version": "2.4.0",
+  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v2.4.0/VankhaMods-Launcher.exe",
   "updated": "2026-11-30",
-  "sha256": "c948a1a3327153eda524aac76659cf84aa1a354732398f2c442152536624280f",
-  "size": 16537734,
+  "sha256": "c97c8764cbed9182baaf942ca7e2eb5c0a60086ca38f73c0ab930da9c5b599fd",
+  "size": 17545925,
   "min_version": "2.3.3"
  },
  "apps": [

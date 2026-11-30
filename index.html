@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VankhaMods</title>
+<link rel="icon" href="img/mimic-face.svg" type="image/svg+xml"><link rel="alternate icon" href="img/favicon.ico"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="description" content="TikTok LIVE gift mods for single-player games: your viewers' gifts trigger effects in your game.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -153,7 +154,7 @@
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="#top"><i></i>VankhaMods</a>
+  <a class="brand" href="#top"><img src="img/mimic-face.svg" alt="" width="32" height="32">VankhaMods</a>
   <div class="links"><a href="#features" class="hide-sm">Features</a><a href="#games">Games</a><a href="#how" class="hide-sm">How it works</a></div>
 </div></nav>
 
@@ -228,9 +229,9 @@
 <script>
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const img = (m) => m.appid ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${encodeURIComponent(m.appid)}/header.jpg`
+const img = (m) => m.art?.header ? m.art.header : m.appid ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${encodeURIComponent(m.appid)}/header.jpg`
   : "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 215"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123a3e"/><stop offset="1" stop-color="#3a1426"/></linearGradient></defs><rect width="460" height="215" fill="url(#g)"/><text x="230" y="140" font-size="104" text-anchor="middle">${m.icon || "🎮"}</text></svg>`);   // not on Steam: icon card
-const hero = (m) => m.appid ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${encodeURIComponent(m.appid)}/library_hero.jpg` : img(m);
+const hero = (m) => m.art?.hero ? m.art.hero : m.appid ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${encodeURIComponent(m.appid)}/library_hero.jpg` : img(m);
 
 // hero demo: example alerts (real effects of the shipped mods)
 const DEMO = [

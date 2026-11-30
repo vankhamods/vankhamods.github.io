@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96 120 320 320" width="320" height="320"><defs>
+  <linearGradient id="vmpink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b8e"/><stop offset="1" stop-color="#c3123f"/></linearGradient>
+  <linearGradient id="vmcyan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ffcf6"/><stop offset="1" stop-color="#10b3c4"/></linearGradient>
+  <linearGradient id="vmrib" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d8dcff"/></linearGradient>
+  <radialGradient id="vmglow" cx=".5" cy=".7" r=".55"><stop offset="0" stop-color="#ffd166" stop-opacity=".65"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient>
+  <linearGradient id="vmbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#211d3d"/><stop offset="1" stop-color="#0e0e18"/></linearGradient>
+  <clipPath id="vmclip"><rect width="512" height="512" rx="116"/></clipPath>
+</defs><rect x="96" y="120" width="320" height="320" rx="72" fill="url(#vmbg)"/><rect x="128" y="198" width="256" height="96" rx="34" fill="#1a0c2c" stroke="#2a1238" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <ellipse cx="214" cy="246" rx="26" ry="15" fill="#fff36b"/><ellipse cx="298" cy="246" rx="26" ry="15" fill="#fff36b"/>
+  <ellipse cx="220" cy="248" rx="6" ry="11" fill="#1a0c2c"/><ellipse cx="304" cy="248" rx="6" ry="11" fill="#1a0c2c"/><rect x="122" y="270" width="268" height="184" rx="24" fill="url(#vmpink)" stroke="#2a1238" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="256" y="273" width="131" height="178" rx="20" fill="#000" opacity=".13"/>
+  <rect x="136" y="280" width="240" height="33.12" rx="10" fill="#fff" opacity=".22"/>
+  <polygon points="148.8,270 199.72,270 256,380.4 312.28,270 363.20000000000005,270 256,454" fill="url(#vmrib)" stroke="#2a1238" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M138 272 l16 20 16 -20 16 20 16 -20 16 20 16 -20 16 20 16 -20 16 20 16 -20 16 20 16 -20 16 20 16 -20" fill="#fff" stroke="#2a1238" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M232 284 C228 340 260 370 282 344 C296 326 290 300 286 284 Z" fill="#ff4f7d" stroke="#2a1238" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M258 296 C258 316 262 330 266 338" stroke="#c2133f" stroke-width="5" fill="none" stroke-linecap="round"/><g transform="rotate(-14 130 196)"><rect x="104" y="150" width="304" height="62" rx="20" fill="url(#vmcyan)" stroke="#2a1238" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="120" y="158" width="272" height="14" rx="7" fill="#fff" opacity=".35"/>
+  <path d="M118 212 l16 -20 16 20 16 -20 16 20 16 -20 16 20 16 -20 16 20 16 -20 16 20 16 -20 16 20 16 -20 16 20 16 -20 16 20 16 -20" fill="#fff" stroke="#2a1238" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(256 150) scale(0.8)">
+  <path d="M0 0 C-36 -46 -96 -58 -88 -16 C-82 16 -30 12 0 0 Z" fill="url(#vmcyan)" stroke="#2a1238" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M0 0 C36 -46 96 -58 88 -16 C82 16 30 12 0 0 Z" fill="url(#vmcyan)" stroke="#2a1238" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M-58 -26 C-50 -36 -36 -38 -28 -30" fill="none" stroke="#fff" stroke-width="6" opacity=".6"/>
+  <circle r="18" fill="url(#vmcyan)" stroke="#2a1238" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></g></g></svg>
