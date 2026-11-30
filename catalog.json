@@ -1382,11 +1382,11 @@
   "lynk": ""
  },
  "launcher": {
-  "version": "2.4.0",
-  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v2.4.0/VankhaMods-Launcher.exe",
+  "version": "2.5.0",
+  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v2.5.0/VankhaMods-Launcher.exe",
   "updated": "2026-11-30",
-  "sha256": "c97c8764cbed9182baaf942ca7e2eb5c0a60086ca38f73c0ab930da9c5b599fd",
-  "size": 17545925,
+  "sha256": "50ab1b6398e0e131b11ebd1b026fed93b0ba6e78b00a992f6c4fa329363bf429",
+  "size": 17544427,
   "min_version": "2.3.3"
  },
  "apps": [
