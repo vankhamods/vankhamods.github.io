@@ -404,7 +404,8 @@
    "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/dwno-v1.4.0/dwno-1.4.0.zip",
    "sha256": "4078fb2a1c9812c30f8af91ad39ff9826c5c313ae73b1928572bb045e4e70594",
    "size": 43450325,
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "mirror": ""
   },
   {
    "id": "coral",
@@ -1107,7 +1108,8 @@
    "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/coral-v1.1/coral-1.1.zip",
    "sha256": "d83332ff37dbd2350ffa8e194456c3b6715c282b2645392179dac24e471493b5",
    "size": 17213533,
-   "updated": "2026-11-27"
+   "updated": "2026-11-27",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/coral-1.1.zip"
   },
   {
    "id": "ctr",
@@ -1374,7 +1376,8 @@
    "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/ctr-v1.0/ctr-1.0.zip",
    "sha256": "ac83985138d9cb9ac80a4e227171afa3ccc5f4d04782e6d0f8bf18aa886fe776",
    "size": 8117220,
-   "updated": "2026-11-30"
+   "updated": "2026-11-30",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/ctr-1.0.zip"
   },
   {
    "id": "bully",
@@ -2049,7 +2052,8 @@
    "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/bully-v1.0/bully-1.0.zip",
    "sha256": "b95b6ae1edac0260ead0b79ade9fbd9973784394cc0939efcb68315e4dd24e9d",
    "size": 10169444,
-   "updated": "2026-11-30"
+   "updated": "2026-11-30",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/bully-1.0.zip"
   }
  ],
  "links": {
@@ -2095,7 +2099,8 @@
    "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mocap-v0.5.7/mocap-0.5.7.zip",
    "sha256": "53c13dfaad02de9cd9d4afa4dcf416488ba867a2e617f9dcf65608d56e8b79c2",
    "size": 142811759,
-   "updated": "2026-11-29"
+   "updated": "2026-11-29",
+   "mirror": ""
   }
  ]
 }
