@@ -5,86 +5,314 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VankhaMods</title>
 <meta name="description" content="TikTok LIVE gift mods for single-player games: your viewers' gifts trigger effects in your game.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#f6f6f8; --card:#fff; --fg:#17171c; --dim:#5d5d6b; --line:#e3e3ea; --acc:#d9483a; --ok:#1f8a4c; --code:#f0f0f4; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#16161d; --card:#22222c; --fg:#eeeeee; --dim:#a0a0ae; --line:#33333f; --acc:#e85b46; --ok:#2ecc71; --code:#2b2b37; } }
+  :root { --bg:#0b0b12; --bg2:#12121c; --card:#171724; --card2:#1e1e2e; --fg:#f2f2f7; --dim:#a3a3b8; --line:#2a2a3c;
+          --c1:#25f4ee; --c2:#fe2c55; --c3:#8f7bff; --live:#fe2c55; --gold:#ffc83d; --code:#0f0f18; }
   * { box-sizing:border-box }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 system-ui, "Segoe UI", sans-serif }
-  main { max-width:960px; margin:0 auto; padding:24px 16px 64px }
-  h1 { font-size:2.2rem; margin:8px 0 4px } h2 { margin:40px 0 12px } h3 { margin:0 }
-  p.lead { color:var(--dim); margin:0 0 20px; font-size:1.1rem }
-  .btns { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 }
-  .btn { display:inline-block; padding:12px 18px; border-radius:10px; font-weight:700; text-decoration:none; color:#fff; background:var(--acc) }
-  .btn.alt { background:#2f7de1 } .btn.ghost { background:transparent; color:var(--fg); border:1px solid var(--line) }
-  .btn small { display:block; font-weight:400; opacity:.85 }
-  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; padding:0; list-style:none; counter-reset:s }
-  .steps li { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; counter-increment:s }
-  .steps li::before { content:counter(s); display:inline-grid; place-items:center; width:26px; height:26px; border-radius:50%; background:var(--acc); color:#fff; font-weight:700; margin-right:8px }
-  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:14px }
-  .tile { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; text-decoration:none; color:inherit }
+  html { scroll-behavior:smooth }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 Inter, system-ui, "Segoe UI", sans-serif; overflow-x:hidden }
+  a { color:inherit }
+  h1, h2, h3, .brand { font-family:Outfit, Inter, system-ui, sans-serif; letter-spacing:-.01em }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 16px }
+  .grad { background:linear-gradient(90deg, var(--c1), var(--c3) 25%, var(--c2) 50%, var(--c3) 75%, var(--c1)); background-size:200% 100%;
+          -webkit-background-clip:text; background-clip:text; color:transparent; animation:shimmer 6s linear infinite }
+  @keyframes shimmer { to { background-position:-200% 0 } }
+
+  /* nav */
+  nav { position:sticky; top:0; z-index:10; background:rgba(11,11,18,.8); backdrop-filter:blur(10px); border-bottom:1px solid var(--line) }
+  nav .wrap { display:flex; align-items:center; gap:18px; height:58px }
+  .brand { font-weight:800; font-size:1.3rem; text-decoration:none; display:flex; align-items:center; gap:8px }
+  .brand i { width:26px; height:26px; border-radius:8px; background:linear-gradient(135deg, var(--c1), var(--c2)); display:inline-block; box-shadow:0 0 18px rgba(254,44,85,.5) }
+  nav .links { margin-left:auto; display:flex; gap:18px; font-size:.95rem; color:var(--dim) }
+  nav .links a { text-decoration:none } nav .links a:hover { color:var(--fg) }
+  @media (max-width:640px) { nav .links a.hide-sm { display:none } }
+
+  /* hero */
+  .hero { position:relative; padding:72px 0 56px }
+  .aurora { position:absolute; inset:-140px 0 auto; height:720px; z-index:-1; overflow:hidden; pointer-events:none;
+             -webkit-mask-image:linear-gradient(#000 55%, transparent); mask-image:linear-gradient(#000 55%, transparent) }
+  .aurora i { position:absolute; width:46vw; height:46vw; max-width:620px; max-height:620px; border-radius:50%; filter:blur(70px); opacity:.42 }
+  .aurora i:nth-child(1) { background:var(--c1); left:2%; top:10%; animation:drift1 22s ease-in-out infinite alternate }
+  .aurora i:nth-child(2) { background:var(--c2); right:0; top:0; animation:drift2 26s ease-in-out infinite alternate }
+  .aurora i:nth-child(3) { background:#7b5cff; left:35%; top:35%; opacity:.3; animation:drift3 30s ease-in-out infinite alternate }
+  @keyframes drift1 { to { transform:translate(18vw, 8vh) scale(1.15) } }
+  @keyframes drift2 { to { transform:translate(-20vw, 12vh) scale(.9) } }
+  @keyframes drift3 { to { transform:translate(-10vw, -10vh) scale(1.2) } }
+  .hero .wrap { display:grid; grid-template-columns:1.15fr .85fr; gap:40px; align-items:center }
+  @media (max-width:860px) { .hero .wrap { grid-template-columns:1fr } .hero { padding-top:40px } }
+  .pill { display:inline-flex; align-items:center; gap:8px; padding:6px 12px; border:1px solid var(--line); border-radius:99px; font-size:.85rem; color:var(--dim); background:var(--bg2) }
+  .pill b { width:8px; height:8px; border-radius:50%; background:var(--live); box-shadow:0 0 0 0 rgba(255,59,78,.7); animation:pulse 1.6s infinite }
+  @keyframes pulse { 70% { box-shadow:0 0 0 10px rgba(255,59,78,0) } 100% { box-shadow:0 0 0 0 rgba(255,59,78,0) } }
+  .hero h1 { font-size:clamp(2.3rem, 5.4vw, 3.8rem); line-height:1.05; margin:18px 0 14px; font-weight:800 }
+  .hero p.lead { color:var(--dim); font-size:1.15rem; margin:0 0 26px; max-width:34em }
+  .btns { display:flex; flex-wrap:wrap; gap:12px }
+  .btn { display:inline-flex; flex-direction:column; padding:13px 22px; border-radius:14px; font-weight:700; text-decoration:none; color:#fff;
+         background:linear-gradient(135deg, var(--c2), #ff5f6d); box-shadow:0 8px 28px rgba(254,44,85,.35); transition:transform .15s, box-shadow .15s }
+  .btn:hover { transform:translateY(-2px); box-shadow:0 12px 34px rgba(254,44,85,.5) }
+  .btn small { font-weight:500; opacity:.85; font-size:.78rem }
+  .btn.ghost { color:var(--fg); background:var(--card); border:1px solid var(--line); box-shadow:none } .btn.ghost:hover { border-color:var(--c1); box-shadow:0 0 0 1px var(--c1) }
+  .btn.alt { background:linear-gradient(135deg, #1e88ff, var(--c3)); color:#fff; box-shadow:0 8px 28px rgba(76,195,255,.25) }
+  .trust { margin-top:18px; color:var(--dim); font-size:.88rem; display:flex; flex-wrap:wrap; gap:6px 16px }
+  .trust span::before { content:"✓ "; color:var(--c1) }
+
+  /* live demo card */
+  .live { background:linear-gradient(180deg, var(--card2), var(--card)); border:1px solid var(--line); border-radius:22px; padding:16px; box-shadow:0 30px 80px rgba(0,0,0,.5) }
+  .live .top { display:flex; align-items:center; gap:8px; font-size:.85rem; color:var(--dim); margin-bottom:12px }
+  .live .top .tag { background:var(--live); color:#fff; font-weight:700; padding:2px 8px; border-radius:6px; font-size:.75rem }
+  .live .screen { position:relative; height:250px; border-radius:14px; overflow:hidden; background:#000 center/cover no-repeat; transition:background-image .4s }
+  .live .screen::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.05), rgba(0,0,0,.7)) }
+  .alert { position:absolute; left:12px; right:12px; bottom:12px; z-index:1; display:flex; gap:12px; align-items:center; padding:12px 14px; border-radius:14px;
+           background:rgba(15,15,25,.85); border:1px solid rgba(255,255,255,.12); backdrop-filter:blur(6px); animation:pop .5s cubic-bezier(.2,1.4,.4,1) }
+  @keyframes pop { from { transform:translateY(24px) scale(.95); opacity:0 } to { transform:none; opacity:1 } }
+  .alert .gift { font-size:2rem; line-height:1 }
+  .alert b { color:var(--c1) } .alert .fx { font-family:Outfit, sans-serif; font-weight:800; font-size:1.15rem; color:var(--gold) }
+  .alert small { color:var(--dim); display:block }
+  .chat { margin-top:12px; display:grid; gap:6px; font-size:.86rem }
+  .chat div { color:var(--dim) } .chat div b { color:var(--fg); font-weight:600 }
+
+  /* sections */
+  section.block { padding:56px 0 }
+  .kicker { color:var(--c1); font-weight:600; font-size:.85rem; text-transform:uppercase; letter-spacing:.12em }
+  h2 { font-size:clamp(1.7rem, 3.4vw, 2.4rem); margin:6px 0 10px; font-weight:800 }
+  p.sub { color:var(--dim); margin:0 0 28px; max-width:40em }
+  .stats { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-top:8px }
+  @media (max-width:720px) { .stats { grid-template-columns:repeat(2, 1fr) } }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px }
+  .stat b { font-family:Outfit, sans-serif; font-size:2rem; display:block; line-height:1.1 }
+  .stat span { color:var(--dim); font-size:.9rem }
+
+  .features { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px }
+  @media (max-width:860px) { .features { grid-template-columns:repeat(2, 1fr) } }
+  @media (max-width:560px) { .features { grid-template-columns:1fr } }
+  .feat { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; transition:border-color .2s, transform .2s }
+  .feat:hover { border-color:#3c3c56; transform:translateY(-2px) }
+  .spot { position:relative; isolation:isolate }
+  .spot::after { content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; opacity:0; transition:opacity .25s; z-index:1;
+    background:radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(37,244,238,.16), rgba(254,44,85,.10) 45%, transparent 70%) }
+  .spot:hover::after { opacity:1 }
+  .feat .ic { width:42px; height:42px; border-radius:12px; display:grid; place-items:center; font-size:1.3rem; margin-bottom:12px;
+              background:linear-gradient(135deg, rgba(37,244,238,.18), rgba(254,44,85,.18)); border:1px solid var(--line) }
+  .feat h3 { margin:0 0 6px; font-size:1.1rem } .feat p { margin:0; color:var(--dim); font-size:.95rem }
+
+  /* effect marquee */
+  .marquee { overflow:hidden; padding:6px 0; -webkit-mask-image:linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image:linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent) }
+  .marquee .track { display:flex; gap:10px; width:max-content; animation:scroll 60s linear infinite }
+  .marquee.rev .track { animation-direction:reverse; animation-duration:70s }
+  .marquee:hover .track { animation-play-state:paused }
+  .marquee span { white-space:nowrap; padding:8px 14px; border-radius:99px; background:var(--card); border:1px solid var(--line); font-size:.92rem; color:var(--dim) }
+  .marquee span b { color:var(--fg); font-weight:600 }
+  @keyframes scroll { to { transform:translateX(-50%) } }
+
+  /* games */
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:16px }
+  .tile { position:relative; background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; text-decoration:none; transition:transform .2s, box-shadow .2s, border-color .2s }
+  .tile:hover { transform:translateY(-4px); border-color:var(--c2); box-shadow:0 16px 40px rgba(254,44,85,.2) }
   .tile img { width:100%; aspect-ratio:460/215; object-fit:cover; display:block; background:var(--code) }
-  .tile div { padding:10px 12px } .tile small { color:var(--dim) }
-  .mod { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin:18px 0; scroll-margin-top:16px }
-  .mod header { display:flex; gap:14px; align-items:center; flex-wrap:wrap }
-  .mod header img { width:184px; max-width:100%; border-radius:8px }
-  .meta { color:var(--dim); font-size:.9rem }
-  code { background:var(--code); padding:2px 6px; border-radius:6px; font-size:.9em; word-break:break-all }
-  table { width:100%; border-collapse:collapse; font-size:.95rem } td { border-top:1px solid var(--line); padding:7px 6px; vertical-align:top }
-  td:first-child { width:45% } button.copy { border:0; background:none; color:var(--acc); cursor:pointer; font:inherit; padding:0 0 0 6px }
-  details summary { cursor:pointer; font-weight:700; margin:12px 0 6px }
-  footer { color:var(--dim); font-size:.85rem; margin-top:48px }
-  @media (max-width:560px) { td:first-child { width:auto } td { display:block; border:0; padding:2px 0 } tr { display:block; border-top:1px solid var(--line); padding:6px 0 } }
+  .tile .info { padding:12px 14px 14px } .tile .info b { font-family:Outfit, sans-serif; font-size:1.05rem }
+  .tile .info small { color:var(--dim); display:block; margin-top:2px }
+  .badge { position:absolute; top:10px; left:10px; background:rgba(0,0,0,.7); border:1px solid rgba(255,255,255,.15); color:#fff; font-size:.75rem; font-weight:600; padding:3px 9px; border-radius:99px }
+  .badge.fx { left:auto; right:10px; background:var(--c2); border:0 }
+
+  .mod { background:var(--card); border:1px solid var(--line); border-radius:22px; margin:22px 0; overflow:hidden; scroll-margin-top:76px }
+  .mod .banner { position:relative; height:150px; background:var(--code) center/cover no-repeat }
+  .mod .banner::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(23,23,36,0) 0%, var(--card) 100%) }
+  .mod .body { padding:0 20px 20px; margin-top:-46px; position:relative }
+  .mod h3 { font-size:1.6rem; margin:0 } .meta { color:var(--dim); font-size:.9rem }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 4px }
+  .chip { background:var(--card2); border:1px solid var(--line); border-radius:12px; padding:8px 12px; font-size:.9rem }
+  .chip::first-letter { text-transform:uppercase }
+  details { border-top:1px solid var(--line); margin-top:14px; padding-top:4px }
+  details summary { cursor:pointer; font-weight:600; padding:10px 0; list-style:none } details summary::-webkit-details-marker { display:none }
+  details summary::before { content:"▸"; color:var(--c1); margin-right:8px; display:inline-block; transition:transform .2s }
+  details[open] summary::before { transform:rotate(90deg) }
+  code { background:var(--code); border:1px solid var(--line); padding:2px 6px; border-radius:6px; font-size:.85em; word-break:break-all }
+  table { width:100%; border-collapse:collapse; font-size:.92rem } td { border-top:1px solid var(--line); padding:8px 6px; vertical-align:top }
+  td:first-child { width:48% } button.copy { border:0; background:none; color:var(--c1); cursor:pointer; font:inherit; font-size:.85rem; padding:0 0 0 8px }
+  ol.howto { padding-left:20px; color:var(--dim) } ol.howto li { margin:4px 0 }
+  @media (max-width:560px) { td:first-child { width:auto } td { display:block; border:0; padding:2px 0 } tr { display:block; border-top:1px solid var(--line); padding:8px 0 } }
+
+  /* steps */
+  .steps { display:grid; grid-template-columns:repeat(4, 1fr); gap:14px; padding:0; list-style:none; counter-reset:s; margin:0 }
+  @media (max-width:860px) { .steps { grid-template-columns:repeat(2, 1fr) } }
+  @media (max-width:560px) { .steps { grid-template-columns:1fr } }
+  .steps li { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px; counter-increment:s; color:var(--dim) }
+  .steps li b { color:var(--fg) }
+  .steps li::before { content:counter(s); display:grid; place-items:center; width:34px; height:34px; border-radius:10px; margin-bottom:12px;
+    font-family:Outfit, sans-serif; font-weight:800; color:#fff; background:linear-gradient(135deg, var(--c1), var(--c2)) }
+
+  /* cta band */
+  .band { margin:24px 0 0; border-radius:26px; padding:40px 28px; text-align:center; border:1px solid var(--line);
+          background:radial-gradient(500px 200px at 15% 0%, rgba(37,244,238,.18), transparent 70%), radial-gradient(500px 220px at 85% 100%, rgba(254,44,85,.22), transparent 70%), var(--bg2) }
+  .band h2 { margin-top:0 } .band .btns { justify-content:center }
+  footer { color:var(--dim); font-size:.85rem; padding:40px 0 56px; border-top:1px solid var(--line); margin-top:56px }
+  footer p { margin:6px 0 }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important } html { scroll-behavior:auto } }
 </style>
 </head>
 <body>
-<main>
-  <h1>VankhaMods</h1>
-  <p class="lead">TikTok LIVE gift mods for single-player games. Your viewers' gifts trigger effects in your game, and the popup shows who sent them.</p>
-  <div class="btns" id="cta"></div>
+<nav><div class="wrap">
+  <a class="brand" href="#top"><i></i>VankhaMods</a>
+  <div class="links"><a href="#features" class="hide-sm">Features</a><a href="#games">Games</a><a href="#how" class="hide-sm">How it works</a></div>
+</div></nav>
 
-  <h2>How it works</h2>
-  <ol class="steps">
-    <li>Download the <b>VankhaMods Launcher</b> and open it.</li>
-    <li>Click <b>Activate</b>: log in with Patreon, or buy on lynk.id (QRIS, DANA, OVO, ShopeePay, bank transfer).</li>
-    <li>Click <b>Install</b> next to your game. Your saves are backed up first.</li>
-    <li>Set your triggers (gifts, follows, shares, likes, chat commands) in the launcher's <b>Triggers</b> tab, click <b>Start</b>, then connect your LIVE. No TikFinity needed (the webhook URLs below still work if you prefer TikFinity).</li>
-    <li>Optional: OBS alert + goal overlays and sounds come from the launcher. Something wrong? Click <b>Logs</b> in the launcher and send us <code>launcher.log</code>.</li>
-  </ol>
+<header class="hero" id="top"><div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div><div class="wrap">
+  <div>
+    <span class="pill"><b></b>Made for TikTok LIVE streamers</span>
+    <h1>Your viewers' gifts <span class="grad">break your game</span>. Live.</h1>
+    <p class="lead">A viewer sends a gift and something happens in your game right away: your kart spins out, you freeze in ice, your Digimon digivolves. Their name pops up, so everyone sees who did it.</p>
+    <div class="btns" id="cta"></div>
+    <div class="trust"><span>Gift setup built in. No extra apps.</span><span>Gifts never get lost in spam</span><span>Saves backed up first</span></div>
+  </div>
+  <div class="live" aria-hidden="true">
+    <div class="top"><span class="tag">LIVE</span><span id="demoGame">Coral Island</span><span style="margin-left:auto">👁 1.2K</span></div>
+    <div class="screen" id="demoScreen"><div class="alert" id="demoAlert"></div></div>
+    <div class="chat" id="demoChat"></div>
+  </div>
+</div></header>
 
-  <h2>Games</h2>
+<section class="block" style="padding-top:8px"><div class="wrap">
+  <div class="stats" id="stats"></div>
+</div></section>
+
+<section aria-label="Some of the effects" style="padding:8px 0 8px">
+  <div class="marquee"><div class="track" id="mq1"></div></div>
+  <div class="marquee rev" style="margin-top:10px"><div class="track" id="mq2"></div></div>
+</section>
+
+<section class="block" id="features"><div class="wrap">
+  <div class="kicker">Everything in one app</div>
+  <h2>One app. Every mod. No extra apps for your gifts.</h2>
+  <p class="sub">The free VankhaMods Launcher installs the mods, keeps them updated and connects straight to your TikTok LIVE.</p>
+  <div class="features">
+    <div class="feat spot"><div class="ic">📡</div><h3>Gift setup built in</h3><p>No extra apps to install or configure: link gifts to effects and connect your LIVE right from the launcher. Already using TikFinity? Its webhooks work too.</p></div>
+    <div class="feat spot"><div class="ic">🎁</div><h3>Gifts, follows, likes, shares</h3><p>Any gift, follow, share, like goal or chat command can trigger any effect. You decide what costs what.</p></div>
+    <div class="feat spot"><div class="ic">🔔</div><h3>OBS alerts and sounds</h3><p>A ready-made browser-source overlay shows who triggered what and plays the sound you picked.</p></div>
+    <div class="feat spot"><div class="ic">🎯</div><h3>Goal bars</h3><p>Progress bars for coins, likes, follows and shares, each with its own OBS overlay.</p></div>
+    <div class="feat spot"><div class="ic">⚡</div><h3>One-click install and update</h3><p>Finds your game, backs up your saves, installs. Updates show up as a button. Uninstall is one click too.</p></div>
+    <div class="feat spot"><div class="ic">🧯</div><h3>Built for gift spam</h3><p>Every gift is queued and plays in turn, so a gift storm never drops an effect or crashes the game.</p></div>
+  </div>
+</div></section>
+
+<section class="block" id="games"><div class="wrap">
+  <div class="kicker">Games</div>
+  <h2>Pick your chaos</h2>
+  <p class="sub">Every effect is tested in the real game before it ships. Click a game to see all of its effects.</p>
   <div class="grid" id="tiles"><p class="meta">Loading…</p></div>
   <div id="mods"></div>
+</div></section>
 
-  <footer>Mods for single-player games you own, for your own streams. Not affiliated with the game developers or TikTok.
-  The launcher and mod files are not code-signed, so Windows may show a SmartScreen warning: click "More info" → "Run anyway".</footer>
-</main>
+<section class="block" id="how"><div class="wrap">
+  <div class="kicker">How it works</div>
+  <h2>Live in four steps</h2>
+  <ol class="steps">
+    <li><b>Download the launcher</b> and open it. Windows may warn you: click More info, then Run anyway.</li>
+    <li><b>Activate</b> with your Patreon membership<span id="lynkStep">, or buy on lynk.id (QRIS, e-wallet, bank transfer)</span>.</li>
+    <li><b>Install</b> your game's mod and set your triggers in the <b>Triggers</b> tab.</li>
+    <li><b>Start</b>, connect your LIVE and let chat take over. Problem? Send us <code>launcher.log</code> from the Logs button.</li>
+  </ol>
+  <div class="band">
+    <h2>Ready to hand your viewers the controller?</h2>
+    <p class="sub" style="margin:0 auto 22px">One membership unlocks every mod. New games and effects are added over time.</p>
+    <div class="btns" id="cta2"></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b class="brand" style="font-size:1rem">VankhaMods</b></p>
+  <p>Mods for single-player games you own, for your own streams. Not affiliated with the game developers or TikTok.</p>
+  <p>The launcher and mod files are not code-signed, so Windows may show a SmartScreen warning: click "More info" → "Run anyway".</p>
+</div></footer>
+
 <script>
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const img = (m) => m.appid ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${encodeURIComponent(m.appid)}/header.jpg`
-  : "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 215"><rect width="460" height="215" fill="#1d2230"/><text x="230" y="140" font-size="110" text-anchor="middle">${m.icon || "🎮"}</text></svg>`);   // not on Steam: icon card
+  : "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 215"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123a3e"/><stop offset="1" stop-color="#3a1426"/></linearGradient></defs><rect width="460" height="215" fill="url(#g)"/><text x="230" y="140" font-size="104" text-anchor="middle">${m.icon || "🎮"}</text></svg>`);   // not on Steam: icon card
+const hero = (m) => m.appid ? `https://cdn.cloudflare.steamstatic.com/steam/apps/${encodeURIComponent(m.appid)}/library_hero.jpg` : img(m);
+
+// hero demo: example alerts (real effects of the shipped mods)
+const DEMO = [
+  { game: "Coral Island", appid: "1158160", who: "Budi", gift: "🌹", gname: "Rose x5", fx: "FROZEN SOLID! (10s)" },
+  { game: "Digimon World Next Order", appid: "1530160", who: "Sari", gift: "🦁", gname: "Lion", fx: "Agumon is digivolving!" },
+  { game: "Coral Island", appid: "1158160", who: "Andi", gift: "🍩", gname: "Doughnut", fx: "CHAOS! tiny + turbo + reversed" },
+  { game: "Digimon World Next Order", appid: "1530160", who: "Rina", gift: "🎤", gname: "Mic", fx: "A BOSS Digimon is coming!" },
+  { game: "Coral Island", appid: "1158160", who: "Dewi", gift: "⚡", gname: "Follow", fx: "Struck by lightning!" },
+];
+let di = 0;
+function demo() {
+  const d = DEMO[di++ % DEMO.length];
+  $("#demoGame").textContent = d.game;
+  $("#demoScreen").style.backgroundImage = `url(https://cdn.cloudflare.steamstatic.com/steam/apps/${d.appid}/library_hero.jpg)`;
+  const a = $("#demoAlert"); a.style.animation = "none"; a.offsetHeight; a.style.animation = "";
+  a.innerHTML = `<div class="gift">${d.gift}</div><div><small><b>${esc(d.who)}</b> sent ${esc(d.gname)}</small><div class="fx">${esc(d.fx)}</div></div>`;
+  const c = $("#demoChat"); c.insertAdjacentHTML("afterbegin", `<div><b>${esc(d.who)}</b> sent ${esc(d.gname)} ${d.gift}</div>`);
+  while (c.children.length > 3) c.lastElementChild.remove();
+}
+demo(); setInterval(demo, 3200);
 
 fetch("catalog.json?t=" + Date.now()).then((r) => r.json()).then((cat) => {
   const L = cat.links || {}, lv = cat.launcher;
-  $("#cta").innerHTML =
-    (lv ? `<a class="btn" href="${esc(lv.url)}">Download Launcher<small>v${esc(lv.version)} · Windows</small></a>` : "") +
-    (L.patreon ? `<a class="btn ghost" href="${esc(L.patreon)}">Join on Patreon<small>card / PayPal</small></a>` : "") +
+  const cta = (lv ? `<a class="btn" href="${esc(lv.url)}">⬇ Download Launcher<small>Free · v${esc(lv.version)} · Windows</small></a>` : "") +
+    (L.patreon ? `<a class="btn ghost" href="${esc(L.patreon)}">Join on Patreon<small>card · PayPal</small></a>` : "") +
     (L.lynk ? `<a class="btn alt" href="${esc(L.lynk)}">Buy on lynk.id<small>QRIS · e-wallet · bank</small></a>` : "");
-  $("#tiles").innerHTML = cat.mods.map((m) => `<a class="tile" href="#${esc(m.id)}"><img src="${img(m)}" alt="" loading="lazy">
-    <div><b>${esc(m.name)}</b><br><small>v${esc(m.version)} · ${m.effects.length}+ effects</small></div></a>`).join("");
+  $("#cta").innerHTML = $("#cta2").innerHTML = cta;
+  if (!L.lynk) $("#lynkStep").remove();
+  const games = cat.mods.filter((m) => m.port), apps = cat.mods.filter((m) => !m.port);
+  const nfx = (m) => (m.fx || m.effects || []).length;
+  $("#stats").innerHTML = [[games.length, "games"], [games.reduce((n, m) => n + nfx(m), 0) + "+", "effects"],
+    ["5", "trigger types: gift, follow, share, like, command"], ["1", "app for install, updates and triggers"]]
+    .map(([b, s]) => `<div class="stat"><b class="grad" data-n="${parseInt(b)}" data-suffix="${String(b).replace(/^\d+/, "")}">${b}</b><span>${s}</span></div>`).join("");
+  countUp();
+  const names = games.flatMap((m) => (m.fx || []).map((f) => [f.name, m.name.replace(/ \(.*\)$/, "")]));
+  const half = (a) => a.map(([f, g]) => `<span><b>${esc(f)}</b> · ${esc(g)}</span>`).join("");
+  const a = names.filter((_, i) => i % 2 === 0), b = names.filter((_, i) => i % 2 === 1);
+  $("#mq1").innerHTML = half(a) + half(a); $("#mq2").innerHTML = half(b) + half(b);   // doubled: the loop moves by exactly one copy
+  $("#tiles").innerHTML = cat.mods.map((m) => `<a class="tile spot" href="#${esc(m.id)}"><img src="${img(m)}" alt="" loading="lazy">
+    ${m.port ? `<span class="badge fx">${nfx(m)}+ effects</span>` : `<span class="badge">App · beta</span>`}
+    <div class="info"><b>${esc(m.name)}</b><small>v${esc(m.version)}${m.updated ? " · updated " + esc(m.updated) : ""}</small></div></a>`).join("");
   $("#mods").innerHTML = cat.mods.map((m) => {
     const base = `http://127.0.0.1:${m.port}/`;
-    return `<section class="mod" id="${esc(m.id)}"><header><img src="${img(m)}" alt="">
-      <div><h3>${esc(m.name)}</h3><div class="meta">v${esc(m.version)} · updated ${esc(m.updated || "")}</div>
-      <div class="meta">${esc(m.changelog || "")}</div></div></header>
-      <details open><summary>Effects (TikFinity webhook URLs)</summary>
-      <p class="meta">TikFinity → Actions → Webhook. Change the numbers as you like. <code>{nickname}</code> puts the sender's name in the popup.</p>
+    const chips = (m.fx && m.fx.length ? m.fx.map((f) => `<span class="chip" title="${esc(f.desc)}">${esc(f.name)}</span>`)
+      : (m.effects || []).map(([, d]) => `<span class="chip">${esc(d)}</span>`)).join("");
+    return `<section class="mod" id="${esc(m.id)}"><div class="banner" style="background-image:url('${hero(m)}')"></div><div class="body">
+      <h3>${esc(m.name)}</h3><div class="meta">v${esc(m.version)}${m.updated ? " · updated " + esc(m.updated) : ""}</div>
+      <p class="meta">${esc(m.changelog || "")}</p>
+      ${chips ? `<div class="chips">${chips}</div>` : ""}
+      ${m.port ? `<details><summary>TikFinity webhook URLs (optional)</summary>
+      <p class="meta">The launcher connects to your LIVE by itself. Using TikFinity instead? Actions → Webhook. <code>{nickname}</code> puts the sender's name in the popup.</p>
       <table>${m.effects.map(([e, d]) => { const u = base + e + "?name={nickname}";
-        return `<tr><td><code>${esc(u)}</code><button class="copy" data-u="${esc(u)}">copy</button></td><td>${esc(d)}</td></tr>`; }).join("")}</table></details>
-      <details><summary>How to use</summary><ol>${m.howto.map((h) => `<li>${esc(h)}</li>`).join("")}</ol></details></section>`;
+        return `<tr><td><code>${esc(u)}</code><button class="copy" data-u="${esc(u)}">copy</button></td><td>${esc(d)}</td></tr>`; }).join("")}</table></details>` : ""}
+      <details><summary>How to use</summary><ol class="howto">${m.howto.map((h) => `<li>${esc(h)}</li>`).join("")}</ol></details></div></section>`;
   }).join("");
+  document.querySelectorAll(".mod .banner").forEach((b) => {      // library_hero missing for some games: fall back to the header image
+    const url = b.style.backgroundImage.slice(5, -2), t = new Image();
+    t.onerror = () => { const m = cat.mods.find((x) => x.id === b.parentElement.id); b.style.backgroundImage = `url('${img(m)}')`; };
+    t.src = url;
+  });
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }).catch(() => { $("#tiles").innerHTML = '<p class="meta">Could not load the mod list. Refresh the page.</p>'; });
+
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.addEventListener("pointermove", (e) => {
+  const c = e.target.closest?.(".spot"); if (!c) return;
+  const r = c.getBoundingClientRect();
+  c.style.setProperty("--mx", e.clientX - r.left + "px"); c.style.setProperty("--my", e.clientY - r.top + "px");
+});
+function countUp() {
+  const els = document.querySelectorAll("[data-n]");
+  if (calm || !("IntersectionObserver" in window)) return;
+  const io = new IntersectionObserver((list) => list.forEach((en) => {
+    if (!en.isIntersecting) return;
+    io.unobserve(en.target);
+    const el = en.target, n = +el.dataset.n, suf = el.dataset.suffix, t0 = performance.now();
+    const step = (t) => { const k = Math.min(1, (t - t0) / 1200), v = Math.round(n * (1 - Math.pow(1 - k, 3)));
+      el.textContent = v + suf; if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }), { threshold: .4 });
+  els.forEach((el) => { el.textContent = "0" + el.dataset.suffix; io.observe(el); });
+}
 
 document.addEventListener("click", (e) => {
   const b = e.target.closest("button.copy"); if (!b) return;
