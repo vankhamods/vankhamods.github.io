@@ -3692,6 +3692,390 @@
    "size": 9719875,
    "updated": "2026-12-01",
    "mirror": "https://vankhamods-dl.vankhamods.workers.dev/thief-1.0.zip"
+  },
+  {
+   "id": "goi",
+   "name": "Getting Over It with Bennett Foddy",
+   "appid": "240720",
+   "dest": "",
+   "process": "GettingOverIt.exe",
+   "saves": [],
+   "bridge": "GOIGift.exe",
+   "version": "1.0",
+   "changelog": "First release: 16 effects - viewers throw you down the mountain, soap your hammer, blow you up, rain balls on you, or lift you up.",
+   "port": 21309,
+   "after_install": "Click Start: it opens GOIGift.exe and the game.",
+   "howto": [
+    "Click Install, then Start: it opens GOIGift.exe and the game. Keep the black GOIGift window open.",
+    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Every effect shows the viewer's name on screen; timed effects count down on the left.",
+    "The game saves your climb all the time: where a gift throws you is where your save continues.",
+    "Steam achievements are off while the mod is installed. Uninstall to get them back."
+   ],
+   "effects": [
+    [
+     "fall",
+     "Diogenes is thrown down the mountain, checkpoints back"
+    ],
+    [
+     "reset",
+     "All the way back to the bottom (brutal!)"
+    ],
+    [
+     "slippery",
+     "The hammer cannot grip the rocks"
+    ],
+    [
+     "heavy",
+     "Gravity doubles"
+    ],
+    [
+     "wind",
+     "Gusts blow the pot sideways"
+    ],
+    [
+     "boom",
+     "The pot is blown into the air"
+    ],
+    [
+     "quake",
+     "The screen shakes and the pot keeps bouncing"
+    ],
+    [
+     "invert",
+     "Mouse movement is reversed"
+    ],
+    [
+     "chaos",
+     "Mouse sensitivity jumps around"
+    ],
+    [
+     "drunk",
+     "The camera sways and tilts"
+    ],
+    [
+     "flip",
+     "The whole world turns upside down"
+    ],
+    [
+     "balls",
+     "Colorful balls rain from the sky"
+    ],
+    [
+     "lift",
+     "Diogenes jumps checkpoints up the mountain"
+    ],
+    [
+     "moon",
+     "Low gravity"
+    ],
+    [
+     "sticky",
+     "The hammer grips everything"
+    ],
+    [
+     "brake",
+     "The pot is locked in place for a moment"
+    ]
+   ],
+   "configs": [
+    "GOIGift.txt",
+    "BepInEx/config/BepInEx.cfg"
+   ],
+   "fx": [
+    {
+     "id": "fall",
+     "name": "Thrown down",
+     "cat": "Sabotage",
+     "desc": "Diogenes is thrown down the mountain, checkpoints back",
+     "template": "fall:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Checkpoints",
+       "type": "int",
+       "min": 1,
+       "max": 10,
+       "default": 1,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "reset",
+     "name": "Back to the start",
+     "cat": "Sabotage",
+     "desc": "All the way back to the bottom (brutal!)",
+     "template": "reset",
+     "params": []
+    },
+    {
+     "id": "slippery",
+     "name": "Slippery hammer",
+     "cat": "Sabotage",
+     "desc": "The hammer cannot grip the rocks",
+     "template": "slippery:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "heavy",
+     "name": "Heavy gravity",
+     "cat": "Sabotage",
+     "desc": "Gravity doubles",
+     "template": "heavy:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "wind",
+     "name": "Storm wind",
+     "cat": "Sabotage",
+     "desc": "Gusts blow the pot sideways",
+     "template": "wind:{secs}:{power}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 10,
+       "unit": "s"
+      },
+      {
+       "k": "power",
+       "label": "Strength",
+       "type": "int",
+       "min": 20,
+       "max": 120,
+       "default": 60,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "boom",
+     "name": "Explosion",
+     "cat": "Sabotage",
+     "desc": "The pot is blown into the air",
+     "template": "boom:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Strength",
+       "type": "int",
+       "min": 5,
+       "max": 40,
+       "default": 18,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "quake",
+     "name": "Earthquake",
+     "cat": "Sabotage",
+     "desc": "The screen shakes and the pot keeps bouncing",
+     "template": "quake:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 30,
+       "default": 6,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "invert",
+     "name": "Reversed mouse",
+     "cat": "Sabotage",
+     "desc": "Mouse movement is reversed",
+     "template": "invert:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "chaos",
+     "name": "Mouse chaos",
+     "cat": "Sabotage",
+     "desc": "Mouse sensitivity jumps around",
+     "template": "chaos:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "drunk",
+     "name": "Drunk camera",
+     "cat": "Sabotage",
+     "desc": "The camera sways and tilts",
+     "template": "drunk:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "flip",
+     "name": "Upside down",
+     "cat": "Sabotage",
+     "desc": "The whole world turns upside down",
+     "template": "flip:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 10,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "balls",
+     "name": "Ball rain",
+     "cat": "Sabotage",
+     "desc": "Colorful balls rain from the sky",
+     "template": "balls:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Balls",
+       "type": "int",
+       "min": 1,
+       "max": 40,
+       "default": 12,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "lift",
+     "name": "Lift up",
+     "cat": "Help",
+     "desc": "Diogenes jumps checkpoints up the mountain",
+     "template": "lift:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Checkpoints",
+       "type": "int",
+       "min": 1,
+       "max": 10,
+       "default": 1,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "moon",
+     "name": "Moon gravity",
+     "cat": "Help",
+     "desc": "Low gravity",
+     "template": "moon:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "sticky",
+     "name": "Sticky hammer",
+     "cat": "Help",
+     "desc": "The hammer grips everything",
+     "template": "sticky:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "brake",
+     "name": "Pot lock",
+     "cat": "Help",
+     "desc": "The pot is locked in place for a moment",
+     "template": "brake:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 20,
+       "default": 6,
+       "unit": "s"
+      }
+     ]
+    }
+   ],
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/goi-v1.0/goi-1.0.zip",
+   "sha256": "ab27bb9bceeb39d04ebd1d5316531cafe912a714c89c17b4b4454123472e4c37",
+   "size": 9719064,
+   "updated": "2026-12-01",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/goi-1.0.zip"
   }
  ],
  "links": {
