@@ -138,6 +138,8 @@
   .tile .info small { color:var(--dim); display:block; margin-top:2px }
   .badge { position:absolute; top:10px; left:10px; background:rgba(0,0,0,.7); border:1px solid rgba(255,255,255,.15); color:#fff; font-size:.75rem; font-weight:600; padding:3px 9px; border-radius:99px }
   .badge.fx { left:auto; right:10px; background:var(--c2); border:0 }
+  .badge.soon { background:linear-gradient(90deg, var(--c1), var(--c3)); color:#0b0b12; border:0; animation:soonPulse 2.4s ease-in-out infinite }
+  @keyframes soonPulse { 50% { box-shadow:0 0 16px rgba(37,244,238,.55) } }
 
   .mod { background:var(--card); border:1px solid var(--line); border-radius:22px; margin:22px 0; overflow:hidden; scroll-margin-top:76px }
   .mod .banner { position:relative; height:150px; background:var(--code) center/cover no-repeat }
@@ -226,7 +228,7 @@
   <div class="kicker">Games</div>
   <h2>Pick your chaos</h2>
   <p class="sub">Every effect is tested in the real game before it ships. Click a game to see all of its effects.</p>
-  <div class="grid" id="tiles"><a class="tile" href="digimon-world-next-order-tiktok-gift-mod/"><b>Digimon World Next Order</b> Bits; Item; Feed; Digivolve; Mood; De-digivolve; Sukamon; Poop; Sleep; Wild Digimon; Hunger; Lifespan</a><a class="tile" href="coral-island-tiktok-gift-mod/"><b>Coral Island</b> Gold; Coin rain; Item; Full heal; Energy; Friendship; Freeze; Lightning strike; Giant / tiny; Speed; Reversed controls; Spin</a><a class="tile" href="crash-team-racing-nitro-fueled-tiktok-gift-mod/"><b>Crash Team Racing Nitro-Fueled (PC port)</b> +5 Wumpa; Random item; Turbo boost; Juiced turbo; Bomb; Homing missile; TNT crate; Beaker; Aku Aku / Uka Uka mask; Clock; Turbo; Warp orb</a><a class="tile" href="bully-scholarship-edition-tiktok-gift-mod/"><b>Bully: Scholarship Edition</b> Attack; Trouble meter full; Hurt; Steal money; Freeze; Explosion; Blackout; Broken lens; Humiliation; Costume; Toilet explosion; Fireworks</a></div>
+  <div class="grid" id="tiles"><a class="tile" href="digimon-world-next-order-tiktok-gift-mod/"><b>Digimon World Next Order</b> Bits; Item; Feed; Digivolve; Mood; De-digivolve; Sukamon; Poop; Sleep; Wild Digimon; Hunger; Lifespan</a><a class="tile" href="coral-island-tiktok-gift-mod/"><b>Coral Island</b> Gold; Coin rain; Item; Full heal; Energy; Friendship; Freeze; Lightning strike; Giant / tiny; Speed; Reversed controls; Spin</a><a class="tile" href="crash-team-racing-nitro-fueled-tiktok-gift-mod/"><b>Crash Team Racing Nitro-Fueled (PC port)</b> +5 Wumpa; Random item; Turbo boost; Juiced turbo; Bomb; Homing missile; TNT crate; Beaker; Aku Aku / Uka Uka mask; Clock; Turbo; Warp orb</a><a class="tile" href="bully-scholarship-edition-tiktok-gift-mod/"><b>Bully: Scholarship Edition</b> Attack; Trouble meter full; Hurt; Steal money; Freeze; Explosion; Blackout; Broken lens; Humiliation; Costume; Toilet explosion; Fireworks</a><a class="tile" href="cities-skylines-tiktok-gift-mod/"><b>Cities: Skylines</b> Meteor; Meteor shower; Tornado; Earthquake; Tsunami; Sinkhole; Thunderstorm; Forest fire; Building fire; Building collapse; Random disaster; Thanos snap</a></div>
 </div></section>
 
 <section class="block" id="how"><div class="wrap">
@@ -247,7 +249,7 @@
 
 <footer><div class="wrap">
   <p><b class="brand" style="font-size:1rem">VankhaMods</b></p>
-  <p>Games: <a href="digimon-world-next-order-tiktok-gift-mod/">Digimon World Next Order TikTok gift mod</a> · <a href="coral-island-tiktok-gift-mod/">Coral Island TikTok gift mod</a> · <a href="crash-team-racing-nitro-fueled-tiktok-gift-mod/">Crash Team Racing Nitro-Fueled TikTok gift mod</a> · <a href="bully-scholarship-edition-tiktok-gift-mod/">Bully: Scholarship Edition TikTok gift mod</a></p>
+  <p>Games: <a href="digimon-world-next-order-tiktok-gift-mod/">Digimon World Next Order TikTok gift mod</a> · <a href="coral-island-tiktok-gift-mod/">Coral Island TikTok gift mod</a> · <a href="crash-team-racing-nitro-fueled-tiktok-gift-mod/">Crash Team Racing Nitro-Fueled TikTok gift mod</a> · <a href="bully-scholarship-edition-tiktok-gift-mod/">Bully: Scholarship Edition TikTok gift mod</a> · <a href="cities-skylines-tiktok-gift-mod/">Cities: Skylines TikTok gift mod</a></p>
   <p>Mods for single-player games you own, for your own streams. Not affiliated with the game developers or TikTok.</p>
   <p>The launcher and mod files are not code-signed, so Windows may show a SmartScreen warning: click "More info" → "Run anyway".</p>
 </div></footer>
@@ -299,9 +301,10 @@ fetch("catalog.json?t=" + Date.now()).then((r) => r.json()).then((cat) => {
   const a = names.filter((_, i) => i % 2 === 0), b = names.filter((_, i) => i % 2 === 1);
   $("#mq1").innerHTML = half(a) + half(a); $("#mq2").innerHTML = half(b) + half(b);   // doubled: the loop moves by exactly one copy
   const page = (m) => m.fx && m.fx.length ? gameSlug(m) + "/" : "#" + m.id;     // each game has its own page
-  $("#tiles").innerHTML = cat.mods.map((m) => `<a class="tile spot" href="${esc(page(m))}"><img src="${img(m)}" alt="" loading="lazy">
+  $("#tiles").innerHTML = cat.mods.concat(cat.soon || []).map((m) => `<a class="tile spot" href="${esc(page(m))}"><img src="${img(m)}" alt="" loading="lazy">
+    ${m.soon ? `<span class="badge soon">Coming soon</span>` : ""}
     ${m.port ? `<span class="badge fx">${nfx(m)}+ effects</span>` : `<span class="badge">App · beta</span>`}
-    <div class="info"><b>${esc(m.name)}</b><small>v${esc(m.version)}${m.updated ? " · updated " + esc(m.updated) : ""}</small></div></a>`).join("");
+    <div class="info"><b>${esc(m.name)}</b><small>${m.soon ? "In testing · coming soon" : `v${esc(m.version)}${m.updated ? " · updated " + esc(m.updated) : ""}`}</small></div></a>`).join("");
   // old links to a game section (/#bully, the launcher's "Full guide") now open that game's page
   const linked = location.hash && cat.mods.find((m) => m.id === location.hash.slice(1) && m.fx && m.fx.length);
   if (linked) location.replace(gameSlug(linked) + "/");

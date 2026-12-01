@@ -2105,5 +2105,605 @@
    "updated": "2026-11-29",
    "mirror": ""
   }
+ ],
+ "soon": [
+  {
+   "id": "cities",
+   "name": "Cities: Skylines",
+   "appid": "255710",
+   "dest": "Files/Mods/VankhaGift",
+   "process": "Cities.exe",
+   "saves": [],
+   "bridge": "CitiesGift.exe",
+   "version": "1.0",
+   "changelog": "Coming soon: meteors, meteor showers, tornadoes, tsunamis, Thanos snap, blackouts and more.",
+   "port": 21303,
+   "after_install": "Start the game, open Content Manager > Mods and switch on \"VankhaMods Gift Mod\" once.",
+   "howto": [
+    "You need the Natural Disasters DLC for the disaster effects.",
+    "Click Install, then start the game once and switch on \"VankhaMods Gift Mod\" in Content Manager > Mods.",
+    "Click Start: it opens CitiesGift.exe and the game. Keep the CitiesGift window open while you stream.",
+    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Load a city: the camera flies to each disaster and the viewer's name shows on screen.",
+    "Disasters destroy buildings and your city autosaves: play a copy of your city if you want to keep the original."
+   ],
+   "effects": [
+    [
+     "meteor",
+     "The camera flies to a spot in the city, then a meteor hits it"
+    ],
+    [
+     "shower",
+     "The camera zooms out and meteors rain on the whole city"
+    ],
+    [
+     "tornado",
+     "A tornado tears through the city"
+    ],
+    [
+     "earthquake",
+     "The ground shakes and buildings crack"
+    ],
+    [
+     "tsunami",
+     "A giant wave rolls in from the sea (it takes a while to arrive)"
+    ],
+    [
+     "sinkhole",
+     "The ground opens up under the city"
+    ],
+    [
+     "thunderstorm",
+     "Lightning strikes start fires"
+    ],
+    [
+     "forestfire",
+     "Trees on the edge of the city catch fire"
+    ],
+    [
+     "fire",
+     "A random building bursts into flames"
+    ],
+    [
+     "collapse",
+     "A random building collapses"
+    ],
+    [
+     "disaster",
+     "One of the disasters above, picked at random"
+    ],
+    [
+     "thanos",
+     "That share of residents vanishes"
+    ],
+    [
+     "plague",
+     "Residents get sick"
+    ],
+    [
+     "trash",
+     "Garbage piles up in every building"
+    ],
+    [
+     "crime",
+     "Crime rises in every building"
+    ],
+    [
+     "blackout",
+     "Power plants switch off"
+    ],
+    [
+     "drought",
+     "Water pumps switch off"
+    ],
+    [
+     "pause",
+     "The whole simulation stops"
+    ],
+    [
+     "shake",
+     "Shakes the camera"
+    ],
+    [
+     "money",
+     "Gives money to the city (a negative amount steals it)"
+    ],
+    [
+     "cure",
+     "Every sick resident gets healthy"
+    ],
+    [
+     "expand",
+     "Unlocks a map tile next to the city for free"
+    ],
+    [
+     "rain",
+     "Rain over the city"
+    ],
+    [
+     "fog",
+     "Thick fog"
+    ],
+    [
+     "rainbow",
+     "A rainbow over the city"
+    ],
+    [
+     "night",
+     "Jumps to night (day/night cycle must be on)"
+    ],
+    [
+     "day",
+     "Jumps to day"
+    ],
+    [
+     "speed",
+     "Sets the speed buttons (1-3)"
+    ]
+   ],
+   "configs": [
+    "CitiesGift.txt"
+   ],
+   "fx": [
+    {
+     "id": "meteor",
+     "name": "Meteor",
+     "cat": "Disasters",
+     "desc": "The camera flies to a spot in the city, then a meteor hits it",
+     "template": "meteor:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Size",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 60,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "shower",
+     "name": "Meteor shower",
+     "cat": "Disasters",
+     "desc": "The camera zooms out and meteors rain on the whole city",
+     "template": "shower:{n}:{power}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Meteors",
+       "type": "int",
+       "min": 1,
+       "max": 50,
+       "default": 15,
+       "unit": ""
+      },
+      {
+       "k": "power",
+       "label": "Size",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 15,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "tornado",
+     "name": "Tornado",
+     "cat": "Disasters",
+     "desc": "A tornado tears through the city",
+     "template": "tornado:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Size",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 50,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "earthquake",
+     "name": "Earthquake",
+     "cat": "Disasters",
+     "desc": "The ground shakes and buildings crack",
+     "template": "earthquake:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Size",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 50,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "tsunami",
+     "name": "Tsunami",
+     "cat": "Disasters",
+     "desc": "A giant wave rolls in from the sea (it takes a while to arrive)",
+     "template": "tsunami:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Size",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 50,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "sinkhole",
+     "name": "Sinkhole",
+     "cat": "Disasters",
+     "desc": "The ground opens up under the city",
+     "template": "sinkhole:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Size",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 50,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "thunderstorm",
+     "name": "Thunderstorm",
+     "cat": "Disasters",
+     "desc": "Lightning strikes start fires",
+     "template": "thunderstorm:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Size",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 50,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "forestfire",
+     "name": "Forest fire",
+     "cat": "Disasters",
+     "desc": "Trees on the edge of the city catch fire",
+     "template": "forestfire:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Size",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 50,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "fire",
+     "name": "Building fire",
+     "cat": "Disasters",
+     "desc": "A random building bursts into flames",
+     "template": "fire",
+     "params": []
+    },
+    {
+     "id": "collapse",
+     "name": "Building collapse",
+     "cat": "Disasters",
+     "desc": "A random building collapses",
+     "template": "collapse",
+     "params": []
+    },
+    {
+     "id": "disaster",
+     "name": "Random disaster",
+     "cat": "Disasters",
+     "desc": "One of the disasters above, picked at random",
+     "template": "disaster:random:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Size",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 50,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "thanos",
+     "name": "Thanos snap",
+     "cat": "City chaos",
+     "desc": "That share of residents vanishes",
+     "template": "thanos:{pct}",
+     "params": [
+      {
+       "k": "pct",
+       "label": "Residents",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 50,
+       "unit": "%"
+      }
+     ]
+    },
+    {
+     "id": "plague",
+     "name": "Plague",
+     "cat": "City chaos",
+     "desc": "Residents get sick",
+     "template": "plague:{pct}",
+     "params": [
+      {
+       "k": "pct",
+       "label": "Residents",
+       "type": "int",
+       "min": 1,
+       "max": 100,
+       "default": 30,
+       "unit": "%"
+      }
+     ]
+    },
+    {
+     "id": "trash",
+     "name": "Garbage pile-up",
+     "cat": "City chaos",
+     "desc": "Garbage piles up in every building",
+     "template": "trash:{amount}",
+     "params": [
+      {
+       "k": "amount",
+       "label": "Garbage",
+       "type": "int",
+       "min": 100,
+       "max": 60000,
+       "default": 1500,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "crime",
+     "name": "Crime wave",
+     "cat": "City chaos",
+     "desc": "Crime rises in every building",
+     "template": "crime:{amount}",
+     "params": [
+      {
+       "k": "amount",
+       "label": "Crime",
+       "type": "int",
+       "min": 50,
+       "max": 60000,
+       "default": 500,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "blackout",
+     "name": "Blackout",
+     "cat": "City chaos",
+     "desc": "Power plants switch off",
+     "template": "blackout:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 5,
+       "max": 600,
+       "default": 30,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "drought",
+     "name": "Water outage",
+     "cat": "City chaos",
+     "desc": "Water pumps switch off",
+     "template": "drought:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 5,
+       "max": 600,
+       "default": 30,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "pause",
+     "name": "Freeze the city",
+     "cat": "City chaos",
+     "desc": "The whole simulation stops",
+     "template": "pause:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 10,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "shake",
+     "name": "Screen shake",
+     "cat": "City chaos",
+     "desc": "Shakes the camera",
+     "template": "shake:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 30,
+       "default": 4,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "money",
+     "name": "Money",
+     "cat": "Help",
+     "desc": "Gives money to the city (a negative amount steals it)",
+     "template": "money:{amount}",
+     "params": [
+      {
+       "k": "amount",
+       "label": "Amount",
+       "type": "int",
+       "min": -1000000,
+       "max": 1000000,
+       "default": 10000,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "cure",
+     "name": "Cure everyone",
+     "cat": "Help",
+     "desc": "Every sick resident gets healthy",
+     "template": "cure",
+     "params": []
+    },
+    {
+     "id": "expand",
+     "name": "New map tile",
+     "cat": "Help",
+     "desc": "Unlocks a map tile next to the city for free",
+     "template": "expand",
+     "params": []
+    },
+    {
+     "id": "rain",
+     "name": "Rain",
+     "cat": "Weather & time",
+     "desc": "Rain over the city",
+     "template": "rain:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 10,
+       "max": 600,
+       "default": 60,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "fog",
+     "name": "Fog",
+     "cat": "Weather & time",
+     "desc": "Thick fog",
+     "template": "fog:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 10,
+       "max": 600,
+       "default": 60,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "rainbow",
+     "name": "Rainbow",
+     "cat": "Weather & time",
+     "desc": "A rainbow over the city",
+     "template": "rainbow:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 5,
+       "max": 600,
+       "default": 30,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "night",
+     "name": "Night",
+     "cat": "Weather & time",
+     "desc": "Jumps to night (day/night cycle must be on)",
+     "template": "night",
+     "params": []
+    },
+    {
+     "id": "day",
+     "name": "Day",
+     "cat": "Weather & time",
+     "desc": "Jumps to day",
+     "template": "day",
+     "params": []
+    },
+    {
+     "id": "speed",
+     "name": "Game speed",
+     "cat": "Weather & time",
+     "desc": "Sets the speed buttons (1-3)",
+     "template": "speed:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Speed",
+       "type": "int",
+       "min": 1,
+       "max": 3,
+       "default": 3,
+       "unit": ""
+      }
+     ]
+    }
+   ],
+   "install_note": {
+    "title": "Natural Disasters DLC needed",
+    "text": "This mod needs the Natural Disasters DLC for Cities: Skylines. Without it meteors, tornadoes, earthquakes and the other disasters do nothing."
+   },
+   "soon": true
+  }
  ]
 }
