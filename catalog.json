@@ -4606,6 +4606,320 @@
    "size": 17831730,
    "updated": "2026-12-01",
    "mirror": "https://vankhamods-dl.vankhamods.workers.dev/chained-1.0.zip"
+  },
+  {
+   "id": "mslug3",
+   "name": "Metal Slug 3",
+   "appid": "250180",
+   "dest": "",
+   "process": "mslug3.exe",
+   "saves": [],
+   "bridge": "MetalSlugGift.exe",
+   "version": "1.0",
+   "changelog": "First release: 12 effects - viewers turn you into a zombie, steal your weapon and bombs, or call an airstrike, a grenade barrage, super weapons, bombs, lives and invincibility.",
+   "port": 21306,
+   "after_install": "Click Start: it opens MetalSlugGift.exe and the game.",
+   "howto": [
+    "Click Install, then Start: it opens MetalSlugGift.exe and the game. Keep the black MetalSlugGift window open.",
+    "Play a mission as player 1.",
+    "Airstrike and grenade barrage press your grenade key for you (read from the game's key settings): keep the game window in front.",
+    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Gifts that arrive while you are dead or respawning wait up to 60 seconds.",
+    "The score is never changed by the mod."
+   ],
+   "effects": [
+    [
+     "zombie:20",
+     "You turn into a zombie: slow, but your blood vomit hits hard"
+    ],
+    [
+     "pistol",
+     "Your weapon is taken away: back to the pistol"
+    ],
+    [
+     "nobomb",
+     "All your bombs are gone"
+    ],
+    [
+     "loselife:1",
+     "Takes lives away (the counter redraws after your next death)"
+    ],
+    [
+     "weapon:random",
+     "A weapon with ammo, picked by you or at random"
+    ],
+    [
+     "airstrike:6",
+     "Bombs fall from the sky one after another, from the left edge of the screen to the right"
+    ],
+    [
+     "barrage:4",
+     "You throw grenades non-stop: explosions in front of you (free, your bomb count stays)"
+    ],
+    [
+     "bomb:10",
+     "Extra bombs"
+    ],
+    [
+     "ammo:100",
+     "More ammo for the weapon you hold"
+    ],
+    [
+     "life:1",
+     "Extra lives (the counter redraws after your next death)"
+    ],
+    [
+     "god:15",
+     "Nothing can hurt you for a while"
+    ],
+    [
+     "cure",
+     "A zombie turns back into a human"
+    ]
+   ],
+   "configs": [
+    "MetalSlugGift.txt"
+   ],
+   "fx": [
+    {
+     "id": "zombie",
+     "name": "Zombie",
+     "cat": "Sabotage",
+     "desc": "You turn into a zombie: slow, but your blood vomit hits hard",
+     "template": "zombie:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration (0 = until cured)",
+       "type": "int",
+       "min": 0,
+       "max": 600,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "pistol",
+     "name": "Weapon stolen",
+     "cat": "Sabotage",
+     "desc": "Your weapon is taken away: back to the pistol",
+     "template": "pistol",
+     "params": []
+    },
+    {
+     "id": "nobomb",
+     "name": "No bombs",
+     "cat": "Sabotage",
+     "desc": "All your bombs are gone",
+     "template": "nobomb",
+     "params": []
+    },
+    {
+     "id": "loselife",
+     "name": "Lose a life",
+     "cat": "Sabotage",
+     "desc": "Takes lives away (the counter redraws after your next death)",
+     "template": "loselife:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Lives",
+       "type": "int",
+       "min": 1,
+       "max": 9,
+       "default": 1,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "weapon",
+     "name": "Weapon drop",
+     "cat": "Help",
+     "desc": "A weapon with ammo, picked by you or at random",
+     "template": "weapon:{w}",
+     "params": [
+      {
+       "k": "w",
+       "label": "Weapon",
+       "type": "choice",
+       "default": "random",
+       "options": [
+        {
+         "v": "random",
+         "l": "Random"
+        },
+        {
+         "v": "super",
+         "l": "Random SUPER weapon"
+        },
+        {
+         "v": "hmg",
+         "l": "Heavy Machine Gun"
+        },
+        {
+         "v": "rocket",
+         "l": "Rocket Launcher"
+        },
+        {
+         "v": "shotgun",
+         "l": "Shotgun"
+        },
+        {
+         "v": "flame",
+         "l": "Flame Shot"
+        },
+        {
+         "v": "lizard",
+         "l": "Iron Lizard"
+        },
+        {
+         "v": "superhmg",
+         "l": "Super Heavy Machine Gun"
+        },
+        {
+         "v": "superrocket",
+         "l": "Super Rocket Launcher"
+        },
+        {
+         "v": "supershotgun",
+         "l": "Super Shotgun"
+        },
+        {
+         "v": "superflame",
+         "l": "Super Flame Shot"
+        },
+        {
+         "v": "superlizard",
+         "l": "Super Iron Lizard"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "airstrike",
+     "name": "Airstrike",
+     "cat": "Help",
+     "desc": "Bombs fall from the sky one after another, from the left edge of the screen to the right",
+     "template": "airstrike:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Bombs",
+       "type": "int",
+       "min": 2,
+       "max": 12,
+       "default": 6,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "barrage",
+     "name": "Grenade barrage",
+     "cat": "Help",
+     "desc": "You throw grenades non-stop: explosions in front of you (free, your bomb count stays)",
+     "template": "barrage:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 15,
+       "default": 4,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "bomb",
+     "name": "Bombs",
+     "cat": "Help",
+     "desc": "Extra bombs",
+     "template": "bomb:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Bombs",
+       "type": "int",
+       "min": 1,
+       "max": 99,
+       "default": 10,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "ammo",
+     "name": "Ammo",
+     "cat": "Help",
+     "desc": "More ammo for the weapon you hold",
+     "template": "ammo:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Ammo",
+       "type": "int",
+       "min": 10,
+       "max": 999,
+       "default": 100,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "life",
+     "name": "Extra life",
+     "cat": "Help",
+     "desc": "Extra lives (the counter redraws after your next death)",
+     "template": "life:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Lives",
+       "type": "int",
+       "min": 1,
+       "max": 9,
+       "default": 1,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "god",
+     "name": "Invincible",
+     "cat": "Help",
+     "desc": "Nothing can hurt you for a while",
+     "template": "god:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 300,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "cure",
+     "name": "Cure",
+     "cat": "Help",
+     "desc": "A zombie turns back into a human",
+     "template": "cure",
+     "params": []
+    }
+   ],
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mslug3-v1.0/mslug3-1.0.zip",
+   "sha256": "83a309eef3e1faff286f43079712e2bb9604f92843e7edf138729ac667401f56",
+   "size": 9075427,
+   "updated": "2026-12-01",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/mslug3-1.0.zip"
   }
  ],
  "links": {
