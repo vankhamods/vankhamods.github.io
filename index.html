@@ -227,7 +227,6 @@
   <h2>Pick your chaos</h2>
   <p class="sub">Every effect is tested in the real game before it ships. Click a game to see all of its effects.</p>
   <div class="grid" id="tiles"><a class="tile" href="digimon-world-next-order-tiktok-gift-mod/"><b>Digimon World Next Order</b> Bits; Item; Feed; Digivolve; Mood; De-digivolve; Sukamon; Poop; Sleep; Wild Digimon; Hunger; Lifespan</a><a class="tile" href="coral-island-tiktok-gift-mod/"><b>Coral Island</b> Gold; Coin rain; Item; Full heal; Energy; Friendship; Freeze; Lightning strike; Giant / tiny; Speed; Reversed controls; Spin</a><a class="tile" href="crash-team-racing-nitro-fueled-tiktok-gift-mod/"><b>Crash Team Racing Nitro-Fueled (PC port)</b> +5 Wumpa; Random item; Turbo boost; Juiced turbo; Bomb; Homing missile; TNT crate; Beaker; Aku Aku / Uka Uka mask; Clock; Turbo; Warp orb</a><a class="tile" href="bully-scholarship-edition-tiktok-gift-mod/"><b>Bully: Scholarship Edition</b> Attack; Trouble meter full; Hurt; Steal money; Freeze; Explosion; Blackout; Broken lens; Humiliation; Costume; Toilet explosion; Fireworks</a></div>
-  <div id="mods"></div>
 </div></section>
 
 <section class="block" id="how"><div class="wrap">
@@ -299,30 +298,14 @@ fetch("catalog.json?t=" + Date.now()).then((r) => r.json()).then((cat) => {
   const half = (a) => a.map(([f, g]) => `<span><b>${esc(f)}</b> · ${esc(g)}</span>`).join("");
   const a = names.filter((_, i) => i % 2 === 0), b = names.filter((_, i) => i % 2 === 1);
   $("#mq1").innerHTML = half(a) + half(a); $("#mq2").innerHTML = half(b) + half(b);   // doubled: the loop moves by exactly one copy
-  $("#tiles").innerHTML = cat.mods.map((m) => `<a class="tile spot" href="#${esc(m.id)}"><img src="${img(m)}" alt="" loading="lazy">
+  const page = (m) => m.fx && m.fx.length ? gameSlug(m) + "/" : "#" + m.id;     // each game has its own page
+  $("#tiles").innerHTML = cat.mods.map((m) => `<a class="tile spot" href="${esc(page(m))}"><img src="${img(m)}" alt="" loading="lazy">
     ${m.port ? `<span class="badge fx">${nfx(m)}+ effects</span>` : `<span class="badge">App · beta</span>`}
     <div class="info"><b>${esc(m.name)}</b><small>v${esc(m.version)}${m.updated ? " · updated " + esc(m.updated) : ""}</small></div></a>`).join("");
-  $("#mods").innerHTML = cat.mods.map((m) => {
-    const base = `http://127.0.0.1:${m.port}/`;
-    const chips = (m.fx && m.fx.length ? m.fx.map((f) => `<span class="chip" title="${esc(f.desc)}">${esc(f.name)}</span>`)
-      : (m.effects || []).map(([, d]) => `<span class="chip">${esc(d)}</span>`)).join("");
-    return `<section class="mod" id="${esc(m.id)}"><div class="banner" style="background-image:url('${hero(m)}')"></div><div class="body">
-      <h3>${esc(m.name)}</h3><div class="meta">v${esc(m.version)}${m.updated ? " · updated " + esc(m.updated) : ""}</div>
-      ${m.fx && m.fx.length ? `<a class="gpage" href="${gameSlug(m)}/">Full game page: all effects, setup and FAQ →</a>` : ""}
-      <p class="meta">${esc(m.changelog || "")}</p>
-      ${chips ? `<div class="chips">${chips}</div>` : ""}
-      ${m.port ? `<details><summary>Advanced: webhook URLs (for other tools)</summary>
-      <p class="meta">The launcher connects to your LIVE by itself. Using another stream tool? Point its Webhook action at these URLs. <code>{nickname}</code> puts the sender's name in the popup.</p>
-      <table>${m.effects.map(([e, d]) => { const u = base + e + "?name={nickname}";
-        return `<tr><td><code>${esc(u)}</code><button class="copy" data-u="${esc(u)}">copy</button></td><td>${esc(d)}</td></tr>`; }).join("")}</table></details>` : ""}
-      <details><summary>How to use</summary><ol class="howto">${m.howto.map((h) => `<li>${esc(h)}</li>`).join("")}</ol></details></div></section>`;
-  }).join("");
-  document.querySelectorAll(".mod .banner").forEach((b) => {      // library_hero missing for some games: fall back to the header image
-    const url = b.style.backgroundImage.slice(5, -2), t = new Image();
-    t.onerror = () => { const m = cat.mods.find((x) => x.id === b.parentElement.id); b.style.backgroundImage = `url('${img(m)}')`; };
-    t.src = url;
-  });
-  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  // old links to a game section (/#bully, the launcher's "Full guide") now open that game's page
+  const linked = location.hash && cat.mods.find((m) => m.id === location.hash.slice(1) && m.fx && m.fx.length);
+  if (linked) location.replace(gameSlug(linked) + "/");
+  else if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }).catch(() => { $("#tiles").innerHTML = '<p class="meta">Could not load the mod list. Refresh the page.</p>'; });
 
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
