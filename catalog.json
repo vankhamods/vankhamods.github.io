@@ -2198,7 +2198,7 @@
     ],
     [
      "pause",
-     "The whole simulation stops"
+     "The whole city freezes under a layer of ice with a big countdown (more gifts add time)"
     ],
     [
      "shake",
@@ -2544,7 +2544,7 @@
      "id": "pause",
      "name": "Freeze the city",
      "cat": "City chaos",
-     "desc": "The whole simulation stops",
+     "desc": "The whole city freezes under a layer of ice with a big countdown (more gifts add time)",
      "template": "pause:{secs}",
      "params": [
       {
