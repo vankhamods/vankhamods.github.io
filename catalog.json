@@ -4615,7 +4615,7 @@
    "process": "mslug3.exe",
    "saves": [],
    "bridge": "MetalSlugGift.exe",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "changelog": "Weapon gifts fixed: the right weapons (Laser and Super Grenade added, big versions renamed), random picks from all 7 weapons, and the weapon shows in your hands.",
    "port": 21306,
    "after_install": "Click Start: it opens MetalSlugGift.exe and the game.",
@@ -4923,11 +4923,11 @@
      "params": []
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mslug3-v1.0.1/mslug3-1.0.1.zip",
-   "sha256": "bf493f9a9f01c4250a5db16297d661b0a31c6d35adba553e439e90d806ca4c44",
-   "size": 9076399,
-   "updated": "2026-12-01",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/mslug3-1.0.1.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mslug3-v1.0.2/mslug3-1.0.2.zip",
+   "sha256": "c7f6d2403d8c35af9a99e270620ef4a7c54ad87cdecbcdd278179a8fa733191f",
+   "size": 9076549,
+   "updated": "2026-12-02",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/mslug3-1.0.2.zip"
   }
  ],
  "links": {
