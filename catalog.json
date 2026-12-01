@@ -448,7 +448,7 @@
      "frozen in an ice block for 10 s"
     ],
     [
-     "lightning",
+     "lightning:50",
      "struck by lightning: shocked, charred black, -energy"
     ],
     [
@@ -2065,8 +2065,8 @@
    "process": "Cities.exe",
    "saves": [],
    "bridge": "CitiesGift.exe",
-   "version": "1.0",
-   "changelog": "First release: 28 effects - meteors, meteor showers, tornadoes, earthquakes, sinkholes, a frozen city, Thanos snap, blackouts and more.",
+   "version": "1.0.1",
+   "changelog": "Tornadoes now appear about 1 second after the camera arrives (was 2-3 s).",
    "port": 21303,
    "after_install": "Start the game, open Content Manager > Mods and switch on \"VankhaMods Gift Mod\" once.",
    "howto": [
@@ -2079,35 +2079,35 @@
    ],
    "effects": [
     [
-     "meteor",
+     "meteor:60",
      "The camera flies to a spot in the city, then a meteor hits it"
     ],
     [
-     "shower",
+     "shower:15:15",
      "The camera zooms out and meteors rain on the whole city"
     ],
     [
-     "tornado",
+     "tornado:50",
      "A tornado tears through the city"
     ],
     [
-     "earthquake",
+     "earthquake:50",
      "The ground shakes and buildings crack"
     ],
     [
-     "tsunami",
+     "tsunami:50",
      "A giant wave rolls in from the sea (it takes a while to arrive)"
     ],
     [
-     "sinkhole",
+     "sinkhole:50",
      "The ground opens up under the city"
     ],
     [
-     "thunderstorm",
+     "thunderstorm:50",
      "Lightning strikes start fires"
     ],
     [
-     "forestfire",
+     "forestfire:50",
      "Trees on the edge of the city catch fire"
     ],
     [
@@ -2119,43 +2119,43 @@
      "A random building collapses"
     ],
     [
-     "disaster",
+     "disaster:random:50",
      "One of the disasters above, picked at random"
     ],
     [
-     "thanos",
+     "thanos:50",
      "That share of residents vanishes"
     ],
     [
-     "plague",
+     "plague:30",
      "Residents get sick"
     ],
     [
-     "trash",
+     "trash:1500",
      "Garbage piles up in every building"
     ],
     [
-     "crime",
+     "crime:500",
      "Crime rises in every building"
     ],
     [
-     "blackout",
+     "blackout:30",
      "Power plants switch off"
     ],
     [
-     "drought",
+     "drought:30",
      "Water pumps switch off"
     ],
     [
-     "pause",
+     "pause:10",
      "The whole city freezes under a layer of ice with a big countdown (more gifts add time)"
     ],
     [
-     "shake",
+     "shake:4",
      "Shakes the camera"
     ],
     [
-     "money",
+     "money:10000",
      "Gives money to the city (a negative amount steals it)"
     ],
     [
@@ -2167,15 +2167,15 @@
      "Unlocks a map tile next to the city for free"
     ],
     [
-     "rain",
+     "rain:60",
      "Rain over the city"
     ],
     [
-     "fog",
+     "fog:60",
      "Thick fog"
     ],
     [
-     "rainbow",
+     "rainbow:30",
      "A rainbow over the city"
     ],
     [
@@ -2187,7 +2187,7 @@
      "Jumps to day"
     ],
     [
-     "speed",
+     "speed:3",
      "Sets the speed buttons (1-3)"
     ]
    ],
@@ -2654,11 +2654,11 @@
     "text": "This mod needs the Natural Disasters DLC for Cities: Skylines. Without it meteors, tornadoes, earthquakes and the other disasters do nothing."
    },
    "dest_create": true,
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/cities-v1.0/cities-1.0.zip",
-   "sha256": "3d20e862084fe1ee56e1fc6305b40d4ddace1338aa7d34bb28e35eb1f3c861dd",
-   "size": 9076719,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/cities-v1.0.1/cities-1.0.1.zip",
+   "sha256": "f185ce71b8c157d2147ebf2f6b99844505f84d3ffe61245001eefccad45e5d24",
+   "size": 9077849,
    "updated": "2026-12-01",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/cities-1.0.zip"
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/cities-1.0.1.zip"
   },
   {
    "id": "sisyphus",
@@ -2683,7 +2683,7 @@
    ],
    "effects": [
     [
-     "slip",
+     "slip:12",
      "The rock gets shoved back down the hill"
     ],
     [
@@ -2691,107 +2691,107 @@
      "Rock and Sisyphus are sent back to the bottom (brutal!)"
     ],
     [
-     "push",
+     "push:25",
      "Sisyphus gets knocked off his feet"
     ],
     [
-     "boom",
+     "boom:15",
      "The rock blows up and flies away"
     ],
     [
-     "ice",
+     "ice:10",
      "The rock turns icy and slides everywhere"
     ],
     [
-     "heavy",
+     "heavy:15",
      "The rock gets four times heavier"
     ],
     [
-     "wind",
+     "wind:10:6",
      "A storm blows rock and Sisyphus sideways"
     ],
     [
-     "geyser",
+     "geyser:18",
      "A geyser launches the rock into the air"
     ],
     [
-     "bowling",
+     "bowling:6",
      "Bowling balls roll down the hill at Sisyphus"
     ],
     [
-     "kneel",
+     "kneel:4",
      "Sisyphus kneels and cannot move"
     ],
     [
-     "tired",
+     "tired:15",
      "Sisyphus moves very slowly"
     ],
     [
-     "invert",
+     "invert:15",
      "Left is right, forward is back"
     ],
     [
-     "drunk",
+     "drunk:15",
      "The camera sways and tilts"
     ],
     [
-     "moon",
+     "moon:15",
      "Low gravity: the rock floats away"
     ],
     [
-     "night",
+     "night:30",
      "The sky goes dark"
     ],
     [
-     "fog",
+     "fog:30",
      "A haze covers the mountain"
     ],
     [
-     "hercules",
+     "hercules:15",
      "Super strength: the rock gets light and gets a push uphill"
     ],
     [
-     "light",
+     "light:15",
      "The rock becomes very light"
     ],
     [
-     "brake",
+     "brake:8",
      "The rock is locked in place for a moment"
     ],
     [
-     "lift",
+     "lift:8",
      "Rock and Sisyphus jump some meters up the hill"
     ],
     [
-     "sprint",
+     "sprint:15",
      "Sisyphus runs fast"
     ],
     [
-     "giantrock",
+     "giantrock:20",
      "The rock grows twice as big and heavier"
     ],
     [
-     "minirock",
+     "minirock:20",
      "The rock shrinks"
     ],
     [
-     "balloon",
+     "balloon:20",
      "A huge pink rock that is light as a balloon"
     ],
     [
-     "giant",
+     "giant:15",
      "Sisyphus grows huge"
     ],
     [
-     "mini",
+     "mini:15",
      "Sisyphus shrinks"
     ],
     [
-     "swaprock",
+     "swaprock:30",
      "The rock turns into another ball (potato, beach ball...)"
     ],
     [
-     "ballrain",
+     "ballrain:12",
      "Beach balls, soccer balls and more rain from the sky"
     ]
    ],
@@ -3333,7 +3333,7 @@
    ],
    "effects": [
     [
-     "police",
+     "police:15",
      "A viewer calls the cops on you: sirens, stars and a countdown"
     ],
     [
@@ -3345,15 +3345,15 @@
      "You sneeze: every tenant of the house hears it and comes looking"
     ],
     [
-     "steal",
+     "steal:300",
      "A viewer steals cash from you"
     ],
     [
-     "leak",
+     "leak:2",
      "Loot falls out of your backpack and is gone"
     ],
     [
-     "flashlight",
+     "flashlight:20",
      "Your flashlight dies and cannot be switched on"
     ],
     [
@@ -3361,23 +3361,23 @@
      "The clock jumps to the morning: everybody wakes up"
     ],
     [
-     "heavy",
+     "heavy:20",
      "Loud, slow footsteps that tenants hear easily"
     ],
     [
-     "invert",
+     "invert:15",
      "Forward is back, left is right"
     ],
     [
-     "drunk",
+     "drunk:15",
      "The camera sways and tilts"
     ],
     [
-     "money",
+     "money:500",
      "A viewer gives you cash"
     ],
     [
-     "cloak",
+     "cloak:20",
      "Nobody can see you for a while"
     ],
     [
@@ -3389,7 +3389,7 @@
      "The clock jumps to midnight"
     ],
     [
-     "ninja",
+     "ninja:20",
      "Silent and faster footsteps"
     ],
     [
@@ -3401,11 +3401,11 @@
      "A police siren plays, but nobody is coming (gotcha)"
     ],
     [
-     "giant",
+     "giant:15",
      "You grow huge"
     ],
     [
-     "mini",
+     "mini:15",
      "You shrink"
     ]
    ],
@@ -3714,7 +3714,7 @@
    ],
    "effects": [
     [
-     "fall",
+     "fall:1",
      "Diogenes is thrown down the mountain, checkpoints back"
     ],
     [
@@ -3722,59 +3722,59 @@
      "All the way back to the bottom (brutal!)"
     ],
     [
-     "slippery",
+     "slippery:15",
      "The hammer cannot grip the rocks"
     ],
     [
-     "heavy",
+     "heavy:15",
      "Gravity doubles"
     ],
     [
-     "wind",
+     "wind:10:60",
      "Gusts blow the pot sideways"
     ],
     [
-     "boom",
+     "boom:18",
      "The pot is blown into the air"
     ],
     [
-     "quake",
+     "quake:6",
      "The screen shakes and the pot keeps bouncing"
     ],
     [
-     "invert",
+     "invert:15",
      "Mouse movement is reversed"
     ],
     [
-     "chaos",
+     "chaos:15",
      "Mouse sensitivity jumps around"
     ],
     [
-     "drunk",
+     "drunk:15",
      "The camera sways and tilts"
     ],
     [
-     "flip",
+     "flip:10",
      "The whole world turns upside down"
     ],
     [
-     "balls",
+     "balls:12",
      "Colorful balls rain from the sky"
     ],
     [
-     "lift",
+     "lift:1",
      "Diogenes jumps checkpoints up the mountain"
     ],
     [
-     "moon",
+     "moon:15",
      "Low gravity"
     ],
     [
-     "sticky",
+     "sticky:15",
      "The hammer grips everything"
     ],
     [
-     "brake",
+     "brake:6",
      "The pot is locked in place for a moment"
     ]
    ],
@@ -4151,11 +4151,11 @@
    ],
    "effects": [
     [
-     "spawn",
+     "spawn:draugr:2",
      "Enemies appear around you, named after the viewer (32 kinds, up to a dragon)"
     ],
     [
-     "ally",
+     "ally:wolf",
      "A creature joins your side and fights for you"
     ],
     [
@@ -4163,7 +4163,7 @@
      "A saddled horse appears next to you"
     ],
     [
-     "gold",
+     "gold:500",
      "Gives gold (a negative amount steals it)"
     ],
     [
@@ -4171,7 +4171,7 @@
      "Health, magicka and stamina refilled"
     ],
     [
-     "skill",
+     "skill:random",
      "Raises a skill by one level"
     ],
     [
@@ -4183,23 +4183,23 @@
      "A thunder bolt hits you (takes a quarter of your health, never kills)"
     ],
     [
-     "quake",
+     "quake:6",
      "The screen shakes"
     ],
     [
-     "giant",
+     "giant:30",
      "You grow to twice your size"
     ],
     [
-     "tiny",
+     "tiny:30",
      "You shrink"
     ],
     [
-     "speed",
+     "speed:20",
      "You run very fast"
     ],
     [
-     "slow",
+     "slow:20",
      "You can barely walk"
     ],
     [
@@ -4211,11 +4211,11 @@
      "Your weapons get unequipped"
     ],
     [
-     "cheese",
+     "cheese:15",
      "Cheese wheels rain down on you"
     ],
     [
-     "chickens",
+     "chickens:8",
      "Chickens everywhere"
     ],
     [
@@ -4223,11 +4223,11 @@
      "Time slows down like the shout"
     ],
     [
-     "weather",
+     "weather:storm",
      "Storm, snow storm or clear sky"
     ],
     [
-     "time",
+     "time:6",
      "Jumps the clock forward"
     ]
    ],
