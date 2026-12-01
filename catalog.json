@@ -4076,6 +4076,536 @@
    "size": 9719064,
    "updated": "2026-12-01",
    "mirror": "https://vankhamods-dl.vankhamods.workers.dev/goi-1.0.zip"
+  },
+  {
+   "id": "chained",
+   "name": "Chained Together",
+   "appid": "2567870",
+   "dest": "ChainedTogether/Binaries/Win64",
+   "process": "ChainedTogether-Win64-Shipping.exe",
+   "saves": [
+    "%LOCALAPPDATA%\\ChainedTogether\\Saved\\SaveGames"
+   ],
+   "bridge": "ChainedGift.exe",
+   "version": "1.0",
+   "changelog": "First release: 23 effects for solo play - viewers throw you down checkpoints, blow you up, ice the floor, flip the world, or give you wings and lift you up.",
+   "port": 21312,
+   "after_install": "Click Start: it opens ChainedGift.exe and the game. Play solo.",
+   "howto": [
+    "Click Install, then Start: it opens ChainedGift.exe and the game. Keep the black ChainedGift window open.",
+    "Play SOLO: the effects are made for solo play.",
+    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Every effect shows the viewer's name in the game's chat box (bottom left).",
+    "The game saves your climb: where a gift throws you is where your save continues.",
+    "Steam leaderboard uploads and achievements are off while the mod is installed. Uninstall to get them back."
+   ],
+   "effects": [
+    [
+     "fall:1",
+     "You are thrown down the mountain, checkpoints back"
+    ],
+    [
+     "fall:999",
+     "All the way back to the very bottom (brutal!)"
+    ],
+    [
+     "boom:3000",
+     "You are blown up into the air"
+    ],
+    [
+     "push:2500",
+     "A big shove sideways"
+    ],
+    [
+     "slam:4000",
+     "You are smashed straight down"
+    ],
+    [
+     "wind:10:5",
+     "A storm pushes you sideways"
+    ],
+    [
+     "ice:15",
+     "Every floor turns to ice: you keep sliding when you stop"
+    ],
+    [
+     "heavy:15",
+     "Gravity x2.5: jumps get short"
+    ],
+    [
+     "nojump:10",
+     "You cannot jump"
+    ],
+    [
+     "slow:15",
+     "You walk at 40% speed"
+    ],
+    [
+     "freeze:5",
+     "You are stuck in place, even in mid-air"
+    ],
+    [
+     "invert:15",
+     "Forward is back, left is right"
+    ],
+    [
+     "drunk:15",
+     "The camera sways from side to side"
+    ],
+    [
+     "flip:10",
+     "The whole world turns upside down"
+    ],
+    [
+     "lift:1",
+     "You are carried up checkpoints"
+    ],
+    [
+     "moon:15",
+     "Low gravity: huge floaty jumps"
+    ],
+    [
+     "superjump:15",
+     "Jumps three times as high"
+    ],
+    [
+     "sprint:15",
+     "You run twice as fast"
+    ],
+    [
+     "wings:10",
+     "Angel wings and a halo"
+    ],
+    [
+     "fly:5",
+     "The game's fly mode: hold forward to fly where the camera looks"
+    ],
+    [
+     "giant:15",
+     "You grow twice as big"
+    ],
+    [
+     "mini:15",
+     "You shrink"
+    ],
+    [
+     "makeover",
+     "Random body, head and hair"
+    ]
+   ],
+   "configs": [
+    "ChainedGift.txt"
+   ],
+   "fx": [
+    {
+     "id": "fall",
+     "name": "Thrown down",
+     "cat": "Sabotage",
+     "desc": "You are thrown down the mountain, checkpoints back",
+     "template": "fall:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Checkpoints",
+       "type": "int",
+       "min": 1,
+       "max": 50,
+       "default": 1,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "reset",
+     "name": "Back to the start",
+     "cat": "Sabotage",
+     "desc": "All the way back to the very bottom (brutal!)",
+     "template": "fall:999",
+     "params": []
+    },
+    {
+     "id": "boom",
+     "name": "Explosion",
+     "cat": "Sabotage",
+     "desc": "You are blown up into the air",
+     "template": "boom:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Strength",
+       "type": "int",
+       "min": 500,
+       "max": 20000,
+       "default": 3000,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "push",
+     "name": "Shove",
+     "cat": "Sabotage",
+     "desc": "A big shove sideways",
+     "template": "push:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Strength",
+       "type": "int",
+       "min": 500,
+       "max": 20000,
+       "default": 2500,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "slam",
+     "name": "Slam",
+     "cat": "Sabotage",
+     "desc": "You are smashed straight down",
+     "template": "slam:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Strength",
+       "type": "int",
+       "min": 500,
+       "max": 20000,
+       "default": 4000,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "wind",
+     "name": "Storm",
+     "cat": "Sabotage",
+     "desc": "A storm pushes you sideways",
+     "template": "wind:{secs}:{power}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 10,
+       "unit": "s"
+      },
+      {
+       "k": "power",
+       "label": "Strength",
+       "type": "int",
+       "min": 1,
+       "max": 20,
+       "default": 5,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "ice",
+     "name": "Ice floor",
+     "cat": "Sabotage",
+     "desc": "Every floor turns to ice: you keep sliding when you stop",
+     "template": "ice:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "heavy",
+     "name": "Heavy",
+     "cat": "Sabotage",
+     "desc": "Gravity x2.5: jumps get short",
+     "template": "heavy:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "nojump",
+     "name": "No jump",
+     "cat": "Sabotage",
+     "desc": "You cannot jump",
+     "template": "nojump:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 10,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "slow",
+     "name": "Slow",
+     "cat": "Sabotage",
+     "desc": "You walk at 40% speed",
+     "template": "slow:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "freeze",
+     "name": "Freeze",
+     "cat": "Sabotage",
+     "desc": "You are stuck in place, even in mid-air",
+     "template": "freeze:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 5,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "invert",
+     "name": "Reversed controls",
+     "cat": "Sabotage",
+     "desc": "Forward is back, left is right",
+     "template": "invert:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "drunk",
+     "name": "Drunk",
+     "cat": "Sabotage",
+     "desc": "The camera sways from side to side",
+     "template": "drunk:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "flip",
+     "name": "Upside down",
+     "cat": "Sabotage",
+     "desc": "The whole world turns upside down",
+     "template": "flip:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 10,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "lift",
+     "name": "Carried up",
+     "cat": "Help",
+     "desc": "You are carried up checkpoints",
+     "template": "lift:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Checkpoints",
+       "type": "int",
+       "min": 1,
+       "max": 50,
+       "default": 1,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "moon",
+     "name": "Moon gravity",
+     "cat": "Help",
+     "desc": "Low gravity: huge floaty jumps",
+     "template": "moon:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "superjump",
+     "name": "Super jump",
+     "cat": "Help",
+     "desc": "Jumps three times as high",
+     "template": "superjump:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "sprint",
+     "name": "Super speed",
+     "cat": "Help",
+     "desc": "You run twice as fast",
+     "template": "sprint:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "wings",
+     "name": "Angel wings",
+     "cat": "Help",
+     "desc": "Angel wings and a halo",
+     "template": "wings:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 10,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "fly",
+     "name": "Fly mode",
+     "cat": "Help",
+     "desc": "The game's fly mode: hold forward to fly where the camera looks",
+     "template": "fly:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 5,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "giant",
+     "name": "Giant",
+     "cat": "Fun",
+     "desc": "You grow twice as big",
+     "template": "giant:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "mini",
+     "name": "Tiny",
+     "cat": "Fun",
+     "desc": "You shrink",
+     "template": "mini:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 600,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "makeover",
+     "name": "Makeover",
+     "cat": "Fun",
+     "desc": "Random body, head and hair",
+     "template": "makeover",
+     "params": []
+    }
+   ],
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/chained-v1.0/chained-1.0.zip",
+   "sha256": "676b9e4442dd5a01bb09022fb024208317b3f957feed7a35e510e03108fa0f7f",
+   "size": 17831730,
+   "updated": "2026-12-01",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/chained-1.0.zip"
   }
  ],
  "links": {
