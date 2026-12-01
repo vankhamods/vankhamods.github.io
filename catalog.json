@@ -2659,6 +2659,656 @@
    "size": 9076719,
    "updated": "2026-12-01",
    "mirror": "https://vankhamods-dl.vankhamods.workers.dev/cities-1.0.zip"
+  },
+  {
+   "id": "sisyphus",
+   "name": "The Game of Sisyphus",
+   "appid": "2904890",
+   "dest": "",
+   "process": "The Game of Sisyphus.exe",
+   "saves": [
+    "%USERPROFILE%\\AppData\\LocalLow\\Cream\\The Game of Sisyphus"
+   ],
+   "bridge": "SisyphusGift.exe",
+   "version": "1.0",
+   "changelog": "First release: 28 effects - rock slips, explosions, ice road, bowling balls, reversed controls, giant rock, ball rain and more.",
+   "port": 21307,
+   "after_install": "Click Start: it opens SisyphusGift.exe and the game. Effects run in single player.",
+   "howto": [
+    "Click Install (your save is backed up first), then Start: it opens SisyphusGift.exe and the game. Keep the black SisyphusGift window open.",
+    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Play single player: every effect shows the viewer's name on screen; timed effects count down on the left.",
+    "The game autosaves, so where a sabotage leaves your rock is where it stays.",
+    "Steam achievements are off while the mod is installed. Uninstall to get them back."
+   ],
+   "effects": [
+    [
+     "slip",
+     "The rock gets shoved back down the hill"
+    ],
+    [
+     "reset",
+     "Rock and Sisyphus are sent back to the bottom (brutal!)"
+    ],
+    [
+     "push",
+     "Sisyphus gets knocked off his feet"
+    ],
+    [
+     "boom",
+     "The rock blows up and flies away"
+    ],
+    [
+     "ice",
+     "The rock turns icy and slides everywhere"
+    ],
+    [
+     "heavy",
+     "The rock gets four times heavier"
+    ],
+    [
+     "wind",
+     "A storm blows rock and Sisyphus sideways"
+    ],
+    [
+     "geyser",
+     "A geyser launches the rock into the air"
+    ],
+    [
+     "bowling",
+     "Bowling balls roll down the hill at Sisyphus"
+    ],
+    [
+     "kneel",
+     "Sisyphus kneels and cannot move"
+    ],
+    [
+     "tired",
+     "Sisyphus moves very slowly"
+    ],
+    [
+     "invert",
+     "Left is right, forward is back"
+    ],
+    [
+     "drunk",
+     "The camera sways and tilts"
+    ],
+    [
+     "moon",
+     "Low gravity: the rock floats away"
+    ],
+    [
+     "night",
+     "The sky goes dark"
+    ],
+    [
+     "fog",
+     "A haze covers the mountain"
+    ],
+    [
+     "hercules",
+     "Super strength: the rock gets light and gets a push uphill"
+    ],
+    [
+     "light",
+     "The rock becomes very light"
+    ],
+    [
+     "brake",
+     "The rock is locked in place for a moment"
+    ],
+    [
+     "lift",
+     "Rock and Sisyphus jump some meters up the hill"
+    ],
+    [
+     "sprint",
+     "Sisyphus runs fast"
+    ],
+    [
+     "giantrock",
+     "The rock grows twice as big and heavier"
+    ],
+    [
+     "minirock",
+     "The rock shrinks"
+    ],
+    [
+     "balloon",
+     "A huge pink rock that is light as a balloon"
+    ],
+    [
+     "giant",
+     "Sisyphus grows huge"
+    ],
+    [
+     "mini",
+     "Sisyphus shrinks"
+    ],
+    [
+     "swaprock",
+     "The rock turns into another ball (potato, beach ball...)"
+    ],
+    [
+     "ballrain",
+     "Beach balls, soccer balls and more rain from the sky"
+    ]
+   ],
+   "configs": [
+    "SisyphusGift.txt",
+    "BepInEx/config/BepInEx.cfg"
+   ],
+   "fx": [
+    {
+     "id": "slip",
+     "name": "Rock slips",
+     "cat": "Sabotage",
+     "desc": "The rock gets shoved back down the hill",
+     "template": "slip:{speed}",
+     "params": [
+      {
+       "k": "speed",
+       "label": "Strength",
+       "type": "int",
+       "min": 4,
+       "max": 30,
+       "default": 12,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "reset",
+     "name": "Back to the start",
+     "cat": "Sabotage",
+     "desc": "Rock and Sisyphus are sent back to the bottom (brutal!)",
+     "template": "reset",
+     "params": []
+    },
+    {
+     "id": "push",
+     "name": "Divine shove",
+     "cat": "Sabotage",
+     "desc": "Sisyphus gets knocked off his feet",
+     "template": "push:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Strength",
+       "type": "int",
+       "min": 5,
+       "max": 60,
+       "default": 25,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "boom",
+     "name": "Explosion",
+     "cat": "Sabotage",
+     "desc": "The rock blows up and flies away",
+     "template": "boom:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Strength",
+       "type": "int",
+       "min": 5,
+       "max": 40,
+       "default": 15,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "ice",
+     "name": "Ice road",
+     "cat": "Sabotage",
+     "desc": "The rock turns icy and slides everywhere",
+     "template": "ice:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 10,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "heavy",
+     "name": "Heavy rock",
+     "cat": "Sabotage",
+     "desc": "The rock gets four times heavier",
+     "template": "heavy:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "wind",
+     "name": "Storm wind",
+     "cat": "Sabotage",
+     "desc": "A storm blows rock and Sisyphus sideways",
+     "template": "wind:{secs}:{power}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 10,
+       "unit": "s"
+      },
+      {
+       "k": "power",
+       "label": "Strength",
+       "type": "int",
+       "min": 2,
+       "max": 15,
+       "default": 6,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "geyser",
+     "name": "Geyser",
+     "cat": "Sabotage",
+     "desc": "A geyser launches the rock into the air",
+     "template": "geyser:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Strength",
+       "type": "int",
+       "min": 5,
+       "max": 40,
+       "default": 18,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "bowling",
+     "name": "Bowling balls",
+     "cat": "Sabotage",
+     "desc": "Bowling balls roll down the hill at Sisyphus",
+     "template": "bowling:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Balls",
+       "type": "int",
+       "min": 1,
+       "max": 20,
+       "default": 6,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "kneel",
+     "name": "Kneel",
+     "cat": "Sabotage",
+     "desc": "Sisyphus kneels and cannot move",
+     "template": "kneel:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 15,
+       "default": 4,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "tired",
+     "name": "Exhausted",
+     "cat": "Sabotage",
+     "desc": "Sisyphus moves very slowly",
+     "template": "tired:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "invert",
+     "name": "Reversed controls",
+     "cat": "Sabotage",
+     "desc": "Left is right, forward is back",
+     "template": "invert:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "drunk",
+     "name": "Drunk camera",
+     "cat": "Sabotage",
+     "desc": "The camera sways and tilts",
+     "template": "drunk:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "moon",
+     "name": "Moon gravity",
+     "cat": "Sabotage",
+     "desc": "Low gravity: the rock floats away",
+     "template": "moon:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "night",
+     "name": "Eclipse",
+     "cat": "Sabotage",
+     "desc": "The sky goes dark",
+     "template": "night:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 120,
+       "default": 30,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "fog",
+     "name": "Fog",
+     "cat": "Sabotage",
+     "desc": "A haze covers the mountain",
+     "template": "fog:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 120,
+       "default": 30,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "hercules",
+     "name": "Hercules",
+     "cat": "Help",
+     "desc": "Super strength: the rock gets light and gets a push uphill",
+     "template": "hercules:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "light",
+     "name": "Feather rock",
+     "cat": "Help",
+     "desc": "The rock becomes very light",
+     "template": "light:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "brake",
+     "name": "Rock lock",
+     "cat": "Help",
+     "desc": "The rock is locked in place for a moment",
+     "template": "brake:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 30,
+       "default": 8,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "lift",
+     "name": "Lift",
+     "cat": "Help",
+     "desc": "Rock and Sisyphus jump some meters up the hill",
+     "template": "lift:{m}",
+     "params": [
+      {
+       "k": "m",
+       "label": "Meters",
+       "type": "int",
+       "min": 2,
+       "max": 30,
+       "default": 8,
+       "unit": "m"
+      }
+     ]
+    },
+    {
+     "id": "sprint",
+     "name": "Turbo legs",
+     "cat": "Help",
+     "desc": "Sisyphus runs fast",
+     "template": "sprint:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "giantrock",
+     "name": "Giant rock",
+     "cat": "Funny",
+     "desc": "The rock grows twice as big and heavier",
+     "template": "giantrock:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "minirock",
+     "name": "Mini rock",
+     "cat": "Funny",
+     "desc": "The rock shrinks",
+     "template": "minirock:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "balloon",
+     "name": "Balloon rock",
+     "cat": "Funny",
+     "desc": "A huge pink rock that is light as a balloon",
+     "template": "balloon:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "giant",
+     "name": "Giant Sisyphus",
+     "cat": "Funny",
+     "desc": "Sisyphus grows huge",
+     "template": "giant:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "mini",
+     "name": "Mini Sisyphus",
+     "cat": "Funny",
+     "desc": "Sisyphus shrinks",
+     "template": "mini:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "swaprock",
+     "name": "Swap rock",
+     "cat": "Funny",
+     "desc": "The rock turns into another ball (potato, beach ball...)",
+     "template": "swaprock:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 120,
+       "default": 30,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "ballrain",
+     "name": "Ball rain",
+     "cat": "Funny",
+     "desc": "Beach balls, soccer balls and more rain from the sky",
+     "template": "ballrain:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Balls",
+       "type": "int",
+       "min": 1,
+       "max": 40,
+       "default": 12,
+       "unit": ""
+      }
+     ]
+    }
+   ],
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/sisyphus-v1.0/sisyphus-1.0.zip",
+   "sha256": "f4f3c1e266af27e87dad796b24700e5088c5cd621a576ba6bfff1a22f1d4005e",
+   "size": 9724131,
+   "updated": "2026-12-01",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/sisyphus-1.0.zip"
   }
  ],
  "links": {
@@ -2709,5 +3359,714 @@
    "mirror": ""
   }
  ],
- "soon": []
+ "soon": [
+  {
+   "id": "skyrim",
+   "name": "The Elder Scrolls V: Skyrim Special Edition",
+   "appid": "489830",
+   "dest": "",
+   "process": "SkyrimSE.exe",
+   "saves": [
+    "%USERPROFILE%\\Documents\\My Games\\Skyrim Special Edition\\Saves"
+   ],
+   "bridge": "SkyrimGift.exe",
+   "version": "1.0",
+   "changelog": "Coming soon: enemy spawner named after the viewer (draugr to dragons), Fus Ro Dah, lightning, giant, cheese rain and more.",
+   "port": 21305,
+   "after_install": "Click Start: it opens SkyrimGift.exe and Skyrim through skse64_loader.exe. Load a save, then gifts work.",
+   "howto": [
+    "Get SKSE64 once (free, Nexus Mods): the Setup list has a Get it button.",
+    "Click Install, then Start (opens SkyrimGift.exe and Skyrim through SKSE). Keep the black SkyrimGift window open while you stream.",
+    "The launcher switches VankhaGift.esp on in your load order by itself.",
+    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Effects run while you play; the viewer's name shows in the corner and on spawned enemies.",
+    "Gold, items and skill levels stay in your save if you save the game."
+   ],
+   "effects": [
+    [
+     "spawn",
+     "Enemies appear around you, named after the viewer (32 kinds, up to a dragon)"
+    ],
+    [
+     "ally",
+     "A creature joins your side and fights for you"
+    ],
+    [
+     "horse",
+     "A saddled horse appears next to you"
+    ],
+    [
+     "gold",
+     "Gives gold (a negative amount steals it)"
+    ],
+    [
+     "heal",
+     "Health, magicka and stamina refilled"
+    ],
+    [
+     "skill",
+     "Raises a skill by one level"
+    ],
+    [
+     "fusrodah",
+     "You get blasted off your feet"
+    ],
+    [
+     "lightning",
+     "A thunder bolt hits you (takes a quarter of your health, never kills)"
+    ],
+    [
+     "quake",
+     "The screen shakes"
+    ],
+    [
+     "giant",
+     "You grow to twice your size"
+    ],
+    [
+     "tiny",
+     "You shrink"
+    ],
+    [
+     "speed",
+     "You run very fast"
+    ],
+    [
+     "slow",
+     "You can barely walk"
+    ],
+    [
+     "strip",
+     "All your gear gets unequipped"
+    ],
+    [
+     "disarm",
+     "Your weapons get unequipped"
+    ],
+    [
+     "cheese",
+     "Cheese wheels rain down on you"
+    ],
+    [
+     "chickens",
+     "Chickens everywhere"
+    ],
+    [
+     "slowtime",
+     "Time slows down like the shout"
+    ],
+    [
+     "weather",
+     "Storm, snow storm or clear sky"
+    ],
+    [
+     "time",
+     "Jumps the clock forward"
+    ]
+   ],
+   "configs": [
+    "SkyrimGift.txt"
+   ],
+   "fx": [
+    {
+     "id": "spawn",
+     "name": "Spawn enemies",
+     "cat": "Enemies",
+     "desc": "Enemies appear around you, named after the viewer (32 kinds, up to a dragon)",
+     "template": "spawn:{who}:{n}",
+     "params": [
+      {
+       "k": "who",
+       "label": "Enemy",
+       "type": "choice",
+       "options": [
+        {
+         "v": "skeever",
+         "l": "Skeevers",
+         "g": "Weak"
+        },
+        {
+         "v": "mudcrab",
+         "l": "Mudcrabs",
+         "g": "Weak"
+        },
+        {
+         "v": "wolf",
+         "l": "Wolves",
+         "g": "Weak"
+        },
+        {
+         "v": "chicken",
+         "l": "Chickens",
+         "g": "Weak"
+        },
+        {
+         "v": "goat",
+         "l": "Goats",
+         "g": "Weak"
+        },
+        {
+         "v": "draugr",
+         "l": "Draugr",
+         "g": "Normal"
+        },
+        {
+         "v": "bandit",
+         "l": "Bandits",
+         "g": "Normal"
+        },
+        {
+         "v": "skeleton",
+         "l": "Skeletons",
+         "g": "Normal"
+        },
+        {
+         "v": "spider",
+         "l": "Frostbite spiders",
+         "g": "Normal"
+        },
+        {
+         "v": "bear",
+         "l": "Bears",
+         "g": "Normal"
+        },
+        {
+         "v": "sabrecat",
+         "l": "Sabre cats",
+         "g": "Normal"
+        },
+        {
+         "v": "forsworn",
+         "l": "Forsworn",
+         "g": "Normal"
+        },
+        {
+         "v": "falmer",
+         "l": "Falmer",
+         "g": "Normal"
+        },
+        {
+         "v": "chaurus",
+         "l": "Chaurus",
+         "g": "Normal"
+        },
+        {
+         "v": "spriggan",
+         "l": "Spriggans",
+         "g": "Normal"
+        },
+        {
+         "v": "icewraith",
+         "l": "Ice wraiths",
+         "g": "Normal"
+        },
+        {
+         "v": "witch",
+         "l": "Witches",
+         "g": "Normal"
+        },
+        {
+         "v": "thalmor",
+         "l": "Thalmor",
+         "g": "Normal"
+        },
+        {
+         "v": "dwarvenspider",
+         "l": "Dwarven spiders",
+         "g": "Normal"
+        },
+        {
+         "v": "dwarvensphere",
+         "l": "Dwarven spheres",
+         "g": "Normal"
+        },
+        {
+         "v": "troll",
+         "l": "Trolls",
+         "g": "Tough"
+        },
+        {
+         "v": "frosttroll",
+         "l": "Frost trolls",
+         "g": "Tough"
+        },
+        {
+         "v": "giantmudcrab",
+         "l": "Giant mudcrabs",
+         "g": "Tough"
+        },
+        {
+         "v": "vampire",
+         "l": "Vampires",
+         "g": "Tough"
+        },
+        {
+         "v": "werewolf",
+         "l": "Werewolves",
+         "g": "Tough"
+        },
+        {
+         "v": "atronach",
+         "l": "Atronachs",
+         "g": "Tough"
+        },
+        {
+         "v": "dremora",
+         "l": "Dremora",
+         "g": "Tough"
+        },
+        {
+         "v": "centurion",
+         "l": "Dwarven centurion",
+         "g": "Tough"
+        },
+        {
+         "v": "giant",
+         "l": "Giant",
+         "g": "Boss"
+        },
+        {
+         "v": "mammoth",
+         "l": "Mammoth",
+         "g": "Boss"
+        },
+        {
+         "v": "dragon",
+         "l": "DRAGON",
+         "g": "Boss"
+        }
+       ],
+       "default": "draugr"
+      },
+      {
+       "k": "n",
+       "label": "How many",
+       "type": "int",
+       "min": 1,
+       "max": 10,
+       "default": 2,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "ally",
+     "name": "Ally",
+     "cat": "Help",
+     "desc": "A creature joins your side and fights for you",
+     "template": "ally:{who}",
+     "params": [
+      {
+       "k": "who",
+       "label": "Creature",
+       "type": "choice",
+       "options": [
+        {
+         "v": "wolf",
+         "l": "Wolves",
+         "g": "Weak"
+        },
+        {
+         "v": "bear",
+         "l": "Bears",
+         "g": "Normal"
+        },
+        {
+         "v": "sabrecat",
+         "l": "Sabre cats",
+         "g": "Normal"
+        },
+        {
+         "v": "spriggan",
+         "l": "Spriggans",
+         "g": "Normal"
+        },
+        {
+         "v": "troll",
+         "l": "Trolls",
+         "g": "Tough"
+        },
+        {
+         "v": "werewolf",
+         "l": "Werewolves",
+         "g": "Tough"
+        },
+        {
+         "v": "atronach",
+         "l": "Atronachs",
+         "g": "Tough"
+        },
+        {
+         "v": "dremora",
+         "l": "Dremora",
+         "g": "Tough"
+        },
+        {
+         "v": "giant",
+         "l": "Giant",
+         "g": "Boss"
+        },
+        {
+         "v": "mammoth",
+         "l": "Mammoth",
+         "g": "Boss"
+        }
+       ],
+       "default": "wolf"
+      }
+     ]
+    },
+    {
+     "id": "horse",
+     "name": "Horse",
+     "cat": "Help",
+     "desc": "A saddled horse appears next to you",
+     "template": "horse",
+     "params": []
+    },
+    {
+     "id": "gold",
+     "name": "Gold",
+     "cat": "Help",
+     "desc": "Gives gold (a negative amount steals it)",
+     "template": "gold:{amount}",
+     "params": [
+      {
+       "k": "amount",
+       "label": "Gold",
+       "type": "int",
+       "min": -10000,
+       "max": 10000,
+       "default": 500,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "heal",
+     "name": "Full heal",
+     "cat": "Help",
+     "desc": "Health, magicka and stamina refilled",
+     "template": "heal",
+     "params": []
+    },
+    {
+     "id": "skill",
+     "name": "Skill up",
+     "cat": "Help",
+     "desc": "Raises a skill by one level",
+     "template": "skill:{name}",
+     "params": [
+      {
+       "k": "name",
+       "label": "Skill",
+       "type": "choice",
+       "options": [
+        {
+         "v": "random",
+         "l": "Random skill"
+        },
+        {
+         "v": "OneHanded",
+         "l": "One-handed"
+        },
+        {
+         "v": "TwoHanded",
+         "l": "Two-handed"
+        },
+        {
+         "v": "Marksman",
+         "l": "Archery"
+        },
+        {
+         "v": "Block",
+         "l": "Block"
+        },
+        {
+         "v": "Smithing",
+         "l": "Smithing"
+        },
+        {
+         "v": "HeavyArmor",
+         "l": "Heavy armor"
+        },
+        {
+         "v": "LightArmor",
+         "l": "Light armor"
+        },
+        {
+         "v": "Pickpocket",
+         "l": "Pickpocket"
+        },
+        {
+         "v": "Lockpicking",
+         "l": "Lockpicking"
+        },
+        {
+         "v": "Sneak",
+         "l": "Sneak"
+        },
+        {
+         "v": "Alchemy",
+         "l": "Alchemy"
+        },
+        {
+         "v": "Speechcraft",
+         "l": "Speech"
+        },
+        {
+         "v": "Alteration",
+         "l": "Alteration"
+        },
+        {
+         "v": "Conjuration",
+         "l": "Conjuration"
+        },
+        {
+         "v": "Destruction",
+         "l": "Destruction"
+        },
+        {
+         "v": "Illusion",
+         "l": "Illusion"
+        },
+        {
+         "v": "Restoration",
+         "l": "Restoration"
+        },
+        {
+         "v": "Enchanting",
+         "l": "Enchanting"
+        }
+       ],
+       "default": "random"
+      }
+     ]
+    },
+    {
+     "id": "fusrodah",
+     "name": "Fus Ro Dah",
+     "cat": "Chaos",
+     "desc": "You get blasted off your feet",
+     "template": "fusrodah",
+     "params": []
+    },
+    {
+     "id": "lightning",
+     "name": "Lightning strike",
+     "cat": "Chaos",
+     "desc": "A thunder bolt hits you (takes a quarter of your health, never kills)",
+     "template": "lightning",
+     "params": []
+    },
+    {
+     "id": "quake",
+     "name": "Earthquake",
+     "cat": "Chaos",
+     "desc": "The screen shakes",
+     "template": "quake:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 20,
+       "default": 6,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "giant",
+     "name": "Giant",
+     "cat": "Chaos",
+     "desc": "You grow to twice your size",
+     "template": "giant:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 5,
+       "max": 300,
+       "default": 30,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "tiny",
+     "name": "Tiny",
+     "cat": "Chaos",
+     "desc": "You shrink",
+     "template": "tiny:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 5,
+       "max": 300,
+       "default": 30,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "speed",
+     "name": "Turbo legs",
+     "cat": "Chaos",
+     "desc": "You run very fast",
+     "template": "speed:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 5,
+       "max": 300,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "slow",
+     "name": "Slow legs",
+     "cat": "Chaos",
+     "desc": "You can barely walk",
+     "template": "slow:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 5,
+       "max": 300,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "strip",
+     "name": "Strip",
+     "cat": "Chaos",
+     "desc": "All your gear gets unequipped",
+     "template": "strip",
+     "params": []
+    },
+    {
+     "id": "disarm",
+     "name": "Disarm",
+     "cat": "Chaos",
+     "desc": "Your weapons get unequipped",
+     "template": "disarm",
+     "params": []
+    },
+    {
+     "id": "cheese",
+     "name": "Cheese rain",
+     "cat": "Chaos",
+     "desc": "Cheese wheels rain down on you",
+     "template": "cheese:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Wheels",
+       "type": "int",
+       "min": 1,
+       "max": 30,
+       "default": 15,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "chickens",
+     "name": "Chicken army",
+     "cat": "Chaos",
+     "desc": "Chickens everywhere",
+     "template": "chickens:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Chickens",
+       "type": "int",
+       "min": 1,
+       "max": 20,
+       "default": 8,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "slowtime",
+     "name": "Slow time",
+     "cat": "World",
+     "desc": "Time slows down like the shout",
+     "template": "slowtime",
+     "params": []
+    },
+    {
+     "id": "weather",
+     "name": "Weather",
+     "cat": "World",
+     "desc": "Storm, snow storm or clear sky",
+     "template": "weather:{kind}",
+     "params": [
+      {
+       "k": "kind",
+       "label": "Weather",
+       "type": "choice",
+       "options": [
+        {
+         "v": "storm",
+         "l": "Thunder storm"
+        },
+        {
+         "v": "snow",
+         "l": "Snow storm"
+        },
+        {
+         "v": "clear",
+         "l": "Clear sky"
+        }
+       ],
+       "default": "storm"
+      }
+     ]
+    },
+    {
+     "id": "time",
+     "name": "Skip time",
+     "cat": "World",
+     "desc": "Jumps the clock forward",
+     "template": "time:{h}",
+     "params": [
+      {
+       "k": "h",
+       "label": "Hours",
+       "type": "int",
+       "min": 1,
+       "max": 24,
+       "default": 6,
+       "unit": "h"
+      }
+     ]
+    }
+   ],
+   "requires": [
+    {
+     "name": "SKSE64 (Skyrim Script Extender)",
+     "file": "skse64_loader.exe",
+     "url": "https://www.nexusmods.com/skyrimspecialedition/mods/30379",
+     "how": "Free from Nexus Mods (pick the build for your game version). Copy skse64_loader.exe, the skse64_*.dll and its Data folder into the Skyrim Special Edition folder."
+    }
+   ],
+   "launch": "skse64_loader.exe",
+   "soon": true
+  }
+ ]
 }
