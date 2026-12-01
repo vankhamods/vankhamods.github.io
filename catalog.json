@@ -4615,8 +4615,8 @@
    "process": "mslug3.exe",
    "saves": [],
    "bridge": "MetalSlugGift.exe",
-   "version": "1.0",
-   "changelog": "First release: 12 effects - viewers turn you into a zombie, steal your weapon and bombs, or call an airstrike, a grenade barrage, super weapons, bombs, lives and invincibility.",
+   "version": "1.0.1",
+   "changelog": "Airstrike works in every part of the level (it found the grenades only in some spots). Weapon gifts now show the big gun in your hands. Airstrike and barrage bring the game window to the front.",
    "port": 21306,
    "after_install": "Click Start: it opens MetalSlugGift.exe and the game.",
    "howto": [
@@ -4915,11 +4915,11 @@
      "params": []
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mslug3-v1.0/mslug3-1.0.zip",
-   "sha256": "83a309eef3e1faff286f43079712e2bb9604f92843e7edf138729ac667401f56",
-   "size": 9075427,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mslug3-v1.0.1/mslug3-1.0.1.zip",
+   "sha256": "bf493f9a9f01c4250a5db16297d661b0a31c6d35adba553e439e90d806ca4c44",
+   "size": 9076399,
    "updated": "2026-12-01",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/mslug3-1.0.zip"
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/mslug3-1.0.1.zip"
   }
  ],
  "links": {
