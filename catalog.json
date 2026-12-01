@@ -15,7 +15,7 @@
    "port": 21301,
    "after_install": "Start the game once: the first start with BepInEx takes 1-3 minutes (black screen). That is normal.",
    "howto": [
-    "Click Start in the launcher (it opens DWNOGift.exe and the game). Keep the black DWNOGift window open while you stream.",
+    "Click Start in the launcher (it opens DWNOGift.exe and the game). It runs in the background (no window) and stops after you close the game.",
     "Triggers tab: add TikTok gifts, follows, shares, likes or chat commands and pick the effect each one triggers. Then click the TikTok button at the top, type your username and Connect after you go LIVE. The launcher must stay open (it keeps running in the background while you are live).",
     "The first game start with BepInEx takes 1-3 minutes on a black screen. That is normal.",
     "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21301/<effect>?name={nickname}",
@@ -423,7 +423,7 @@
    "port": 21300,
    "after_install": "",
    "howto": [
-    "Click Start in the launcher (it opens CoralGift.exe and the game). Keep the black CoralGift window open while you stream.",
+    "Click Start in the launcher (it opens CoralGift.exe and the game). It runs in the background (no window) and stops after you close the game.",
     "Triggers tab: add TikTok gifts, follows, shares, likes or chat commands and pick the effect each one triggers. Then click the TikTok button at the top, type your username and Connect after you go LIVE. The launcher must stay open (it keeps running in the background while you are live).",
     "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21300/<effect>?name={nickname}",
     "Or key presses (any stream tool): hotkeys live in CoralGift.txt next to CoralGift.exe (created on the first start).",
@@ -1129,7 +1129,7 @@
     "You need your own copy of CTR Nitro-Fueled for PS4, USA edition (CUSA13795) with update 1.21, dumped from a PS4 you own. Other regions and versions are not supported. We cannot help you find a copy of this game online, and we do not help with dumping.",
     "You also need the free CTR-NitroFueled-PC port (open source): https://github.com/GetLostIn/CTR-NitroFueled-PC (tested with v0.4). Get the game running well with the port's own launcher first.",
     "Change folder: pick the folder that holds CTR-NitroFueled-PC.exe, then Install.",
-    "Click Start (opens CTRGift.exe and the port's launcher). Keep the black CTRGift window open while you stream.",
+    "Click Start (opens CTRGift.exe and the port's launcher). It runs in the background (no window) and stops after you close the game.",
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then Connect your LIVE with the TikTok button. Test a few effects in a race before you go live.",
     "Effects only run during a race. Gifts in menus or the pause menu wait up to 90 s for a race, one per second.",
     "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21302/<effect>?name={nickname}",
@@ -1395,7 +1395,7 @@
    "after_install": "Get Derpy's Script Loader (Setup list) if you have not yet, then Start.",
    "howto": [
     "Install Derpy's Script Loader once (free, Nexus Mods): the Setup list has a Get it button. Copy derpy_script_loader.asi and the _derpy_script_loader folder into the Bully Scholarship Edition folder.",
-    "Click Install, then Start (opens BullyGift.exe and the game). Keep the black BullyGift window open while you stream.",
+    "Click Install, then Start (opens BullyGift.exe and the game). It runs in the background (no window) and stops after you close the game.",
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then Connect your LIVE with the TikTok button.",
     "Effects run while you play (not in menus or cutscenes); the viewer's name shows as a banner.",
     "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21304/<effect>?name={nickname}",
@@ -2675,7 +2675,7 @@
    "port": 21307,
    "after_install": "Click Start: it opens SisyphusGift.exe and the game. Effects run in single player.",
    "howto": [
-    "Click Install (your save is backed up first), then Start: it opens SisyphusGift.exe and the game. Keep the black SisyphusGift window open.",
+    "Click Install (your save is backed up first), then Start: it opens SisyphusGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Play single player: every effect shows the viewer's name on screen; timed effects count down on the left.",
     "The game autosaves, so where a sabotage leaves your rock is where it stays.",
@@ -3325,7 +3325,7 @@
    "port": 21308,
    "after_install": "Click Start: it opens ThiefGift.exe and the game.",
    "howto": [
-    "Click Install (your save is backed up first), then Start: it opens ThiefGift.exe and the game. Keep the black ThiefGift window open.",
+    "Click Install (your save is backed up first), then Start: it opens ThiefGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Every effect shows the viewer's name on screen; timed effects count down on the left.",
     "Alarm, sneeze and blackout work on the house you are in or next to.",
@@ -3706,7 +3706,7 @@
    "port": 21309,
    "after_install": "Click Start: it opens GOIGift.exe and the game.",
    "howto": [
-    "Click Install, then Start: it opens GOIGift.exe and the game. Keep the black GOIGift window open.",
+    "Click Install, then Start: it opens GOIGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Every effect shows the viewer's name on screen; timed effects count down on the left.",
     "The game saves your climb all the time: where a gift throws you is where your save continues.",
@@ -4092,7 +4092,7 @@
    "port": 21312,
    "after_install": "Click Start: it opens ChainedGift.exe and the game. Play solo.",
    "howto": [
-    "Click Install, then Start: it opens ChainedGift.exe and the game. Keep the black ChainedGift window open.",
+    "Click Install, then Start: it opens ChainedGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
     "Play SOLO: the effects are made for solo play.",
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Every effect shows the viewer's name in the game's chat box (bottom left).",
@@ -4616,11 +4616,11 @@
    "saves": [],
    "bridge": "MetalSlugGift.exe",
    "version": "1.0.1",
-   "changelog": "Airstrike works in every part of the level (it found the grenades only in some spots). Weapon gifts now show the big gun in your hands. Airstrike and barrage bring the game window to the front.",
+   "changelog": "Weapon gifts fixed: the right weapons (Laser and Super Grenade added, big versions renamed), random picks from all 7 weapons, and the weapon shows in your hands.",
    "port": 21306,
    "after_install": "Click Start: it opens MetalSlugGift.exe and the game.",
    "howto": [
-    "Click Install, then Start: it opens MetalSlugGift.exe and the game. Keep the black MetalSlugGift window open.",
+    "Click Install, then Start: it opens MetalSlugGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
     "Play a mission as player 1.",
     "Airstrike and grenade barrage press your grenade key for you (read from the game's key settings): keep the game window in front.",
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
@@ -4646,7 +4646,7 @@
     ],
     [
      "weapon:random",
-     "A weapon with ammo, picked by you or at random"
+     "A weapon with ammo (Heavy MG, Rocket, Shotgun, Flame, Laser, Iron Lizard, Super Grenade or a big version)"
     ],
     [
      "airstrike:6",
@@ -4737,7 +4737,7 @@
      "id": "weapon",
      "name": "Weapon drop",
      "cat": "Help",
-     "desc": "A weapon with ammo, picked by you or at random",
+     "desc": "A weapon with ammo (Heavy MG, Rocket, Shotgun, Flame, Laser, Iron Lizard, Super Grenade or a big version)",
      "template": "weapon:{w}",
      "params": [
       {
@@ -4752,7 +4752,7 @@
         },
         {
          "v": "super",
-         "l": "Random SUPER weapon"
+         "l": "Random BIG weapon"
         },
         {
          "v": "hmg",
@@ -4760,7 +4760,7 @@
         },
         {
          "v": "rocket",
-         "l": "Rocket Launcher"
+         "l": "Rocket"
         },
         {
          "v": "shotgun",
@@ -4771,28 +4771,36 @@
          "l": "Flame Shot"
         },
         {
+         "v": "laser",
+         "l": "Laser"
+        },
+        {
          "v": "lizard",
          "l": "Iron Lizard"
         },
         {
-         "v": "superhmg",
-         "l": "Super Heavy Machine Gun"
+         "v": "supergrenade",
+         "l": "Super Grenade"
         },
         {
-         "v": "superrocket",
-         "l": "Super Rocket Launcher"
+         "v": "bighmg",
+         "l": "Big Heavy Machine Gun"
         },
         {
-         "v": "supershotgun",
-         "l": "Super Shotgun"
+         "v": "bigshotgun",
+         "l": "Big Shotgun"
         },
         {
-         "v": "superflame",
-         "l": "Super Flame Shot"
+         "v": "bigflame",
+         "l": "Big Flame Shot"
         },
         {
-         "v": "superlizard",
-         "l": "Super Iron Lizard"
+         "v": "biglaser",
+         "l": "Big Laser"
+        },
+        {
+         "v": "biglizard",
+         "l": "Big Iron Lizard"
         }
        ]
       }
@@ -4927,13 +4935,13 @@
   "lynk": ""
  },
  "launcher": {
-  "version": "2.6.3",
-  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v2.6.3/VankhaMods-Launcher.exe",
-  "updated": "2026-12-01",
-  "sha256": "ff0f85562c1795e4696381eec3e001d9d6456da6ca4ef4a2715d7726e2438c42",
-  "size": 19041602,
+  "version": "2.6.4",
+  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v2.6.4/VankhaMods-Launcher.exe",
+  "updated": "2026-12-02",
+  "sha256": "8c99beec29b68bea2229804a205fda60cecc5eb16dc715574b1773869fdf126f",
+  "size": 19044789,
   "min_version": "2.3.3",
-  "mirror": "https://vankhamods-dl.vankhamods.workers.dev/VankhaMods-Launcher-2.6.3.exe"
+  "mirror": "https://vankhamods-dl.vankhamods.workers.dev/VankhaMods-Launcher-2.6.4.exe"
  },
  "apps": [
   {
@@ -4987,7 +4995,7 @@
    "after_install": "Click Start: it opens SkyrimGift.exe and Skyrim through skse64_loader.exe. Load a save, then gifts work.",
    "howto": [
     "Get SKSE64 once (free, Nexus Mods): the Setup list has a Get it button.",
-    "Click Install, then Start (opens SkyrimGift.exe and Skyrim through SKSE). Keep the black SkyrimGift window open while you stream.",
+    "Click Install, then Start (opens SkyrimGift.exe and Skyrim through SKSE). It runs in the background (no window) and stops after you close the game.",
     "The launcher switches VankhaGift.esp on in your load order by itself.",
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Effects run while you play; the viewer's name shows in the corner and on spawned enemies.",
