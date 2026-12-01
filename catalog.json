@@ -3309,6 +3309,389 @@
    "size": 9724131,
    "updated": "2026-12-01",
    "mirror": "https://vankhamods-dl.vankhamods.workers.dev/sisyphus-1.0.zip"
+  },
+  {
+   "id": "thief",
+   "name": "Thief Simulator",
+   "appid": "704850",
+   "dest": "",
+   "process": "thief.exe",
+   "saves": [
+    "%USERPROFILE%\\AppData\\LocalLow\\Noble Muffins\\Thief Simulator"
+   ],
+   "bridge": "ThiefGift.exe",
+   "version": "1.0",
+   "changelog": "First release: 19 effects - viewers call the police, set off alarms, make you sneeze, rip your bag, break your flashlight and more.",
+   "port": 21308,
+   "after_install": "Click Start: it opens ThiefGift.exe and the game.",
+   "howto": [
+    "Click Install (your save is backed up first), then Start: it opens ThiefGift.exe and the game. Keep the black ThiefGift window open.",
+    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Every effect shows the viewer's name on screen; timed effects count down on the left.",
+    "Alarm, sneeze and blackout work on the house you are in or next to.",
+    "Steam achievements are off while the mod is installed. Uninstall to get them back."
+   ],
+   "effects": [
+    [
+     "police",
+     "A viewer calls the cops on you: sirens, stars and a countdown"
+    ],
+    [
+     "alarm",
+     "The alarm of the house next to you goes off and the police are on the way"
+    ],
+    [
+     "sneeze",
+     "You sneeze: every tenant of the house hears it and comes looking"
+    ],
+    [
+     "steal",
+     "A viewer steals cash from you"
+    ],
+    [
+     "leak",
+     "Loot falls out of your backpack and is gone"
+    ],
+    [
+     "flashlight",
+     "Your flashlight dies and cannot be switched on"
+    ],
+    [
+     "morning",
+     "The clock jumps to the morning: everybody wakes up"
+    ],
+    [
+     "heavy",
+     "Loud, slow footsteps that tenants hear easily"
+    ],
+    [
+     "invert",
+     "Forward is back, left is right"
+    ],
+    [
+     "drunk",
+     "The camera sways and tilts"
+    ],
+    [
+     "money",
+     "A viewer gives you cash"
+    ],
+    [
+     "cloak",
+     "Nobody can see you for a while"
+    ],
+    [
+     "cancelpolice",
+     "The police call is cancelled"
+    ],
+    [
+     "night",
+     "The clock jumps to midnight"
+    ],
+    [
+     "ninja",
+     "Silent and faster footsteps"
+    ],
+    [
+     "blackout",
+     "The power of the house next to you is cut"
+    ],
+    [
+     "siren",
+     "A police siren plays, but nobody is coming (gotcha)"
+    ],
+    [
+     "giant",
+     "You grow huge"
+    ],
+    [
+     "mini",
+     "You shrink"
+    ]
+   ],
+   "configs": [
+    "ThiefGift.txt",
+    "BepInEx/config/BepInEx.cfg"
+   ],
+   "fx": [
+    {
+     "id": "police",
+     "name": "Call the police",
+     "cat": "Sabotage",
+     "desc": "A viewer calls the cops on you: sirens, stars and a countdown",
+     "template": "police:{arrive}",
+     "params": [
+      {
+       "k": "arrive",
+       "label": "Police arrive in",
+       "type": "int",
+       "min": 5,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "alarm",
+     "name": "House alarm",
+     "cat": "Sabotage",
+     "desc": "The alarm of the house next to you goes off and the police are on the way",
+     "template": "alarm",
+     "params": []
+    },
+    {
+     "id": "sneeze",
+     "name": "Sneeze",
+     "cat": "Sabotage",
+     "desc": "You sneeze: every tenant of the house hears it and comes looking",
+     "template": "sneeze",
+     "params": []
+    },
+    {
+     "id": "steal",
+     "name": "Pickpocket",
+     "cat": "Sabotage",
+     "desc": "A viewer steals cash from you",
+     "template": "steal:{amount}",
+     "params": [
+      {
+       "k": "amount",
+       "label": "Amount",
+       "type": "int",
+       "min": 10,
+       "max": 5000,
+       "default": 300,
+       "unit": "$"
+      }
+     ]
+    },
+    {
+     "id": "leak",
+     "name": "Ripped bag",
+     "cat": "Sabotage",
+     "desc": "Loot falls out of your backpack and is gone",
+     "template": "leak:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Items",
+       "type": "int",
+       "min": 1,
+       "max": 10,
+       "default": 2,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "flashlight",
+     "name": "Broken flashlight",
+     "cat": "Sabotage",
+     "desc": "Your flashlight dies and cannot be switched on",
+     "template": "flashlight:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "morning",
+     "name": "Sunrise",
+     "cat": "Sabotage",
+     "desc": "The clock jumps to the morning: everybody wakes up",
+     "template": "morning",
+     "params": []
+    },
+    {
+     "id": "heavy",
+     "name": "Heavy steps",
+     "cat": "Sabotage",
+     "desc": "Loud, slow footsteps that tenants hear easily",
+     "template": "heavy:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "invert",
+     "name": "Reversed controls",
+     "cat": "Sabotage",
+     "desc": "Forward is back, left is right",
+     "template": "invert:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "drunk",
+     "name": "Drunk camera",
+     "cat": "Sabotage",
+     "desc": "The camera sways and tilts",
+     "template": "drunk:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "money",
+     "name": "Cash gift",
+     "cat": "Help",
+     "desc": "A viewer gives you cash",
+     "template": "money:{amount}",
+     "params": [
+      {
+       "k": "amount",
+       "label": "Amount",
+       "type": "int",
+       "min": 10,
+       "max": 5000,
+       "default": 500,
+       "unit": "$"
+      }
+     ]
+    },
+    {
+     "id": "cloak",
+     "name": "Invisibility",
+     "cat": "Help",
+     "desc": "Nobody can see you for a while",
+     "template": "cloak:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "cancelpolice",
+     "name": "Call off the police",
+     "cat": "Help",
+     "desc": "The police call is cancelled",
+     "template": "cancelpolice",
+     "params": []
+    },
+    {
+     "id": "night",
+     "name": "Midnight",
+     "cat": "Help",
+     "desc": "The clock jumps to midnight",
+     "template": "night",
+     "params": []
+    },
+    {
+     "id": "ninja",
+     "name": "Ninja feet",
+     "cat": "Help",
+     "desc": "Silent and faster footsteps",
+     "template": "ninja:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "blackout",
+     "name": "Blackout",
+     "cat": "Help",
+     "desc": "The power of the house next to you is cut",
+     "template": "blackout",
+     "params": []
+    },
+    {
+     "id": "siren",
+     "name": "Fake siren",
+     "cat": "Funny",
+     "desc": "A police siren plays, but nobody is coming (gotcha)",
+     "template": "siren",
+     "params": []
+    },
+    {
+     "id": "giant",
+     "name": "Giant thief",
+     "cat": "Funny",
+     "desc": "You grow huge",
+     "template": "giant:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "mini",
+     "name": "Mini thief",
+     "cat": "Funny",
+     "desc": "You shrink",
+     "template": "mini:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    }
+   ],
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/thief-v1.0/thief-1.0.zip",
+   "sha256": "5a83b11dea4cc431523b7c054d6da97a62f64b396c50363240658dde0078eece",
+   "size": 9719875,
+   "updated": "2026-12-01",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/thief-1.0.zip"
   }
  ],
  "links": {
