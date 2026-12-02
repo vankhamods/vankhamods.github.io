@@ -2670,7 +2670,7 @@
     "%USERPROFILE%\\AppData\\LocalLow\\Cream\\The Game of Sisyphus"
    ],
    "bridge": "SisyphusGift.exe",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "changelog": "Steam achievements work again with the mod installed.",
    "port": 21307,
    "after_install": "Click Start: it opens SisyphusGift.exe and the game. Effects run in single player.",
@@ -3304,11 +3304,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/sisyphus-v1.0.1/sisyphus-1.0.1.zip",
-   "sha256": "9a55ac90a6f337b89f96e6effa815f0d1b9427de75ac82260db063aab3f24a70",
-   "size": 9725079,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/sisyphus-v1.0.2/sisyphus-1.0.2.zip",
+   "sha256": "6bdd1441615a0fbf8ba7ff987f0d3cc0634fa54f5a86cb5c5e7c74be052aa180",
+   "size": 9725243,
    "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/sisyphus-1.0.1.zip"
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/sisyphus-1.0.2.zip"
   },
   {
    "id": "thief",
