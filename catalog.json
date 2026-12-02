@@ -2671,7 +2671,7 @@
    ],
    "bridge": "SisyphusGift.exe",
    "version": "1.0.1",
-   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
+   "changelog": "Steam achievements work again with the mod installed.",
    "port": 21307,
    "after_install": "Click Start: it opens SisyphusGift.exe and the game. Effects run in single player.",
    "howto": [
@@ -2679,7 +2679,7 @@
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Play single player: every effect shows the viewer's name on screen; timed effects count down on the left.",
     "The game autosaves, so where a sabotage leaves your rock is where it stays.",
-    "Steam achievements are off while the mod is installed. Uninstall to get them back."
+    "Steam achievements keep working: gift effects can help you unlock some of them early."
    ],
    "effects": [
     [
@@ -3321,7 +3321,7 @@
    ],
    "bridge": "ThiefGift.exe",
    "version": "1.0.1",
-   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
+   "changelog": "Steam achievements work again with the mod installed.",
    "port": 21308,
    "after_install": "Click Start: it opens ThiefGift.exe and the game.",
    "howto": [
@@ -3329,7 +3329,7 @@
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Every effect shows the viewer's name on screen; timed effects count down on the left.",
     "Alarm, sneeze and blackout work on the house you are in or next to.",
-    "Steam achievements are off while the mod is installed. Uninstall to get them back."
+    "Steam achievements keep working: gift effects can help you unlock some of them early."
    ],
    "effects": [
     [
@@ -3702,7 +3702,7 @@
    "saves": [],
    "bridge": "GOIGift.exe",
    "version": "1.0.2",
-   "changelog": "New: Launch gift - a big throw that lands near the next checkpoint (help).",
+   "changelog": "Steam achievements work again with the mod installed.",
    "port": 21309,
    "after_install": "Click Start: it opens GOIGift.exe and the game.",
    "howto": [
@@ -3710,7 +3710,7 @@
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Every effect shows the viewer's name on screen; timed effects count down on the left.",
     "The game saves your climb all the time: where a gift throws you is where your save continues.",
-    "Steam achievements are off while the mod is installed. Uninstall to get them back."
+    "Steam achievements keep working: gift effects can help you unlock some of them early."
    ],
    "effects": [
     [
@@ -4110,7 +4110,7 @@
    ],
    "bridge": "ChainedGift.exe",
    "version": "1.0.1",
-   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
+   "changelog": "Steam achievements work again with the mod installed. Leaderboard uploads stay off.",
    "port": 21312,
    "after_install": "Click Start: it opens ChainedGift.exe and the game. Play solo.",
    "howto": [
@@ -4119,7 +4119,7 @@
     "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Every effect shows the viewer's name in the game's chat box (bottom left).",
     "The game saves your climb: where a gift throws you is where your save continues.",
-    "Steam leaderboard uploads and achievements are off while the mod is installed. Uninstall to get them back."
+    "Steam leaderboard uploads are off while the mod is installed (no fake times); achievements keep working."
    ],
    "effects": [
     [
@@ -4637,8 +4637,8 @@
    "process": "mslug3.exe",
    "saves": [],
    "bridge": "MetalSlugGift.exe",
-   "version": "1.1",
-   "changelog": "New: Fat gift - the game's own fat transformation (0 = until cured; a second gift adds time); Cure also slims. Zombie and Fat replace each other, the newest gift wins. The game no longer pauses when its window loses focus (Esc still pauses).",
+   "version": "1.2",
+   "changelog": "New: Restart mission and Back to Mission 1 gifts (score and lives stay). Fixed: a Fat gift during Zombie could reset the game.",
    "port": 21306,
    "after_install": "Click Start: it opens MetalSlugGift.exe and the game.",
    "howto": [
@@ -4657,6 +4657,14 @@
     [
      "fat:30",
      "You eat too much and turn fat: slow and wide until the time runs out"
+    ],
+    [
+     "restart",
+     "The current mission starts over from its beginning"
+    ],
+    [
+     "mission1",
+     "Back to the very start of Mission 1"
     ],
     [
      "pistol",
@@ -4742,6 +4750,22 @@
        "unit": "s"
       }
      ]
+    },
+    {
+     "id": "restart",
+     "name": "Restart mission",
+     "cat": "Sabotage",
+     "desc": "The current mission starts over from its beginning",
+     "template": "restart",
+     "params": []
+    },
+    {
+     "id": "mission1",
+     "name": "Back to Mission 1",
+     "cat": "Sabotage",
+     "desc": "Back to the very start of Mission 1",
+     "template": "mission1",
+     "params": []
     },
     {
      "id": "pistol",
@@ -4967,11 +4991,11 @@
      "params": []
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mslug3-v1.1/mslug3-1.1.zip",
-   "sha256": "a8fba8d8abc501a8c56944520309444a23faa50cb03ec37e85921a971314c573",
-   "size": 9080607,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mslug3-v1.2/mslug3-1.2.zip",
+   "sha256": "94cc994005ec7bb12ac726ce4207dcf30229bdd4ef22da8aae3fa2d2fdbfbe43",
+   "size": 9080196,
    "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/mslug3-1.1.zip"
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/mslug3-1.2.zip"
   },
   {
    "id": "adgac",
@@ -4982,7 +5006,7 @@
    "saves": [],
    "bridge": "ADGACGift.exe",
    "version": "1.0",
-   "changelog": "First release: 21 effects.",
+   "changelog": "Steam achievements work again with the mod installed.",
    "port": 21311,
    "after_install": "Click Start: it opens ADGACGift.exe and the game.",
    "howto": [
@@ -4992,7 +5016,7 @@
     "The game saves your climb every 20 seconds: where a gift throws you is where your save continues.",
     "Fall and Rescue use spots you held on to this session; right after the game starts Fall drops you for real.",
     "The game keeps running when its window loses focus; press Esc to pause it.",
-    "Steam achievements are off while the mod is installed. Uninstall to get them back."
+    "Steam achievements keep working: gift effects can help you unlock some of them early."
    ],
    "effects": [
     [
