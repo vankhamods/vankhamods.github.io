@@ -3320,7 +3320,7 @@
     "%USERPROFILE%\\AppData\\LocalLow\\Noble Muffins\\Thief Simulator"
    ],
    "bridge": "ThiefGift.exe",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "changelog": "Steam achievements work again with the mod installed.",
    "port": 21308,
    "after_install": "Click Start: it opens ThiefGift.exe and the game.",
@@ -3687,11 +3687,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/thief-v1.0.1/thief-1.0.1.zip",
-   "sha256": "0242714b4680b8438a4af8b2040fb51b04cee90bac5dfe7fa84eb6931724e168",
-   "size": 9720157,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/thief-v1.0.2/thief-1.0.2.zip",
+   "sha256": "52f5aa1af0e21dfa1df04958b8a0faf0fe1ab3bc885e2fa2416549d57ae8a29b",
+   "size": 9719846,
    "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/thief-1.0.1.zip"
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/thief-1.0.2.zip"
   },
   {
    "id": "goi",
