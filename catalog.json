@@ -4109,7 +4109,7 @@
     "%LOCALAPPDATA%\\ChainedTogether\\Saved\\SaveGames"
    ],
    "bridge": "ChainedGift.exe",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "changelog": "Steam achievements work again with the mod installed. Leaderboard uploads stay off.",
    "port": 21312,
    "after_install": "Click Start: it opens ChainedGift.exe and the game. Play solo.",
@@ -4623,11 +4623,11 @@
      "params": []
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/chained-v1.0.1/chained-1.0.1.zip",
-   "sha256": "b53592f6984abd8dfcb0a6b9611ba1fb2a47fd3942f7b1bba9a5f36bbdcc7981",
-   "size": 17829752,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/chained-v1.0.2/chained-1.0.2.zip",
+   "sha256": "0ceea87ee96b0e141d54274b3e0c1c72618e2e70dd60337c38e7decea50abbf9",
+   "size": 17830139,
    "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/chained-1.0.1.zip"
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/chained-1.0.2.zip"
   },
   {
    "id": "mslug3",
