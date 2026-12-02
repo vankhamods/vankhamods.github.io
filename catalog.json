@@ -3701,7 +3701,7 @@
    "process": "GettingOverIt.exe",
    "saves": [],
    "bridge": "GOIGift.exe",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "changelog": "Steam achievements work again with the mod installed.",
    "port": 21309,
    "after_install": "Click Start: it opens GOIGift.exe and the game.",
@@ -4093,11 +4093,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/goi-v1.0.2/goi-1.0.2.zip",
-   "sha256": "b7f2d93e7b18978490284fa0efc3191c49c6d5a6cca4621746f10cf668d45568",
-   "size": 9720068,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/goi-v1.0.3/goi-1.0.3.zip",
+   "sha256": "548e38c0753a2a994e28e5ced71e312ed2b17bbf60dca237bb88c37fb7bffc15",
+   "size": 9719522,
    "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/goi-1.0.2.zip"
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/goi-1.0.3.zip"
   },
   {
    "id": "chained",
