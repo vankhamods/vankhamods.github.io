@@ -5005,7 +5005,7 @@
    "process": "A Difficult Game About Climbing.exe",
    "saves": [],
    "bridge": "ADGACGift.exe",
-   "version": "1.0",
+   "version": "1.0.1",
    "changelog": "Steam achievements work again with the mod installed.",
    "port": 21311,
    "after_install": "Click Start: it opens ADGACGift.exe and the game.",
@@ -5437,11 +5437,11 @@
      "params": []
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/adgac-v1.0/adgac-1.0.zip",
-   "sha256": "d968df41143c3604bec740a499dd22af5de6ffc316e3e17654fd54b3dfc6639e",
-   "size": 9723002,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/adgac-v1.0.1/adgac-1.0.1.zip",
+   "sha256": "af2d45913a7604879e572017ee5d963a4dbee3c48c0108dd8c710983318ca017",
+   "size": 9723491,
    "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/adgac-1.0.zip"
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/adgac-1.0.1.zip"
   }
  ],
  "links": {
