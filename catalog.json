@@ -4615,8 +4615,8 @@
    "process": "mslug3.exe",
    "saves": [],
    "bridge": "MetalSlugGift.exe",
-   "version": "1.0.3",
-   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
+   "version": "1.1",
+   "changelog": "New: Fat gift - the game's own fat transformation (0 = until cured; a second gift adds time); Cure also slims. Zombie and Fat replace each other, the newest gift wins. The game no longer pauses when its window loses focus (Esc still pauses).",
    "port": 21306,
    "after_install": "Click Start: it opens MetalSlugGift.exe and the game.",
    "howto": [
@@ -4631,6 +4631,10 @@
     [
      "zombie:20",
      "You turn into a zombie: slow, but your blood vomit hits hard"
+    ],
+    [
+     "fat:30",
+     "You eat too much and turn fat: slow and wide until the time runs out"
     ],
     [
      "pistol",
@@ -4674,7 +4678,7 @@
     ],
     [
      "cure",
-     "A zombie turns back into a human"
+     "A zombie turns back into a human, a fat soldier gets slim"
     ]
    ],
    "configs": [
@@ -4695,6 +4699,24 @@
        "min": 0,
        "max": 600,
        "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "fat",
+     "name": "Fat",
+     "cat": "Sabotage",
+     "desc": "You eat too much and turn fat: slow and wide until the time runs out",
+     "template": "fat:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration (0 = until cured)",
+       "type": "int",
+       "min": 0,
+       "max": 600,
+       "default": 30,
        "unit": "s"
       }
      ]
@@ -4918,16 +4940,16 @@
      "id": "cure",
      "name": "Cure",
      "cat": "Help",
-     "desc": "A zombie turns back into a human",
+     "desc": "A zombie turns back into a human, a fat soldier gets slim",
      "template": "cure",
      "params": []
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mslug3-v1.0.3/mslug3-1.0.3.zip",
-   "sha256": "caf73ecae15179f144bb3c1d8df7e62beea05cc484146a58358a83b36e74a4f2",
-   "size": 9075840,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/mslug3-v1.1/mslug3-1.1.zip",
+   "sha256": "a8fba8d8abc501a8c56944520309444a23faa50cb03ec37e85921a971314c573",
+   "size": 9080607,
    "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/mslug3-1.0.3.zip"
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/mslug3-1.1.zip"
   }
  ],
  "links": {
