@@ -2670,7 +2670,7 @@
     "%USERPROFILE%\\AppData\\LocalLow\\Cream\\The Game of Sisyphus"
    ],
    "bridge": "SisyphusGift.exe",
-   "version": "1.0",
+   "version": "1.0.1",
    "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21307,
    "after_install": "Click Start: it opens SisyphusGift.exe and the game. Effects run in single player.",
@@ -3304,11 +3304,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/sisyphus-v1.0/sisyphus-1.0.zip",
-   "sha256": "f4f3c1e266af27e87dad796b24700e5088c5cd621a576ba6bfff1a22f1d4005e",
-   "size": 9724131,
-   "updated": "2026-12-01",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/sisyphus-1.0.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/sisyphus-v1.0.1/sisyphus-1.0.1.zip",
+   "sha256": "9a55ac90a6f337b89f96e6effa815f0d1b9427de75ac82260db063aab3f24a70",
+   "size": 9725079,
+   "updated": "2026-12-02",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/sisyphus-1.0.1.zip"
   },
   {
    "id": "thief",
