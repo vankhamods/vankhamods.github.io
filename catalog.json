@@ -1121,7 +1121,7 @@
    "process": "sacredfire.exe",
    "saves": [],
    "bridge": "CTRGift.exe",
-   "version": "1.0",
+   "version": "1.0.1",
    "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21302,
    "after_install": "Click Start: it opens CTRGift.exe and the port's launcher. Effects run during races.",
@@ -1375,11 +1375,11 @@
     "cover": "img/ctr-cover.jpg",
     "hero": "img/ctr-hero.jpg"
    },
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/ctr-v1.0/ctr-1.0.zip",
-   "sha256": "ac83985138d9cb9ac80a4e227171afa3ccc5f4d04782e6d0f8bf18aa886fe776",
-   "size": 8117220,
-   "updated": "2026-11-30",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/ctr-1.0.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/ctr-v1.0.1/ctr-1.0.1.zip",
+   "sha256": "40b8d2ed338ba6d1afef00152ab9763a0f3edf5caf25027eb6fd9ebf24025179",
+   "size": 9102419,
+   "updated": "2026-12-02",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/ctr-1.0.1.zip"
   },
   {
    "id": "bully",
