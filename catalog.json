@@ -3701,7 +3701,7 @@
    "process": "GettingOverIt.exe",
    "saves": [],
    "bridge": "GOIGift.exe",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "changelog": "New: Launch gift - a big throw that lands near the next checkpoint (help).",
    "port": 21309,
    "after_install": "Click Start: it opens GOIGift.exe and the game.",
@@ -4093,11 +4093,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/goi-v1.0.1/goi-1.0.1.zip",
-   "sha256": "b3a6d85297b6810aee3b004af6b5b9292c417060a1d7e62fc34f5f06f9650966",
-   "size": 9719852,
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/goi-v1.0.2/goi-1.0.2.zip",
+   "sha256": "b7f2d93e7b18978490284fa0efc3191c49c6d5a6cca4621746f10cf668d45568",
+   "size": 9720068,
    "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/goi-1.0.1.zip"
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/goi-1.0.2.zip"
   },
   {
    "id": "chained",
