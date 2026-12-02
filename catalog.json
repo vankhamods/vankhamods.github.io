@@ -3701,7 +3701,7 @@
    "process": "GettingOverIt.exe",
    "saves": [],
    "bridge": "GOIGift.exe",
-   "version": "1.0",
+   "version": "1.0.1",
    "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21309,
    "after_install": "Click Start: it opens GOIGift.exe and the game.",
@@ -4071,11 +4071,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/goi-v1.0/goi-1.0.zip",
-   "sha256": "ab27bb9bceeb39d04ebd1d5316531cafe912a714c89c17b4b4454123472e4c37",
-   "size": 9719064,
-   "updated": "2026-12-01",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/goi-1.0.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/goi-v1.0.1/goi-1.0.1.zip",
+   "sha256": "b3a6d85297b6810aee3b004af6b5b9292c417060a1d7e62fc34f5f06f9650966",
+   "size": 9719852,
+   "updated": "2026-12-02",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/goi-1.0.1.zip"
   },
   {
    "id": "chained",
