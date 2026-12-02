@@ -3320,7 +3320,7 @@
     "%USERPROFILE%\\AppData\\LocalLow\\Noble Muffins\\Thief Simulator"
    ],
    "bridge": "ThiefGift.exe",
-   "version": "1.0",
+   "version": "1.0.1",
    "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21308,
    "after_install": "Click Start: it opens ThiefGift.exe and the game.",
@@ -3687,11 +3687,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/thief-v1.0/thief-1.0.zip",
-   "sha256": "5a83b11dea4cc431523b7c054d6da97a62f64b396c50363240658dde0078eece",
-   "size": 9719875,
-   "updated": "2026-12-01",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/thief-1.0.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/thief-v1.0.1/thief-1.0.1.zip",
+   "sha256": "0242714b4680b8438a4af8b2040fb51b04cee90bac5dfe7fa84eb6931724e168",
+   "size": 9720157,
+   "updated": "2026-12-02",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/thief-1.0.1.zip"
   },
   {
    "id": "goi",
