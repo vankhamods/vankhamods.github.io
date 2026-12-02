@@ -2065,7 +2065,7 @@
    "process": "Cities.exe",
    "saves": [],
    "bridge": "CitiesGift.exe",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21303,
    "after_install": "Start the game, open Content Manager > Mods and switch on \"VankhaMods Gift Mod\" once.",
@@ -2654,11 +2654,11 @@
     "text": "This mod needs the Natural Disasters DLC for Cities: Skylines. Without it meteors, tornadoes, earthquakes and the other disasters do nothing."
    },
    "dest_create": true,
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/cities-v1.0.1/cities-1.0.1.zip",
-   "sha256": "f185ce71b8c157d2147ebf2f6b99844505f84d3ffe61245001eefccad45e5d24",
-   "size": 9077849,
-   "updated": "2026-12-01",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/cities-1.0.1.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/cities-v1.0.2/cities-1.0.2.zip",
+   "sha256": "67ece597788cfb7ee71e60dbff98e33be65d016611fb46422c0b4280564136e0",
+   "size": 9078262,
+   "updated": "2026-12-02",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/cities-1.0.2.zip"
   },
   {
    "id": "sisyphus",
