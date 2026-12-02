@@ -10,8 +10,8 @@
     "%USERPROFILE%\\AppData\\LocalLow\\Bandai Namco Entertainment\\Digimon World Next Order"
    ],
    "bridge": "DWNOGift.exe",
-   "version": "1.4.0",
-   "changelog": "Webhook triggers with the gift sender's name in every popup; gift spam is queued, nothing is lost.",
+   "version": "1.4.1",
+   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21301,
    "after_install": "Start the game once: the first start with BepInEx takes 1-3 minutes (black screen). That is normal.",
    "howto": [
@@ -402,10 +402,10 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/dwno-v1.4.0/dwno-1.4.0.zip",
-   "sha256": "4078fb2a1c9812c30f8af91ad39ff9826c5c313ae73b1928572bb045e4e70594",
-   "size": 43450325,
-   "updated": "2026-11-27",
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/dwno-v1.4.1/dwno-1.4.1.zip",
+   "sha256": "e7564d200f8351ae5d283efdebdbe907486f6312d22c46f4f673e0d8951319e9",
+   "size": 44435587,
+   "updated": "2026-12-02",
    "mirror": ""
   },
   {
@@ -419,7 +419,7 @@
    ],
    "bridge": "CoralGift.exe",
    "version": "1.1",
-   "changelog": "Fix: the spin effect could crash the game; it is now smooth and safe. Works with the launcher's TikTok triggers, goals and overlays.",
+   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21300,
    "after_install": "",
    "howto": [
@@ -1122,7 +1122,7 @@
    "saves": [],
    "bridge": "CTRGift.exe",
    "version": "1.0",
-   "changelog": "First release: 23 effects (items, Wumpa, boosts, spin outs, respawn, restart) from TikTok gifts, follows, shares, likes and commands.",
+   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21302,
    "after_install": "Click Start: it opens CTRGift.exe and the port's launcher. Effects run during races.",
    "howto": [
@@ -1390,7 +1390,7 @@
    "saves": [],
    "bridge": "BullyGift.exe",
    "version": "1.0",
-   "changelog": "First release: 50 effects - students attack or protect Jimmy, humiliations, forced costumes, trouble meter, weapons, explosions, weather.",
+   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21304,
    "after_install": "Get Derpy's Script Loader (Setup list) if you have not yet, then Start.",
    "howto": [
@@ -2066,7 +2066,7 @@
    "saves": [],
    "bridge": "CitiesGift.exe",
    "version": "1.0.1",
-   "changelog": "Tornadoes now appear about 1 second after the camera arrives (was 2-3 s).",
+   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21303,
    "after_install": "Start the game, open Content Manager > Mods and switch on \"VankhaMods Gift Mod\" once.",
    "howto": [
@@ -2671,7 +2671,7 @@
    ],
    "bridge": "SisyphusGift.exe",
    "version": "1.0",
-   "changelog": "First release: 28 effects - rock slips, explosions, ice road, bowling balls, reversed controls, giant rock, ball rain and more.",
+   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21307,
    "after_install": "Click Start: it opens SisyphusGift.exe and the game. Effects run in single player.",
    "howto": [
@@ -3321,7 +3321,7 @@
    ],
    "bridge": "ThiefGift.exe",
    "version": "1.0",
-   "changelog": "First release: 19 effects - viewers call the police, set off alarms, make you sneeze, rip your bag, break your flashlight and more.",
+   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21308,
    "after_install": "Click Start: it opens ThiefGift.exe and the game.",
    "howto": [
@@ -3702,7 +3702,7 @@
    "saves": [],
    "bridge": "GOIGift.exe",
    "version": "1.0",
-   "changelog": "First release: 16 effects - viewers throw you down the mountain, soap your hammer, blow you up, rain balls on you, or lift you up.",
+   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21309,
    "after_install": "Click Start: it opens GOIGift.exe and the game.",
    "howto": [
@@ -4088,7 +4088,7 @@
    ],
    "bridge": "ChainedGift.exe",
    "version": "1.0",
-   "changelog": "First release: 23 effects for solo play - viewers throw you down checkpoints, blow you up, ice the floor, flip the world, or give you wings and lift you up.",
+   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21312,
    "after_install": "Click Start: it opens ChainedGift.exe and the game. Play solo.",
    "howto": [
@@ -4616,7 +4616,7 @@
    "saves": [],
    "bridge": "MetalSlugGift.exe",
    "version": "1.0.2",
-   "changelog": "Weapon gifts fixed: the right weapons (Laser and Super Grenade added, big versions renamed), random picks from all 7 weapons, and the weapon shows in your hands.",
+   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21306,
    "after_install": "Click Start: it opens MetalSlugGift.exe and the game.",
    "howto": [
