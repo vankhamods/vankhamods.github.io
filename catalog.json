@@ -3702,7 +3702,7 @@
    "saves": [],
    "bridge": "GOIGift.exe",
    "version": "1.0.1",
-   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
+   "changelog": "New: Launch gift - a big throw that lands near the next checkpoint (help).",
    "port": 21309,
    "after_install": "Click Start: it opens GOIGift.exe and the game.",
    "howto": [
@@ -3764,6 +3764,10 @@
     [
      "lift:1",
      "Diogenes jumps checkpoints up the mountain"
+    ],
+    [
+     "launch:1",
+     "Diogenes is thrown through the air and lands near the next checkpoint up the mountain"
     ],
     [
      "moon:15",
@@ -4011,6 +4015,24 @@
        "type": "int",
        "min": 1,
        "max": 10,
+       "default": 1,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "launch",
+     "name": "Launch",
+     "cat": "Help",
+     "desc": "Diogenes is thrown through the air and lands near the next checkpoint up the mountain",
+     "template": "launch:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Checkpoints ahead",
+       "type": "int",
+       "min": 1,
+       "max": 3,
        "default": 1,
        "unit": ""
       }
@@ -4950,6 +4972,452 @@
    "size": 9080607,
    "updated": "2026-12-02",
    "mirror": "https://vankhamods-dl.vankhamods.workers.dev/mslug3-1.1.zip"
+  },
+  {
+   "id": "adgac",
+   "name": "A Difficult Game About Climbing",
+   "appid": "2497920",
+   "dest": "",
+   "process": "A Difficult Game About Climbing.exe",
+   "saves": [],
+   "bridge": "ADGACGift.exe",
+   "version": "1.0",
+   "changelog": "First release: 21 effects.",
+   "port": 21311,
+   "after_install": "Click Start: it opens ADGACGift.exe and the game.",
+   "howto": [
+    "Click Install, then Start: it opens ADGACGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
+    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Every effect shows the viewer's name on screen; timed effects count down on the left.",
+    "The game saves your climb every 20 seconds: where a gift throws you is where your save continues.",
+    "Fall and Rescue use spots you held on to this session; right after the game starts Fall drops you for real.",
+    "The game keeps running when its window loses focus; press Esc to pause it.",
+    "Steam achievements are off while the mod is installed. Uninstall to get them back."
+   ],
+   "effects": [
+    [
+     "drop",
+     "Both hands let go of the wall at once"
+    ],
+    [
+     "fall:10",
+     "The climber is thrown back down the mountain"
+    ],
+    [
+     "push:14",
+     "A sudden shove knocks the climber off the wall"
+    ],
+    [
+     "heavy:15",
+     "Gravity doubles"
+    ],
+    [
+     "weak:15",
+     "The arms pull with half their strength"
+    ],
+    [
+     "butter:15",
+     "Slippery hands: grips slide and let go by themselves"
+    ],
+    [
+     "wind:10:30",
+     "A storm wind blows from one side"
+    ],
+    [
+     "invert:15",
+     "Mouse movement is reversed"
+    ],
+    [
+     "mirror:15",
+     "Left and right hand swap"
+    ],
+    [
+     "sens:15",
+     "Mouse speed jumps between far too fast and far too slow"
+    ],
+    [
+     "drunk:15",
+     "The camera sways and tilts"
+    ],
+    [
+     "launch:20",
+     "The climber is thrown straight up: grab something on the way"
+    ],
+    [
+     "rescue",
+     "Back up to the highest spot reached this session"
+    ],
+    [
+     "moon:15",
+     "Low gravity"
+    ],
+    [
+     "strong:15",
+     "The arms pull much harder"
+    ],
+    [
+     "chalk:15",
+     "Hands grip everything firmly"
+    ],
+    [
+     "freeze:6",
+     "The climber is locked in place for a moment"
+    ],
+    [
+     "crown",
+     "A royal crown with confetti"
+    ],
+    [
+     "cape",
+     "A hero cape with confetti"
+    ],
+    [
+     "gold",
+     "Golden pants with confetti"
+    ],
+    [
+     "confetti",
+     "A confetti burst"
+    ]
+   ],
+   "configs": [
+    "ADGACGift.txt",
+    "BepInEx/config/BepInEx.cfg"
+   ],
+   "fx": [
+    {
+     "id": "drop",
+     "name": "Let go",
+     "cat": "Sabotage",
+     "desc": "Both hands let go of the wall at once",
+     "template": "drop",
+     "params": []
+    },
+    {
+     "id": "fall",
+     "name": "Thrown down",
+     "cat": "Sabotage",
+     "desc": "The climber is thrown back down the mountain",
+     "template": "fall:{m}",
+     "params": [
+      {
+       "k": "m",
+       "label": "Metres",
+       "type": "int",
+       "min": 2,
+       "max": 200,
+       "default": 10,
+       "unit": "m"
+      }
+     ]
+    },
+    {
+     "id": "push",
+     "name": "Shove",
+     "cat": "Sabotage",
+     "desc": "A sudden shove knocks the climber off the wall",
+     "template": "push:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Power",
+       "type": "int",
+       "min": 5,
+       "max": 30,
+       "default": 14,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "heavy",
+     "name": "Heavy",
+     "cat": "Sabotage",
+     "desc": "Gravity doubles",
+     "template": "heavy:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "weak",
+     "name": "Noodle arms",
+     "cat": "Sabotage",
+     "desc": "The arms pull with half their strength",
+     "template": "weak:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "butter",
+     "name": "Butter hands",
+     "cat": "Sabotage",
+     "desc": "Slippery hands: grips slide and let go by themselves",
+     "template": "butter:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "wind",
+     "name": "Storm",
+     "cat": "Sabotage",
+     "desc": "A storm wind blows from one side",
+     "template": "wind:{secs}:{power}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 10,
+       "unit": "s"
+      },
+      {
+       "k": "power",
+       "label": "Power",
+       "type": "int",
+       "min": 10,
+       "max": 80,
+       "default": 30,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "invert",
+     "name": "Inverted",
+     "cat": "Sabotage",
+     "desc": "Mouse movement is reversed",
+     "template": "invert:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "mirror",
+     "name": "Mirror hands",
+     "cat": "Sabotage",
+     "desc": "Left and right hand swap",
+     "template": "mirror:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "sens",
+     "name": "Crazy mouse",
+     "cat": "Sabotage",
+     "desc": "Mouse speed jumps between far too fast and far too slow",
+     "template": "sens:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "drunk",
+     "name": "Drunk",
+     "cat": "Sabotage",
+     "desc": "The camera sways and tilts",
+     "template": "drunk:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "launch",
+     "name": "Launch",
+     "cat": "Help",
+     "desc": "The climber is thrown straight up: grab something on the way",
+     "template": "launch:{power}",
+     "params": [
+      {
+       "k": "power",
+       "label": "Power",
+       "type": "int",
+       "min": 10,
+       "max": 35,
+       "default": 20,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "rescue",
+     "name": "Rescue",
+     "cat": "Help",
+     "desc": "Back up to the highest spot reached this session",
+     "template": "rescue",
+     "params": []
+    },
+    {
+     "id": "moon",
+     "name": "Moon gravity",
+     "cat": "Help",
+     "desc": "Low gravity",
+     "template": "moon:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "strong",
+     "name": "Super arms",
+     "cat": "Help",
+     "desc": "The arms pull much harder",
+     "template": "strong:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "chalk",
+     "name": "Chalk hands",
+     "cat": "Help",
+     "desc": "Hands grip everything firmly",
+     "template": "chalk:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 120,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "freeze",
+     "name": "Frozen",
+     "cat": "Help",
+     "desc": "The climber is locked in place for a moment",
+     "template": "freeze:{secs}",
+     "params": [
+      {
+       "k": "secs",
+       "label": "Duration",
+       "type": "int",
+       "min": 1,
+       "max": 30,
+       "default": 6,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "crown",
+     "name": "Crown",
+     "cat": "Fun",
+     "desc": "A royal crown with confetti",
+     "template": "crown",
+     "params": []
+    },
+    {
+     "id": "cape",
+     "name": "Hero cape",
+     "cat": "Fun",
+     "desc": "A hero cape with confetti",
+     "template": "cape",
+     "params": []
+    },
+    {
+     "id": "gold",
+     "name": "Golden pants",
+     "cat": "Fun",
+     "desc": "Golden pants with confetti",
+     "template": "gold",
+     "params": []
+    },
+    {
+     "id": "confetti",
+     "name": "Confetti",
+     "cat": "Fun",
+     "desc": "A confetti burst",
+     "template": "confetti",
+     "params": []
+    }
+   ],
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/adgac-v1.0/adgac-1.0.zip",
+   "sha256": "d968df41143c3604bec740a499dd22af5de6ffc316e3e17654fd54b3dfc6639e",
+   "size": 9723002,
+   "updated": "2026-12-02",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/adgac-1.0.zip"
   }
  ],
  "links": {
