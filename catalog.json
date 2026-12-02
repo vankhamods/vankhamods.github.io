@@ -418,7 +418,7 @@
     "%LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames"
    ],
    "bridge": "CoralGift.exe",
-   "version": "1.1",
+   "version": "1.1.1",
    "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
    "port": 21300,
    "after_install": "",
@@ -1107,11 +1107,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/coral-v1.1/coral-1.1.zip",
-   "sha256": "d83332ff37dbd2350ffa8e194456c3b6715c282b2645392179dac24e471493b5",
-   "size": 17213533,
-   "updated": "2026-11-27",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/coral-1.1.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/coral-v1.1.1/coral-1.1.1.zip",
+   "sha256": "69c29f1a1247432a37c1e90f9fdd3891e3b3bdd99cfd21bee17a81ead9391500",
+   "size": 18319639,
+   "updated": "2026-12-02",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/coral-1.1.1.zip"
   },
   {
    "id": "ctr",
