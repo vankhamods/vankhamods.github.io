@@ -5449,13 +5449,13 @@
   "lynk": ""
  },
  "launcher": {
-  "version": "2.7.4",
-  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v2.7.4/VankhaMods-Launcher.exe",
-  "updated": "2026-12-02",
-  "sha256": "735814ab193a03ff3deb9aa78f2bfd646b0195870218a3d4e9e88fa2729c9c52",
-  "size": 24076265,
+  "version": "2.8.0",
+  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v2.8.0/VankhaMods-Launcher.exe",
+  "updated": "2026-12-04",
+  "sha256": "2fdb6307fad01595cfad812caef3de6eac446920ab52a5756c2006a64b32b2b1",
+  "size": 24077747,
   "min_version": "2.3.3",
-  "mirror": "https://vankhamods-dl.vankhamods.workers.dev/VankhaMods-Launcher-2.7.4.exe"
+  "mirror": "https://vankhamods-dl.vankhamods.workers.dev/VankhaMods-Launcher-2.8.0.exe"
  },
  "apps": [
   {
