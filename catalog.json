@@ -1389,7 +1389,7 @@
    "process": "Bully.exe",
    "saves": [],
    "bridge": "BullyGift.exe",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "changelog": "Gifts sent while the game was loading no longer all fire at once. Emoji and non-English names no longer show as button icons; long names are cut.",
    "port": 21304,
    "after_install": "Get Derpy's Script Loader (Setup list) if you have not yet, then Start.",
@@ -2051,11 +2051,11 @@
      "how": "Free mod loader from Nexus Mods. Put derpy_script_loader.asi and the _derpy_script_loader folder into the game folder."
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/bully-v1.0.1/bully-1.0.1.zip",
-   "sha256": "255db67b9b4f39e9e7a438bcb38b850d1b0e17dda9deefc6a80c8c72c3e0fd69",
-   "size": 10168650,
-   "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/bully-1.0.1.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/bully-v1.0.2/bully-1.0.2.zip",
+   "sha256": "a2cd136c2c31ae2b9df575fe0ed0449e372a8e6507df8f808e22a9e80412fbbd",
+   "size": 10169458,
+   "updated": "2026-12-07",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/bully-1.0.2.zip"
   },
   {
    "id": "cities",
