@@ -3320,7 +3320,7 @@
     "%USERPROFILE%\\AppData\\LocalLow\\Noble Muffins\\Thief Simulator"
    ],
    "bridge": "ThiefGift.exe",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "changelog": "Gifts sent while the game was closed no longer all fire at once when it starts. Stacked timed effects stop at 2 minutes. Long viewer names are cut, timers no longer hide under the popups, and a long timer list ends in a '+N more' row.",
    "port": 21308,
    "after_install": "Click Start: it opens ThiefGift.exe and the game.",
@@ -3687,11 +3687,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/thief-v1.0.2/thief-1.0.2.zip",
-   "sha256": "52f5aa1af0e21dfa1df04958b8a0faf0fe1ab3bc885e2fa2416549d57ae8a29b",
-   "size": 9719846,
-   "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/thief-1.0.2.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/thief-v1.0.3/thief-1.0.3.zip",
+   "sha256": "2f5df94d13963460ded61ee39085ee8ec07ea13eac93800aa92485602d84bb7d",
+   "size": 9720442,
+   "updated": "2026-12-07",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/thief-1.0.3.zip"
   },
   {
    "id": "goi",
