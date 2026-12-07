@@ -4109,8 +4109,8 @@
     "%LOCALAPPDATA%\\ChainedTogether\\Saved\\SaveGames"
    ],
    "bridge": "ChainedGift.exe",
-   "version": "1.0.2",
-   "changelog": "Steam achievements work again with the mod installed. Leaderboard uploads stay off.",
+   "version": "1.0.3",
+   "changelog": "Gifts sent while the game was closed no longer all fire at once when it starts. Stacked timed effects stop at 2 minutes. Fall/lift now work while frozen.",
    "port": 21312,
    "after_install": "Click Start: it opens ChainedGift.exe and the game. Play solo.",
    "howto": [
@@ -4623,11 +4623,11 @@
      "params": []
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/chained-v1.0.2/chained-1.0.2.zip",
-   "sha256": "0ceea87ee96b0e141d54274b3e0c1c72618e2e70dd60337c38e7decea50abbf9",
-   "size": 17830139,
-   "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/chained-1.0.2.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/chained-v1.0.3/chained-1.0.3.zip",
+   "sha256": "a3f5bb846a43717f2239420106403e5b205e9422624d0ce019e09b14291aa52a",
+   "size": 17829766,
+   "updated": "2026-12-07",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/chained-1.0.3.zip"
   },
   {
    "id": "mslug3",
