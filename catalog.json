@@ -2670,7 +2670,7 @@
     "%USERPROFILE%\\AppData\\LocalLow\\Cream\\The Game of Sisyphus"
    ],
    "bridge": "SisyphusGift.exe",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "changelog": "Gifts sent while the game was closed no longer all fire at once when it starts. Stacked timed effects stop at 2 minutes. Long viewer names are cut, timers no longer hide under the popups, and a long timer list ends in a '+N more' row.",
    "port": 21307,
    "after_install": "Click Start: it opens SisyphusGift.exe and the game. Effects run in single player.",
@@ -3304,11 +3304,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/sisyphus-v1.0.2/sisyphus-1.0.2.zip",
-   "sha256": "6bdd1441615a0fbf8ba7ff987f0d3cc0634fa54f5a86cb5c5e7c74be052aa180",
-   "size": 9725243,
-   "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/sisyphus-1.0.2.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/sisyphus-v1.0.3/sisyphus-1.0.3.zip",
+   "sha256": "faeee10b35de7829ebd99cba5e1c291f93cd32b9c8a81a885d7213db244dae4c",
+   "size": 9725648,
+   "updated": "2026-12-07",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/sisyphus-1.0.3.zip"
   },
   {
    "id": "thief",
