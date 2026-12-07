@@ -2065,7 +2065,7 @@
    "process": "Cities.exe",
    "saves": [],
    "bridge": "CitiesGift.exe",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "changelog": "Gifts sent while the game was closed no longer all fire at once when it starts. Pause gifts stack up to 2 minutes. Stacked blackout, drought, rain and fog gifts now last until the last one ends.",
    "port": 21303,
    "after_install": "Start the game, open Content Manager > Mods and switch on \"VankhaMods Gift Mod\" once.",
@@ -2654,11 +2654,11 @@
     "text": "This mod needs the Natural Disasters DLC for Cities: Skylines. Without it meteors, tornadoes, earthquakes and the other disasters do nothing."
    },
    "dest_create": true,
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/cities-v1.0.2/cities-1.0.2.zip",
-   "sha256": "67ece597788cfb7ee71e60dbff98e33be65d016611fb46422c0b4280564136e0",
-   "size": 9078262,
-   "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/cities-1.0.2.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/cities-v1.0.3/cities-1.0.3.zip",
+   "sha256": "f643e9da1e4a77c21a1dfa2d75bc9f4f55bed8001e468467d8cf1429f7633c64",
+   "size": 9076202,
+   "updated": "2026-12-07",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/cities-1.0.3.zip"
   },
   {
    "id": "sisyphus",
