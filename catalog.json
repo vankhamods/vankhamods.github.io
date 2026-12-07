@@ -1390,7 +1390,7 @@
    "saves": [],
    "bridge": "BullyGift.exe",
    "version": "1.0.1",
-   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
+   "changelog": "Gifts sent while the game was loading no longer all fire at once. Emoji and non-English names no longer show as button icons; long names are cut.",
    "port": 21304,
    "after_install": "Get Derpy's Script Loader (Setup list) if you have not yet, then Start.",
    "howto": [
@@ -2066,7 +2066,7 @@
    "saves": [],
    "bridge": "CitiesGift.exe",
    "version": "1.0.2",
-   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
+   "changelog": "Gifts sent while the game was closed no longer all fire at once when it starts. Pause gifts stack up to 2 minutes. Stacked blackout, drought, rain and fog gifts now last until the last one ends.",
    "port": 21303,
    "after_install": "Start the game, open Content Manager > Mods and switch on \"VankhaMods Gift Mod\" once.",
    "howto": [
@@ -2671,7 +2671,7 @@
    ],
    "bridge": "SisyphusGift.exe",
    "version": "1.0.2",
-   "changelog": "Steam achievements work again with the mod installed.",
+   "changelog": "Gifts sent while the game was closed no longer all fire at once when it starts. Stacked timed effects stop at 2 minutes. Long viewer names are cut, timers no longer hide under the popups, and a long timer list ends in a '+N more' row.",
    "port": 21307,
    "after_install": "Click Start: it opens SisyphusGift.exe and the game. Effects run in single player.",
    "howto": [
@@ -3321,7 +3321,7 @@
    ],
    "bridge": "ThiefGift.exe",
    "version": "1.0.2",
-   "changelog": "Steam achievements work again with the mod installed.",
+   "changelog": "Gifts sent while the game was closed no longer all fire at once when it starts. Stacked timed effects stop at 2 minutes. Long viewer names are cut, timers no longer hide under the popups, and a long timer list ends in a '+N more' row.",
    "port": 21308,
    "after_install": "Click Start: it opens ThiefGift.exe and the game.",
    "howto": [
@@ -3702,7 +3702,7 @@
    "saves": [],
    "bridge": "GOIGift.exe",
    "version": "1.0.3",
-   "changelog": "Steam achievements work again with the mod installed.",
+   "changelog": "Gifts sent while the game was closed no longer all fire at once when it starts. Stacked timed effects stop at 2 minutes. Long viewer names are cut, timers no longer hide under the popups, and a long timer list ends in a '+N more' row.",
    "port": 21309,
    "after_install": "Click Start: it opens GOIGift.exe and the game.",
    "howto": [
@@ -5005,8 +5005,8 @@
    "process": "A Difficult Game About Climbing.exe",
    "saves": [],
    "bridge": "ADGACGift.exe",
-   "version": "1.0.1",
-   "changelog": "Steam achievements work again with the mod installed.",
+   "version": "1.0.2",
+   "changelog": "Gifts sent while the game was closed no longer all fire at once when it starts. Stacked timed effects stop at 2 minutes. Long viewer names are cut, timers no longer hide under the popups, and a long timer list ends in a '+N more' row.",
    "port": 21311,
    "after_install": "Click Start: it opens ADGACGift.exe and the game.",
    "howto": [
@@ -5437,11 +5437,11 @@
      "params": []
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/adgac-v1.0.1/adgac-1.0.1.zip",
-   "sha256": "af2d45913a7604879e572017ee5d963a4dbee3c48c0108dd8c710983318ca017",
-   "size": 9723491,
-   "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/adgac-1.0.1.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/adgac-v1.0.2/adgac-1.0.2.zip",
+   "sha256": "abd64a3e047694fdd8e48048a2541ad6152892209ea5d35b865ed8132c74fcf5",
+   "size": 9723590,
+   "updated": "2026-12-07",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/adgac-1.0.2.zip"
   }
  ],
  "links": {
