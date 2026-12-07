@@ -3701,7 +3701,7 @@
    "process": "GettingOverIt.exe",
    "saves": [],
    "bridge": "GOIGift.exe",
-   "version": "1.0.3",
+   "version": "1.0.4",
    "changelog": "Gifts sent while the game was closed no longer all fire at once when it starts. Stacked timed effects stop at 2 minutes. Long viewer names are cut, timers no longer hide under the popups, and a long timer list ends in a '+N more' row.",
    "port": 21309,
    "after_install": "Click Start: it opens GOIGift.exe and the game.",
@@ -4093,11 +4093,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/goi-v1.0.3/goi-1.0.3.zip",
-   "sha256": "548e38c0753a2a994e28e5ced71e312ed2b17bbf60dca237bb88c37fb7bffc15",
-   "size": 9719522,
-   "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/goi-1.0.3.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/goi-v1.0.4/goi-1.0.4.zip",
+   "sha256": "b31cd365f9080123e63571f8a6e1398569bb08d3d495076e9f78442bf056c8db",
+   "size": 9720483,
+   "updated": "2026-12-07",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/goi-1.0.4.zip"
   },
   {
    "id": "chained",
