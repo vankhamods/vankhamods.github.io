@@ -418,8 +418,8 @@
     "%LOCALAPPDATA%\\ProjectCoral\\Saved\\SaveGames"
    ],
    "bridge": "CoralGift.exe",
-   "version": "1.1.1",
-   "changelog": "Opening the gift app twice no longer runs numpad keys twice: the second copy closes by itself.",
+   "version": "1.1.2",
+   "changelog": "Works again after the December 10 Coral Island update: gold is added, heal and stamina work, trash/items no longer crash the game, clear buffs and sick animals fixed.",
    "port": 21300,
    "after_install": "",
    "howto": [
@@ -1107,11 +1107,11 @@
      ]
     }
    ],
-   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/coral-v1.1.1/coral-1.1.1.zip",
-   "sha256": "69c29f1a1247432a37c1e90f9fdd3891e3b3bdd99cfd21bee17a81ead9391500",
-   "size": 18319639,
-   "updated": "2026-12-02",
-   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/coral-1.1.1.zip"
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/coral-v1.1.2/coral-1.1.2.zip",
+   "sha256": "d3e49186511c6c806691030a34e22688f1ec2bb73b26ba487f2ff659427cb985",
+   "size": 18200232,
+   "updated": "2026-12-11",
+   "mirror": "https://vankhamods-dl.vankhamods.workers.dev/coral-1.1.2.zip"
   },
   {
    "id": "ctr",
