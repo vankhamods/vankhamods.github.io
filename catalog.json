@@ -6201,5 +6201,823 @@
    "launch": "skse64_loader.exe",
    "soon": true
   }
+ ],
+ "own": [
+  {
+   "id": "office",
+   "name": "Daily Office Life",
+   "process": "Daily Office Life.exe",
+   "saves": [],
+   "bridge": "Daily Office Life.exe",
+   "version": "1.3.0",
+   "changelog": "First release of our own game for TikTok LIVE. Your viewers send the files; you stamp, shred and trash them. Big gifts come with a courier, a truck or a paper tsunami, and there is no limit. Viewers join a team in the chat with !help or !work, then their likes help you or bury you. The pile is saved for your next LIVE.",
+   "port": 21319,
+   "after_install": "Click Start.",
+   "howto": [
+    "Our own game, made for TikTok LIVE: you are alone in the office and your viewers send the work. Stamp it, shred it, throw it in the basket. Get FILES LEFT down to 0 and survive the countdown: that is 1 day done.",
+    "Click Install, then Start. Set in the game's menu how many files a day starts with and how many days you need to finish the game (type any number).",
+    "Play with the arrow keys: LEFT = shred, DOWN = stamp, RIGHT = throw away. Hold a key and it goes on with every file of that kind. Or do everything with the mouse: click, drag and throw.",
+    "Gifts & triggers tab: link your gifts. A name with + adds that many files, a name with − takes them away, for example Rose = Stamp +5 and another gift = Stamp −5.",
+    "Big gifts look different: 50 files fall down in a box, 100 come with a courier, 200 in a truck, 1000 or more as a paper tsunami. There is no limit.",
+    "Viewers without coins can play too: Gifts & triggers tab, + Other trigger, then Teams: !help or !work. Likes of viewers who typed !help take files away, the likes of everybody else add files.",
+    "Try every effect without a LIVE: the Test button here (All effects tab), or in the game MENU, then TEST GIFTS.",
+    "Gifts that arrive in the menu, or while one day changes to the next, are never lost: they come when the next day starts.",
+    "The pile is saved. CONTINUE in the game's menu goes on where your last LIVE stopped, NEW GAME starts from zero.",
+    "Quiet LIVE: after 3 minutes without a gift the cat, the boss, the wind or a broken machine comes by itself. Change the minutes in the game's menu, 0 = off.",
+    "In TikTok LIVE Studio or OBS add the game as a window or game capture. It works in landscape and in portrait: just resize the window.",
+    "Needs a graphics card with DirectX 12 or Vulkan (most PCs since 2016)."
+   ],
+   "effects": [
+    [
+     "stamp:5",
+     "+5 contracts to stamp"
+    ],
+    [
+     "shred:5",
+     "+5 secret files for the shredder"
+    ],
+    [
+     "throw:5",
+     "+5 misprints to crumple and throw into the basket"
+    ],
+    [
+     "mix:5",
+     "+5 files, a mix of all three jobs"
+    ],
+    [
+     "mix:50",
+     "+50 files: a big box falls on the desk"
+    ],
+    [
+     "mix:100",
+     "+100 files: a courier trips and his parcels burst on the desk"
+    ],
+    [
+     "mix:200",
+     "+200 files: a truck crashes through the wall"
+    ],
+    [
+     "mix:1000",
+     "+1000 files: a paper tsunami rolls through the whole office"
+    ],
+    [
+     "stamp:-5",
+     "−5 contracts to stamp"
+    ],
+    [
+     "shred:-5",
+     "−5 secret files for the shredder"
+    ],
+    [
+     "throw:-5",
+     "−5 misprints to crumple and throw into the basket"
+    ],
+    [
+     "mix:-5",
+     "−5 files, a mix of all three jobs"
+    ],
+    [
+     "wind:5",
+     "+5 files, and a storm blows the files off the desk"
+    ],
+    [
+     "printer:20",
+     "+20 files out of the printer"
+    ],
+    [
+     "revision:10",
+     "+10 finished files come back"
+    ],
+    [
+     "blackout:15",
+     "The lights go out for 15 seconds"
+    ],
+    [
+     "jam:5",
+     "The shredder is stuck: hit it 5 times"
+    ],
+    [
+     "ink",
+     "The ink pad is dry: refill it before you can stamp again"
+    ],
+    [
+     "bin:15",
+     "The basket runs around for 15 seconds"
+    ],
+    [
+     "meeting:10",
+     "A 10 second meeting: nod with a click or an arrow key, then it ends sooner"
+    ],
+    [
+     "cat",
+     "A cat sits down on the paperwork: pet it until it leaves"
+    ],
+    [
+     "lose:1",
+     "−1 day"
+    ],
+    [
+     "intern:10",
+     "−10 files: an intern runs in and carries them out"
+    ],
+    [
+     "bigstamp:20",
+     "−20 files with one giant stamp"
+    ],
+    [
+     "jumbo:20",
+     "−20 files into a giant shredder"
+    ],
+    [
+     "clean:20",
+     "−20 files: the cleaning crew takes them"
+    ],
+    [
+     "coffee:15",
+     "Everything counts x3 for 15 seconds"
+    ],
+    [
+     "quiet:20",
+     "New work waits outside for 20 seconds"
+    ],
+    [
+     "win:1",
+     "+1 day"
+    ],
+    [
+     "boss",
+     "One of the four boss orders. Done: −5 files, failed: +10 files"
+    ],
+    [
+     "report",
+     "Hit any keys until the report is written. Done: −5 files, failed: +10 files"
+    ],
+    [
+     "find",
+     "Click the file with the right name. Done: −5 files, failed: +10 files"
+    ],
+    [
+     "freeze:5",
+     "The boss walks by: hands off the mouse and the keys. Done: −5 files, failed: +10 files"
+    ],
+    [
+     "pour",
+     "Fill the cup and stop at the green line. Done: −5 files, failed: +10 files"
+    ],
+    [
+     "help",
+     "The viewer joins TEAM HELP: from now on their likes take files away"
+    ],
+    [
+     "work",
+     "The viewer joins TEAM WORK: their likes add files"
+    ],
+    [
+     "likes:10",
+     "10 files less for the likes of TEAM HELP, 10 files more for the likes of everybody else"
+    ]
+   ],
+   "configs": [],
+   "fx": [
+    {
+     "id": "stamp",
+     "name": "Stamp +",
+     "cat": "Work +",
+     "desc": "More contracts to stamp",
+     "template": "stamp:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 5,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "shred",
+     "name": "Shred +",
+     "cat": "Work +",
+     "desc": "More secret files for the shredder",
+     "template": "shred:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 5,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "throw",
+     "name": "Trash +",
+     "cat": "Work +",
+     "desc": "More misprints to crumple and throw into the basket",
+     "template": "throw:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 5,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "mix",
+     "name": "Random +",
+     "cat": "Work +",
+     "desc": "More files, a mix of all three jobs",
+     "template": "mix:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 5,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "box",
+     "name": "Box of files +",
+     "cat": "Work +",
+     "desc": "A big box full of mixed files falls on the desk",
+     "template": "mix:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 50,
+       "max": 99,
+       "default": 50,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "courier",
+     "name": "Courier +",
+     "cat": "Work +",
+     "desc": "A courier runs in behind a tower of parcels, trips, and they burst on the desk",
+     "template": "mix:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 100,
+       "max": 199,
+       "default": 100,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "truck",
+     "name": "File truck +",
+     "cat": "Work +",
+     "desc": "A truck crashes through the wall and drops a mountain of mixed files",
+     "template": "mix:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 200,
+       "max": 999,
+       "default": 200,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "tsunami",
+     "name": "Paper tsunami +",
+     "cat": "Work +",
+     "desc": "A huge wave of paper rolls through the whole office",
+     "template": "mix:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1000,
+       "max": 1000000,
+       "default": 1000,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "stamp_less",
+     "name": "Stamp −",
+     "cat": "Work −",
+     "desc": "Takes work away: contracts to stamp finish by themselves",
+     "template": "stamp:-{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 5,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "shred_less",
+     "name": "Shred −",
+     "cat": "Work −",
+     "desc": "Takes work away: secret files for the shredder finish by themselves",
+     "template": "shred:-{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 5,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "throw_less",
+     "name": "Trash −",
+     "cat": "Work −",
+     "desc": "Takes work away: misprints to crumple and throw into the basket finish by themselves",
+     "template": "throw:-{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 5,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "mix_less",
+     "name": "Random −",
+     "cat": "Work −",
+     "desc": "Takes work away: files, a mix of all three jobs finish by themselves",
+     "template": "mix:-{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 5,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "wind",
+     "name": "Wind +",
+     "cat": "Trouble",
+     "desc": "A storm blows the files off the desk and brings a few more",
+     "template": "wind:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 5,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "printer",
+     "name": "Crazy printer +",
+     "cat": "Trouble",
+     "desc": "The printer goes mad and spits out files",
+     "template": "printer:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 20,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "revision",
+     "name": "Revision +",
+     "cat": "Trouble",
+     "desc": "Finished files come back: do them again",
+     "template": "revision:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 10,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "blackout",
+     "name": "Blackout",
+     "cat": "Trouble",
+     "desc": "The lights go out, only a flashlight is left",
+     "template": "blackout:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "jam",
+     "name": "Shredder jam",
+     "cat": "Trouble",
+     "desc": "The shredder is stuck until it was hit often enough",
+     "template": "jam:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Hits",
+       "type": "int",
+       "min": 1,
+       "max": 30,
+       "default": 5,
+       "unit": "x"
+      }
+     ]
+    },
+    {
+     "id": "ink",
+     "name": "Out of ink",
+     "cat": "Trouble",
+     "desc": "The ink pad is dry: refill it before you can stamp again",
+     "template": "ink",
+     "params": []
+    },
+    {
+     "id": "bin",
+     "name": "Runaway basket",
+     "cat": "Trouble",
+     "desc": "The basket does not stand still",
+     "template": "bin:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "meeting",
+     "name": "Meeting",
+     "cat": "Trouble",
+     "desc": "A boring meeting: nod with a click or an arrow key, then it ends sooner",
+     "template": "meeting:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 30,
+       "default": 10,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "cat",
+     "name": "Office cat",
+     "cat": "Trouble",
+     "desc": "A cat sits down on the paperwork: pet it until it leaves",
+     "template": "cat",
+     "params": []
+    },
+    {
+     "id": "lose",
+     "name": "Day −",
+     "cat": "Trouble",
+     "desc": "Takes days away",
+     "template": "lose:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Days",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 1,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "intern",
+     "name": "Intern −",
+     "cat": "Help",
+     "desc": "An intern runs in and carries files out",
+     "template": "intern:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 10,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "bigstamp",
+     "name": "Giant stamp −",
+     "cat": "Help",
+     "desc": "A giant stamp finishes many files at once",
+     "template": "bigstamp:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 20,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "jumbo",
+     "name": "Jumbo shredder −",
+     "cat": "Help",
+     "desc": "A giant shredder eats the files",
+     "template": "jumbo:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 20,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "clean",
+     "name": "Cleaning crew −",
+     "cat": "Help",
+     "desc": "The cleaning crew sweeps files into the bin",
+     "template": "clean:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 20,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "coffee",
+     "name": "Coffee x3",
+     "cat": "Help",
+     "desc": "Everything you do counts three times",
+     "template": "coffee:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 15,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "quiet",
+     "name": "Do not disturb",
+     "cat": "Help",
+     "desc": "New work waits outside the door",
+     "template": "quiet:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 60,
+       "default": 20,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "win",
+     "name": "Day +",
+     "cat": "Help",
+     "desc": "Gives days",
+     "template": "win:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Days",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 1,
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "id": "boss",
+     "name": "The boss calls",
+     "cat": "Boss",
+     "desc": "One of the four boss orders. Done: −5 files, failed: +10 files",
+     "template": "boss",
+     "params": []
+    },
+    {
+     "id": "report",
+     "name": "Type the report",
+     "cat": "Boss",
+     "desc": "Hit any keys until the report is written. Done: −5 files, failed: +10 files",
+     "template": "report",
+     "params": []
+    },
+    {
+     "id": "find",
+     "name": "Find the file",
+     "cat": "Boss",
+     "desc": "Click the file with the right name. Done: −5 files, failed: +10 files",
+     "template": "find",
+     "params": []
+    },
+    {
+     "id": "freeze",
+     "name": "Freeze",
+     "cat": "Boss",
+     "desc": "The boss walks by: hands off the mouse and the keys. Done: −5 files, failed: +10 files",
+     "template": "freeze:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Duration",
+       "type": "int",
+       "min": 3,
+       "max": 15,
+       "default": 5,
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "id": "pour",
+     "name": "Coffee for the boss",
+     "cat": "Boss",
+     "desc": "Fill the cup and stop at the green line. Done: −5 files, failed: +10 files",
+     "template": "pour",
+     "params": []
+    },
+    {
+     "id": "help",
+     "name": "Team help",
+     "cat": "Teams",
+     "desc": "For a chat command: the viewer joins TEAM HELP, from now on their likes take files away",
+     "template": "help",
+     "params": []
+    },
+    {
+     "id": "work",
+     "name": "Team work",
+     "cat": "Teams",
+     "desc": "For a chat command: the viewer joins TEAM WORK, their likes add files. Everybody who never chose is in this team",
+     "template": "work",
+     "params": []
+    },
+    {
+     "id": "likes",
+     "name": "Files ±",
+     "cat": "Teams",
+     "desc": "For likes of one viewer: files less when the viewer is in TEAM HELP, files more for everybody else",
+     "template": "likes:{n}",
+     "params": [
+      {
+       "k": "n",
+       "label": "Files",
+       "type": "int",
+       "min": 1,
+       "max": 1000000,
+       "default": 10,
+       "unit": ""
+      }
+     ]
+    }
+   ],
+   "icon": "🗂️",
+   "art": {
+    "cover": "img/office-cover.jpg",
+    "header": "img/office-header.jpg",
+    "hero": "img/office-hero.jpg"
+   },
+   "tier": "Platinum",
+   "license": "mocap",
+   "log": "%APPDATA%/DailyOfficeLife/logs/godot.log",
+   "sets": [
+    {
+     "name": "Teams: !help or !work",
+     "note": "Added !help, !work and likes for the two teams.",
+     "rules": [
+      {
+       "type": "command",
+       "text": "!help",
+       "effect": "help",
+       "fxv": {
+        "id": "help",
+        "v": {}
+       }
+      },
+      {
+       "type": "command",
+       "text": "!work",
+       "effect": "work",
+       "fxv": {
+        "id": "work",
+        "v": {}
+       }
+      },
+      {
+       "type": "like",
+       "every": 100,
+       "each": true,
+       "effect": "likes:10",
+       "fxv": {
+        "id": "likes",
+        "v": {
+         "n": 10
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "zip": "https://github.com/vankhamods/vankhamods.github.io/releases/download/office-v1.3.0/office-1.3.0.zip",
+   "sha256": "f5127e832a3c5502362549cf86c5c4710b721d0073047261711c6a3f7861a7d1",
+   "size": 165403664,
+   "updated": "2026-12-25",
+   "mirror": ""
+  }
  ]
 }
