@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jogos Interativos para Live no TikTok (PC) | VankhaMods</title><meta name="description" content="12 jogos de PC para live no TikTok: presentes, curtidas e comentários do público mudam a sua partida. Launcher e overlays grátis, sem programar."><link rel="canonical" href="https://vankhamods.github.io/pt/"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="alternate" hreflang="en" href="https://vankhamods.github.io/"><link rel="alternate" hreflang="es" href="https://vankhamods.github.io/es/"><link rel="alternate" hreflang="id" href="https://vankhamods.github.io/id/"><link rel="alternate" hreflang="pt" href="https://vankhamods.github.io/pt/"><link rel="alternate" hreflang="x-default" href="https://vankhamods.github.io/">
+<link rel="icon" href="/img/mimic-face.svg" type="image/svg+xml"><link rel="alternate icon" href="/img/favicon.ico"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="VankhaMods"><meta property="og:url" content="https://vankhamods.github.io/pt/">
+<meta property="og:title" content="Jogos Interativos para Live no TikTok (PC) | VankhaMods"><meta property="og:description" content="12 jogos de PC para live no TikTok: presentes, curtidas e comentários do público mudam a sua partida. Launcher e overlays grátis, sem programar."><meta property="og:image" content="https://vankhamods.github.io/img/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b0b12">
+<link rel="preload" href="/img/fonts/outfit.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/img/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "É grátis?", "acceptedAnswer": {"@type": "Answer", "text": "O launcher, todos os overlays e 5 gatilhos próprios são grátis (um presente toca um som ou aperta uma tecla). Todos os mods dos jogos precisam de uma assinatura VankhaMods no Patreon, e você precisa ter a sua própria cópia de cada jogo."}}, {"@type": "Question", "name": "Funciona no celular?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O launcher e os mods rodam em um PC com Windows 10 ou 11. A imagem do jogo vai para o TikTok pelo TikTok LIVE Studio ou pelo OBS."}}, {"@type": "Question", "name": "De quantos seguidores eu preciso?", "acceptedAnswer": {"@type": "Answer", "text": "Quem decide é o TikTok, e isso muda de país para país. Veja a parte de LIVE no seu app do TikTok. O launcher não exige um mínimo."}}, {"@type": "Question", "name": "Preciso dar a minha senha do TikTok?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O launcher só precisa do seu nome de usuário, o @nome que todo mundo pode ver."}}, {"@type": "Question", "name": "Quem não tem moedas pode participar?", "acceptedAnswer": {"@type": "Answer", "text": "Pode. Novos seguidores, curtidas, compartilhamentos e comandos no chat também ativam efeitos."}}, {"@type": "Question", "name": "E se chegarem muitos presentes ao mesmo tempo?", "acceptedAnswer": {"@type": "Answer", "text": "Eles esperam em uma fila e acontecem um depois do outro, então nenhum se perde."}}, {"@type": "Question", "name": "Em que idioma está o launcher?", "acceptedAnswer": {"@type": "Answer", "text": "O launcher e as páginas de cada jogo estão em um inglês simples."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "VankhaMods", "item": "https://vankhamods.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Português", "item": "https://vankhamods.github.io/pt/"}]}]}</script><style>@font-face { font-family:Outfit; font-weight:500 800; font-display:swap; src:url(/img/fonts/outfit.woff2) format("woff2") }
+@font-face { font-family:Inter; font-weight:400 600; font-display:swap; src:url(/img/fonts/inter.woff2) format("woff2") }
+/* until the two fonts are there: a font of the device with the same width, so no line jumps */
+@font-face { font-family:OutfitF; font-weight:500 800; size-adjust:97%; src:local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold"), local("Roboto-Bold") }
+@font-face { font-family:InterF; size-adjust:106%; src:local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular") }
+:root { --bg:#0b0b12; --bg2:#12121c; --card:#171724; --card2:#1e1e2e; --fg:#f2f2f7; --dim:#a3a3b8; --line:#2a2a3c;
+        --c1:#25f4ee; --c2:#fe2c55; --c3:#8f7bff; --live:#fe2c55; --gold:#ffc83d; --code:#0f0f18; }
+* { box-sizing:border-box }
+html { scroll-behavior:smooth }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 Inter, InterF, system-ui, "Segoe UI", sans-serif; overflow-x:hidden }
+a { color:inherit }
+h1, h2, h3, .brand { font-family:Outfit, OutfitF, sans-serif; letter-spacing:-.01em }
+.wrap { max-width:1080px; margin:0 auto; padding:0 16px }
+.grad { background:linear-gradient(90deg, var(--c1), var(--c3) 25%, var(--c2) 50%, var(--c3) 75%, var(--c1)); background-size:200% 100%;
+        -webkit-background-clip:text; background-clip:text; color:transparent; animation:shimmer 6s linear infinite }
+@keyframes shimmer { to { background-position:-200% 0 } }
+
+/* nav */
+nav { position:sticky; top:0; z-index:10; background:rgba(11,11,18,.8); backdrop-filter:blur(10px); border-bottom:1px solid var(--line) }
+nav .wrap { display:flex; align-items:center; gap:18px; height:58px }
+.brand { font-weight:800; font-size:1.3rem; text-decoration:none; display:flex; align-items:center; gap:8px }
+.brand i { width:26px; height:26px; border-radius:8px; background:linear-gradient(135deg, var(--c1), var(--c2)); display:inline-block; box-shadow:0 0 18px rgba(254,44,85,.5) }
+nav .links { margin-left:auto; display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.95rem; color:var(--dim) }
+nav .links a { text-decoration:none } nav .links a:hover { color:var(--fg) }
+@media (max-width:640px) { nav .links a.hide-sm { display:none } }
+
+/* hero */
+.hero { position:relative; padding:72px 0 56px }
+.aurora { position:absolute; inset:-140px 0 auto; height:720px; z-index:-1; overflow:hidden; pointer-events:none;
+           -webkit-mask-image:linear-gradient(#000 55%, transparent); mask-image:linear-gradient(#000 55%, transparent) }
+.aurora i { position:absolute; width:46vw; height:46vw; max-width:620px; max-height:620px; border-radius:50%; filter:blur(70px); opacity:.42 }
+.aurora i:nth-child(1) { background:var(--c1); left:2%; top:10%; animation:drift1 22s ease-in-out infinite alternate }
+.aurora i:nth-child(2) { background:var(--c2); right:0; top:0; animation:drift2 26s ease-in-out infinite alternate }
+.aurora i:nth-child(3) { background:#7b5cff; left:35%; top:35%; opacity:.3; animation:drift3 30s ease-in-out infinite alternate }
+@keyframes drift1 { to { transform:translate(18vw, 8vh) scale(1.15) } }
+@keyframes drift2 { to { transform:translate(-20vw, 12vh) scale(.9) } }
+@keyframes drift3 { to { transform:translate(-10vw, -10vh) scale(1.2) } }
+.hero .wrap { display:grid; grid-template-columns:1.15fr .85fr; gap:40px; align-items:center }
+@media (max-width:860px) { .hero .wrap { grid-template-columns:1fr } .hero { padding-top:40px } }
+.pill { display:inline-flex; align-items:center; gap:8px; padding:6px 12px; border:1px solid var(--line); border-radius:99px; font-size:.85rem; color:var(--dim); background:var(--bg2) }
+.pill b { width:8px; height:8px; border-radius:50%; background:var(--live); box-shadow:0 0 0 0 rgba(255,59,78,.7); animation:pulse 1.6s infinite }
+@keyframes pulse { 70% { box-shadow:0 0 0 10px rgba(255,59,78,0) } 100% { box-shadow:0 0 0 0 rgba(255,59,78,0) } }
+.hero h1 { font-size:clamp(2.3rem, 5.4vw, 3.8rem); line-height:1.05; margin:18px 0 14px; font-weight:800 }
+.hero h1 small { display:block; font-size:clamp(1.05rem, 2vw, 1.4rem); line-height:1.3; font-weight:700; color:var(--c1); letter-spacing:0; margin-bottom:10px }
+.hero p.lead { color:var(--dim); font-size:1.15rem; margin:0 0 26px; max-width:34em }
+.btns { display:flex; flex-wrap:wrap; gap:12px }
+.btn { display:inline-flex; flex-direction:column; padding:13px 22px; border-radius:14px; font-weight:700; text-decoration:none; color:#fff;
+       background:linear-gradient(135deg, var(--c2), #ff5f6d); box-shadow:0 8px 28px rgba(254,44,85,.35); transition:transform .15s, box-shadow .15s }
+.btn:hover { transform:translateY(-2px); box-shadow:0 12px 34px rgba(254,44,85,.5) }
+.btn small { font-weight:500; opacity:.85; font-size:.78rem }
+.btn.ghost { color:var(--fg); background:var(--card); border:1px solid var(--line); box-shadow:none } .btn.ghost:hover { border-color:var(--c1); box-shadow:0 0 0 1px var(--c1) }
+.btn.alt { background:linear-gradient(135deg, #1e88ff, var(--c3)); color:#fff; box-shadow:0 8px 28px rgba(76,195,255,.25) }
+.trust { margin-top:18px; color:var(--dim); font-size:.88rem; display:flex; flex-wrap:wrap; gap:6px 16px }
+.trust span::before { content:"✓ "; color:var(--c1) }
+
+/* live demo card */
+.live { background:linear-gradient(180deg, var(--card2), var(--card)); border:1px solid var(--line); border-radius:22px; padding:16px; box-shadow:0 30px 80px rgba(0,0,0,.5) }
+.live .top { display:flex; align-items:center; gap:8px; font-size:.85rem; color:var(--dim); margin-bottom:12px }
+.live .top .tag { background:var(--live); color:#fff; font-weight:700; padding:2px 8px; border-radius:6px; font-size:.75rem; background:#d6143f }
+.live .screen { position:relative; height:250px; border-radius:14px; overflow:hidden; background:#000 center/cover no-repeat; transition:background-image .4s }
+.live .screen::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.05), rgba(0,0,0,.7)) }
+.alert { position:absolute; left:12px; right:12px; bottom:12px; z-index:1; display:flex; gap:12px; align-items:center; padding:12px 14px; border-radius:14px;
+         background:rgba(15,15,25,.85); border:1px solid rgba(255,255,255,.12); backdrop-filter:blur(6px); animation:pop .5s cubic-bezier(.2,1.4,.4,1) }
+@keyframes pop { from { transform:translateY(24px) scale(.95); opacity:0 } to { transform:none; opacity:1 } }
+.alert .gift { font-size:2rem; line-height:1 }
+.alert b { color:var(--c1) } .alert .fx { font-family:Outfit, OutfitF, sans-serif; font-weight:800; font-size:1.15rem; color:var(--gold) }
+.alert small { color:var(--dim); display:block }
+.chat { margin-top:12px; display:grid; gap:6px; font-size:.86rem }
+.chat div { color:var(--dim) } .chat div b { color:var(--fg); font-weight:600 }
+
+/* sections */
+section.block { padding:56px 0 }
+.kicker { color:var(--c1); font-weight:600; font-size:.85rem; text-transform:uppercase; letter-spacing:.12em }
+h2 { font-size:clamp(1.7rem, 3.4vw, 2.4rem); margin:6px 0 10px; font-weight:800 }
+p.sub { color:var(--dim); margin:0 0 28px; max-width:40em }
+.stats { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-top:8px }
+@media (max-width:720px) { .stats { grid-template-columns:repeat(2, 1fr) } }
+.stat { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px }
+.stat b { font-family:Outfit, OutfitF, sans-serif; font-size:2rem; display:block; line-height:1.1 }
+.stat span { color:var(--dim); font-size:.9rem }
+
+.features { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px }
+@media (max-width:860px) { .features { grid-template-columns:repeat(2, 1fr) } }
+@media (max-width:560px) { .features { grid-template-columns:1fr } }
+.feat { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:20px; transition:border-color .2s, transform .2s }
+.feat:hover { border-color:#3c3c56; transform:translateY(-2px) }
+.spot { position:relative; isolation:isolate }
+.spot::after { content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; opacity:0; transition:opacity .25s; z-index:1;
+  background:radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(37,244,238,.16), rgba(254,44,85,.10) 45%, transparent 70%) }
+.spot:hover::after { opacity:1 }
+.feat .ic { width:42px; height:42px; border-radius:12px; display:grid; place-items:center; font-size:1.3rem; margin-bottom:12px;
+            background:linear-gradient(135deg, rgba(37,244,238,.18), rgba(254,44,85,.18)); border:1px solid var(--line) }
+.feat h3 { margin:0 0 6px; font-size:1.1rem } .feat p { margin:0; color:var(--dim); font-size:.95rem }
+
+/* effect marquee */
+.marquee { overflow:hidden; padding:6px 0; -webkit-mask-image:linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image:linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent) }
+.marquee .track { display:flex; gap:10px; width:max-content; animation:scroll 60s linear infinite }
+.marquee.rev .track { animation-direction:reverse; animation-duration:70s }
+.marquee:hover .track { animation-play-state:paused }
+.marquee span { white-space:nowrap; padding:8px 14px; border-radius:99px; background:var(--card); border:1px solid var(--line); font-size:.92rem; color:var(--dim) }
+.marquee span b { color:var(--fg); font-weight:600 }
+@keyframes scroll { to { transform:translateX(-50%) } }
+
+/* games */
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:16px }
+.tile { position:relative; background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden; text-decoration:none; transition:transform .2s, box-shadow .2s, border-color .2s }
+.tile:hover { transform:translateY(-4px); border-color:var(--c2); box-shadow:0 16px 40px rgba(254,44,85,.2) }
+.tile img { width:100%; height:auto; aspect-ratio:460/215; object-fit:cover; display:block; background:var(--code) }
+.tile .info { padding:12px 14px 14px } .tile .info b { font-family:Outfit, OutfitF, sans-serif; font-size:1.05rem }
+.tile .info small { color:var(--dim); display:block; margin-top:2px }
+.badge { position:absolute; top:10px; left:10px; background:rgba(0,0,0,.7); border:1px solid rgba(255,255,255,.15); color:#fff; font-size:.75rem; font-weight:600; padding:3px 9px; border-radius:99px }
+.badge.fx { left:auto; right:10px; background:var(--c2); border:0 }
+.badge.soon { background:linear-gradient(90deg, var(--c1), var(--c3)); color:#0b0b12; border:0; animation:soonPulse 2.4s ease-in-out infinite }
+@keyframes soonPulse { 50% { box-shadow:0 0 16px rgba(37,244,238,.55) } }
+
+
+/* steps */
+.steps { display:grid; grid-template-columns:repeat(4, 1fr); gap:14px; padding:0; list-style:none; counter-reset:s; margin:0 }
+@media (max-width:860px) { .steps { grid-template-columns:repeat(2, 1fr) } }
+@media (max-width:560px) { .steps { grid-template-columns:1fr } }
+.steps li { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px; counter-increment:s; color:var(--dim) }
+.steps li b { color:var(--fg) }
+.steps li::before { content:counter(s); display:grid; place-items:center; width:34px; height:34px; border-radius:10px; margin-bottom:12px;
+  font-family:Outfit, OutfitF, sans-serif; font-weight:800; color:#fff; background:linear-gradient(135deg, var(--c1), var(--c2)) }
+
+/* cta band */
+.band { margin:24px 0 0; border-radius:26px; padding:40px 28px; text-align:center; border:1px solid var(--line);
+        background:radial-gradient(500px 200px at 15% 0%, rgba(37,244,238,.18), transparent 70%), radial-gradient(500px 220px at 85% 100%, rgba(254,44,85,.22), transparent 70%), var(--bg2) }
+.band h2 { margin-top:0 } .band .btns { justify-content:center }
+
+/* small line under the buttons, only on phones: the launcher runs on a PC */
+.phone { display:none; color:var(--dim); font-size:.88rem; margin:12px 0 0 }
+@media (max-width:640px) { .phone { display:block } }
+
+/* game pages, guides, languages */
+.head { position:relative; isolation:isolate; overflow:hidden; padding:30px 0 34px }
+.head.art { min-height:380px; display:flex; align-items:flex-end } .head.art .wrap { width:100% }
+.head .bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2 }
+.head.art::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg, rgba(11,11,18,.3), rgba(11,11,18,.78) 55%, var(--bg)) }
+.head h1 { font-size:clamp(1.9rem, 4.4vw, 3rem); line-height:1.1; margin:12px 0 12px; font-weight:800 }
+.head .lead { color:#c9c9d8; font-size:1.1rem; margin:0 0 20px; max-width:46em }
+.head.art .crumbs, .head.art .crumbs a, .head.art .lead { color:#e8e8f2; text-shadow:0 1px 8px #0b0b12 }
+time { white-space:nowrap }
+.narrow { max-width:940px }
+.crumbs { font-size:.86rem; color:var(--dim) } .crumbs a { color:var(--dim) } .crumbs a:hover { color:var(--fg) }
+.text h2 { font-size:clamp(1.4rem, 2.6vw, 1.85rem); margin:46px 0 12px } .text h3 { margin:0 0 4px; font-size:1.2rem }
+.text p, .text li { color:#c9c9d8 } .text li { margin:7px 0 } .text p b, .text li b { color:var(--fg) }
+.text p a, .text li a, .text td a, .faq a, p.sub a { color:var(--c1) }
+.text .steps { grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); margin:18px 0 22px } .text .steps li { margin:0 }
+.text .steps:has(li:nth-child(4):last-child) { grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)) }
+.cat { margin:22px 0 10px; color:var(--c1); font:700 .82rem Outfit, OutfitF, sans-serif; text-transform:uppercase; letter-spacing:.08em }
+.fxs { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:10px }
+.fxs div { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 13px } .fxs b { display:block } .fxs small { color:var(--dim) }
+figure { margin:0; background:var(--card); border:1px solid var(--line); border-radius:18px; overflow:hidden }
+figure img { display:block; width:100%; height:auto } figcaption { padding:11px 15px 13px; color:var(--dim); font-size:.93rem } figcaption b { color:var(--fg); display:block; font-size:1.02rem }
+.shots { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:14px; margin:24px 0 } .text > figure { margin:22px 0 }
+.ov { display:grid; grid-template-columns:repeat(auto-fill, minmax(270px, 1fr)); gap:14px } .ov i { font-style:normal; color:var(--c1); font-size:.84rem; display:block }
+.scroll { overflow-x:auto; border:1px solid var(--line); border-radius:16px; background:var(--card) }
+table { width:100%; border-collapse:collapse; font-size:.93rem } td, th { border-top:1px solid var(--line); padding:9px 12px; vertical-align:top; text-align:left } thead th { border-top:0; color:var(--c1) }
+table.cmp { min-width:760px } table.cmp td { color:#c9c9d8 }
+.row { display:grid; grid-template-columns:230px 1fr; gap:18px; align-items:start; padding:18px 0; border-top:1px solid var(--line) } .row img { width:100%; height:auto; border-radius:12px; display:block } .row p { margin:6px 0 }
+@media (max-width:640px) { .row { grid-template-columns:1fr } }
+.new { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:13px 16px }
+.faq details { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:2px 16px; margin:9px 0 }
+summary { cursor:pointer; font-weight:600; padding:11px 0; list-style:none } summary::-webkit-details-marker { display:none }
+summary::before { content:"▸"; color:var(--c1); margin-right:9px; display:inline-block; transition:transform .2s } details[open] > summary::before { transform:rotate(90deg) }
+.faq p { margin:0 0 14px; color:#c9c9d8 }
+code { background:var(--code); border:1px solid var(--line); padding:2px 6px; border-radius:6px; font-size:.85em; word-break:break-all }
+button.copy { border:0; background:none; color:var(--c1); cursor:pointer; font:inherit; font-size:.85rem; padding:0 0 0 8px }
+.hooks td:first-child { width:52% } @media (max-width:560px) { .hooks td { display:block; border:0; padding:2px 12px; width:auto !important } .hooks tr { display:block; border-top:1px solid var(--line); padding:8px 0 } }
+.get { display:inline-block; margin-left:6px; padding:2px 11px; border-radius:9px; font-weight:700; font-size:.86rem; text-decoration:none; color:#fff !important; background:linear-gradient(135deg, #d6143f, #7a5cf0) }
+.feat h3 a { text-decoration:none } .feat h3 a::after { content:""; position:absolute; inset:0; z-index:2 }
+
+footer { color:var(--dim); font-size:.85rem; padding:40px 0 56px; border-top:1px solid var(--line); margin-top:56px }
+footer p { margin:6px 0 }
+footer .cols { display:grid; grid-template-columns:2fr 1.3fr 1fr; gap:22px 34px; margin-bottom:22px } footer .cols b { color:var(--fg); display:block; margin-bottom:6px; font-size:.95rem }
+footer .cols a { display:inline-block; padding:4px 14px 4px 0 } footer .cols div:nth-child(n+2) a { display:block }
+@media (max-width:720px) { footer .cols { grid-template-columns:1fr } }
+@media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important } html { scroll-behavior:auto } }</style></head><body>
+<nav><div class="wrap"><a class="brand" href="/pt/"><img src="/img/mimic-face.svg" alt="" width="32" height="32">VankhaMods</a>
+<div class="links"><a href="/#games">Jogos</a><a href="/how-to-make-tiktok-gifts-control-your-game/" class="hide-sm">Como funciona</a><a href="/tiktok-live-overlays/">Overlays grátis</a></div></div></nav>
+<main>
+<header class="head"><div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div><div class="wrap narrow"><div class="crumbs"><a href="/">VankhaMods</a></div><h1>Jogos interativos para live no TikTok: os presentes <span class="grad">bagunçam a sua partida</span></h1>
+<p class="lead">Alguém do público manda um presente e algo acontece no seu jogo na hora: o seu kart leva um choque, o seu personagem fica congelado ou um meteoro cai na sua cidade. O nome da pessoa aparece na tela, então todo mundo sabe quem foi.</p>
+<div class="btns"><a class="btn" href="https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v3.3.0/VankhaMods-Launcher.exe">⬇ Baixar o launcher grátis<small>v3.3.0 · Windows 10 / 11</small></a><a class="btn ghost" href="https://www.patreon.com/vankha">Assinatura no Patreon<small>cartão · PayPal</small></a></div><p class="phone">Está no celular? Abra vankhamods.github.io/pt no seu PC com Windows.</p>
+</div></header>
+<div class="wrap narrow text">
+<h2>12 jogos de PC que o público pode controlar</h2>
+<p>Todos estes jogos já têm efeitos prontos, 278 no total. Clique em uma imagem para ver a lista de efeitos.</p>
+<div class="grid"><a class="tile spot" id="office" href="/daily-office-life-tiktok-live-game/"><img src="https://vankhamods.github.io/img/office-header.jpg" alt="Daily Office Life" width="460" height="215" loading="lazy"><span class="badge soon">Platinum</span><span class="badge fx">37 efeitos</span><div class="info"><b>Daily Office Life</b><small>Made for TikTok LIVE</small></div></a><a class="tile spot" id="dwno" href="/digimon-world-next-order-tiktok-gift-mod/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1530160/header.jpg" alt="Digimon World Next Order" width="460" height="215" loading="lazy"><span class="badge fx">17 efeitos</span><div class="info"><b>Digimon World Next Order</b><small>Monster-raising RPG</small></div></a><a class="tile spot" id="coral" href="/coral-island-tiktok-gift-mod/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1158160/header.jpg" alt="Coral Island" width="460" height="215" loading="lazy"><span class="badge fx">26 efeitos</span><div class="info"><b>Coral Island</b><small>Farming and life sim</small></div></a><a class="tile spot" id="ctr" href="/crash-team-racing-nitro-fueled-tiktok-gift-mod/"><img src="https://vankhamods.github.io/img/ctr-header.jpg" alt="Crash Team Racing Nitro-Fueled" width="460" height="215" loading="lazy"><span class="badge fx">23 efeitos</span><div class="info"><b>Crash Team Racing Nitro-Fueled (PC port)</b><small>Kart racing</small></div></a><a class="tile spot" id="bully" href="/bully-scholarship-edition-tiktok-gift-mod/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/12200/header.jpg" alt="Bully: Scholarship Edition" width="460" height="215" loading="lazy"><span class="badge fx">24 efeitos</span><div class="info"><b>Bully: Scholarship Edition</b><small>Open-world school action</small></div></a><a class="tile spot" id="cities" href="/cities-skylines-tiktok-gift-mod/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/255710/header.jpg" alt="Cities: Skylines" width="460" height="215" loading="lazy"><span class="badge fx">28 efeitos</span><div class="info"><b>Cities: Skylines</b><small>City builder</small></div></a><a class="tile spot" id="sisyphus" href="/the-game-of-sisyphus-tiktok-gift-mod/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2904890/header.jpg" alt="The Game of Sisyphus" width="460" height="215" loading="lazy"><span class="badge fx">28 efeitos</span><div class="info"><b>The Game of Sisyphus</b><small>Rage climbing</small></div></a><a class="tile spot" id="thief" href="/thief-simulator-tiktok-gift-mod/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/704850/header.jpg" alt="Thief Simulator" width="460" height="215" loading="lazy"><span class="badge fx">19 efeitos</span><div class="info"><b>Thief Simulator</b><small>Stealth</small></div></a><a class="tile spot" id="goi" href="/getting-over-it-with-bennett-foddy-tiktok-gift-mod/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/240720/header.jpg" alt="Getting Over It with Bennett Foddy" width="460" height="215" loading="lazy"><span class="badge fx">17 efeitos</span><div class="info"><b>Getting Over It with Bennett Foddy</b><small>Rage climbing</small></div></a><a class="tile spot" id="chained" href="/chained-together-tiktok-gift-mod/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2567870/header.jpg" alt="Chained Together" width="460" height="215" loading="lazy"><span class="badge fx">23 efeitos</span><div class="info"><b>Chained Together</b><small>Rage climbing</small></div></a><a class="tile spot" id="mslug3" href="/metal-slug-3-tiktok-gift-mod/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/250180/header.jpg" alt="Metal Slug 3" width="460" height="215" loading="lazy"><span class="badge fx">15 efeitos</span><div class="info"><b>Metal Slug 3</b><small>Run and gun arcade</small></div></a><a class="tile spot" id="adgac" href="/a-difficult-game-about-climbing-tiktok-gift-mod/"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2497920/header.jpg" alt="A Difficult Game About Climbing" width="460" height="215" loading="lazy"><span class="badge fx">21 efeitos</span><div class="info"><b>A Difficult Game About Climbing</b><small>Rage climbing</small></div></a></div>
+
+<h2>Como fazer uma live interativa com jogos no TikTok</h2>
+<ol class="steps">
+<li><b>Baixe o launcher</b> e abra. Se o Windows mostrar um aviso, clique em <b>More info</b> e depois em <b>Run anyway</b>.</li>
+<li><b>Escolha um jogo e clique em Install.</b> O launcher encontra o jogo no seu PC e instala o mod.</li>
+<li><b>Ligue presentes a efeitos.</b> Abra <b>Gifts &amp; triggers</b>, clique em <b>+ Add gift</b>, escolha por exemplo a rosa e depois o efeito.</li>
+<li><b>Teste sem estar ao vivo.</b> Clique em <b>Start</b> e depois em <b>Send test</b>. O efeito acontece no seu jogo.</li>
+<li><b>Comece a live e conecte.</b> Clique no botão do TikTok no topo, digite o seu nome de usuário e clique em <b>Connect</b>.</li>
+</ol>
+<figure><img src="/img/shots/vankhamods-launcher-gift-triggers.webp" alt="VankhaMods Launcher com a lista de presentes para Chained Together: rosa, coração, perfume, rosquinha, confete, galáxia, seguidores e curtidas" width="1265" height="905" loading="lazy"><figcaption>Cada presente, seguidor ou curtida tem o seu próprio efeito.</figcaption></figure>
+<p>O guia completo está em inglês: <a href="/how-to-make-tiktok-gifts-control-your-game/">How to make TikTok gifts control your game</a>.</p>
+
+<h2>Overlays grátis para live no TikTok</h2>
+<p>O launcher também traz overlays prontos para o TikTok LIVE Studio e o OBS: alertas de presentes, quadro de presentes, barras de meta para curtidas e presentes, lista de quem mais presenteia, cronômetro, pedidos de música e uma voz que lê o chat. Há tamanhos na vertical (1080 × 1920) e na horizontal (1920 × 1080). Você não precisa de assinatura para usar.</p>
+<figure><img src="/img/overlays/tiktok-live-overlays-on-stream.webp" alt="Jogo de PC com overlays de live do TikTok: quadro de presentes, meta de presentes, lista de quem mais presenteia, alerta e cronômetro" width="1280" height="720" loading="lazy"><figcaption>Exemplo de overlays no jogo Daily Office Life.</figcaption></figure>
+<p>Veja <a href="/tiktok-live-overlays/">todos os overlays e os tamanhos</a>.</p>
+
+<h2>O que você precisa</h2>
+<ul>
+<li>Um PC com Windows 10 ou 11</li>
+<li>Uma conta do TikTok que possa fazer live</li>
+<li>TikTok LIVE Studio ou OBS</li>
+<li>A sua própria cópia do jogo, por exemplo da Steam. <a href="/daily-office-life-tiktok-live-game/">Daily Office Life</a> é o nosso próprio jogo e não precisa de nenhum outro.</li>
+</ul>
+<h2>Perguntas</h2><div class="faq"><details><summary>É grátis?</summary><p>O launcher, todos os overlays e 5 gatilhos próprios são grátis (um presente toca um som ou aperta uma tecla). Todos os mods dos jogos precisam de uma assinatura VankhaMods no Patreon, e você precisa ter a sua própria cópia de cada jogo.</p></details><details><summary>Funciona no celular?</summary><p>Não. O launcher e os mods rodam em um PC com Windows 10 ou 11. A imagem do jogo vai para o TikTok pelo TikTok LIVE Studio ou pelo OBS.</p></details><details><summary>De quantos seguidores eu preciso?</summary><p>Quem decide é o TikTok, e isso muda de país para país. Veja a parte de LIVE no seu app do TikTok. O launcher não exige um mínimo.</p></details><details><summary>Preciso dar a minha senha do TikTok?</summary><p>Não. O launcher só precisa do seu nome de usuário, o @nome que todo mundo pode ver.</p></details><details><summary>Quem não tem moedas pode participar?</summary><p>Pode. Novos seguidores, curtidas, compartilhamentos e comandos no chat também ativam efeitos.</p></details><details><summary>E se chegarem muitos presentes ao mesmo tempo?</summary><p>Eles esperam em uma fila e acontecem um depois do outro, então nenhum se perde.</p></details><details><summary>Em que idioma está o launcher?</summary><p>O launcher e as páginas de cada jogo estão em um inglês simples.</p></details></div></div>
+</main>
+<footer><div class="wrap"><div class="cols"><div><b>Games</b><a href="/daily-office-life-tiktok-live-game/">Daily Office Life</a><a href="/digimon-world-next-order-tiktok-gift-mod/">Digimon World Next Order</a><a href="/coral-island-tiktok-gift-mod/">Coral Island</a><a href="/crash-team-racing-nitro-fueled-tiktok-gift-mod/">CTR Nitro-Fueled</a><a href="/bully-scholarship-edition-tiktok-gift-mod/">Bully Scholarship Edition</a><a href="/cities-skylines-tiktok-gift-mod/">Cities: Skylines</a><a href="/the-game-of-sisyphus-tiktok-gift-mod/">The Game of Sisyphus</a><a href="/thief-simulator-tiktok-gift-mod/">Thief Simulator</a><a href="/getting-over-it-with-bennett-foddy-tiktok-gift-mod/">Getting Over It</a><a href="/chained-together-tiktok-gift-mod/">Chained Together</a><a href="/metal-slug-3-tiktok-gift-mod/">Metal Slug 3</a><a href="/a-difficult-game-about-climbing-tiktok-gift-mod/">A Difficult Game About Climbing</a><a href="/the-elder-scrolls-v-skyrim-special-edition-tiktok-gift-mod/">Skyrim</a></div><div><b>Guides</b><a href="/games-to-play-on-tiktok-live/">12 games to play on TikTok LIVE with viewers</a><a href="/how-to-make-tiktok-gifts-control-your-game/">How to make TikTok gifts control your game</a><a href="/tiktok-live-overlays/">Free TikTok LIVE overlays</a></div><div><b>VankhaMods</b><a href="https://www.patreon.com/vankha">Patreon</a><a href="/" hreflang="en">English</a><a href="/es/" hreflang="es">Español</a><a href="/id/" hreflang="id">Bahasa Indonesia</a><a href="/pt/" hreflang="pt">Português</a></div></div><p>Mods for single-player games you own, for your own streams. Not affiliated with the game developers or TikTok.</p><p>The launcher and the mod files are not code-signed, so Windows may show a SmartScreen warning: click "More info", then "Run anyway".</p></div></footer>
+<script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("button.copy");if(!b||!navigator.clipboard)return;
+navigator.clipboard.writeText(b.dataset.u).then(function(){b.textContent="copied";setTimeout(function(){b.textContent="copy"},1200)})});
+document.addEventListener("pointermove",function(e){var c=e.target.closest&&e.target.closest(".spot");if(!c)return;var r=c.getBoundingClientRect();
+c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")});</script>
+</body></html>

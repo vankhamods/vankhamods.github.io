@@ -16,7 +16,7 @@
    "after_install": "Start the game once: the first start with BepInEx takes 1-3 minutes (black screen). That is normal.",
    "howto": [
     "Click Start in the launcher (it opens DWNOGift.exe and the game). It runs in the background (no window) and stops after you close the game.",
-    "Triggers tab: add TikTok gifts, follows, shares, likes or chat commands and pick the effect each one triggers. Then click the TikTok button at the top, type your username and Connect after you go LIVE. The launcher must stay open (it keeps running in the background while you are live).",
+    "Gifts & triggers tab: add TikTok gifts, follows, shares, likes or chat commands and pick the effect each one triggers. Then click the TikTok button at the top, type your username and Connect after you go LIVE. The launcher must stay open (it keeps running in the background while you are live).",
     "The first game start with BepInEx takes 1-3 minutes on a black screen. That is normal.",
     "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21301/<effect>?name={nickname}",
     "Or key presses (any stream tool): hotkeys live in BepInEx\\config\\DWNO_GiftMod.txt in the game folder.",
@@ -424,7 +424,7 @@
    "after_install": "",
    "howto": [
     "Click Start in the launcher (it opens CoralGift.exe and the game). It runs in the background (no window) and stops after you close the game.",
-    "Triggers tab: add TikTok gifts, follows, shares, likes or chat commands and pick the effect each one triggers. Then click the TikTok button at the top, type your username and Connect after you go LIVE. The launcher must stay open (it keeps running in the background while you are live).",
+    "Gifts & triggers tab: add TikTok gifts, follows, shares, likes or chat commands and pick the effect each one triggers. Then click the TikTok button at the top, type your username and Connect after you go LIVE. The launcher must stay open (it keeps running in the background while you are live).",
     "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21300/<effect>?name={nickname}",
     "Or key presses (any stream tool): hotkeys live in CoralGift.txt next to CoralGift.exe (created on the first start).",
     "Never put the same gift on a webhook AND a key press, or it fires twice.",
@@ -1130,7 +1130,7 @@
     "You also need the free CTR-NitroFueled-PC port (open source): https://github.com/GetLostIn/CTR-NitroFueled-PC (tested with v0.4). Get the game running well with the port's own launcher first.",
     "Change folder: pick the folder that holds CTR-NitroFueled-PC.exe, then Install.",
     "Click Start (opens CTRGift.exe and the port's launcher). It runs in the background (no window) and stops after you close the game.",
-    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then Connect your LIVE with the TikTok button. Test a few effects in a race before you go live.",
+    "Gifts & triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then Connect your LIVE with the TikTok button. Test a few effects in a race before you go live.",
     "Effects only run during a race. Gifts in menus or the pause menu wait up to 90 s for a race, one per second.",
     "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21302/<effect>?name={nickname}",
     "Key presses: CTRGift.ini next to CTRGift.exe (created on the first start). Keys only fire while the game window is focused. Never put one gift on a webhook AND a key press.",
@@ -1396,7 +1396,7 @@
    "howto": [
     "Install Derpy's Script Loader once (free, Nexus Mods): the Setup list has a Get it button. Copy derpy_script_loader.asi and the _derpy_script_loader folder into the Bully Scholarship Edition folder.",
     "Click Install, then Start (opens BullyGift.exe and the game). It runs in the background (no window) and stops after you close the game.",
-    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then Connect your LIVE with the TikTok button.",
+    "Gifts & triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then Connect your LIVE with the TikTok button.",
     "Effects run while you play (not in menus or cutscenes); the viewer's name shows as a banner.",
     "Using another stream tool? Its Webhook action works too: http://127.0.0.1:21304/<effect>?name={nickname}",
     "Bully says 'side-by-side configuration is incorrect'? Click Repair: the mod includes the missing Microsoft runtime.",
@@ -2073,7 +2073,7 @@
     "You need the Natural Disasters DLC for the disaster effects.",
     "Click Install, then start the game once and switch on \"VankhaMods Gift Mod\" in Content Manager > Mods.",
     "Click Start: it opens CitiesGift.exe and the game. Keep the CitiesGift window open while you stream.",
-    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Gifts & triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Load a city: the camera flies to each disaster and the viewer's name shows on screen.",
     "Disasters destroy buildings and your city autosaves: play a copy of your city if you want to keep the original."
    ],
@@ -2676,7 +2676,7 @@
    "after_install": "Click Start: it opens SisyphusGift.exe and the game. Effects run in single player.",
    "howto": [
     "Click Install (your save is backed up first), then Start: it opens SisyphusGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
-    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Gifts & triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Play single player: every effect shows the viewer's name on screen; timed effects count down on the left.",
     "The game autosaves, so where a sabotage leaves your rock is where it stays.",
     "Steam achievements keep working: gift effects can help you unlock some of them early."
@@ -3326,7 +3326,7 @@
    "after_install": "Click Start: it opens ThiefGift.exe and the game.",
    "howto": [
     "Click Install (your save is backed up first), then Start: it opens ThiefGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
-    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Gifts & triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Every effect shows the viewer's name on screen; timed effects count down on the left.",
     "Alarm, sneeze and blackout work on the house you are in or next to.",
     "Steam achievements keep working: gift effects can help you unlock some of them early."
@@ -3707,7 +3707,7 @@
    "after_install": "Click Start: it opens GOIGift.exe and the game.",
    "howto": [
     "Click Install, then Start: it opens GOIGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
-    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Gifts & triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Every effect shows the viewer's name on screen; timed effects count down on the left.",
     "The game saves your climb all the time: where a gift throws you is where your save continues.",
     "Steam achievements keep working: gift effects can help you unlock some of them early."
@@ -4116,7 +4116,7 @@
    "howto": [
     "Click Install, then Start: it opens ChainedGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
     "Play SOLO: the effects are made for solo play.",
-    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Gifts & triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Every effect shows the viewer's name in the game's chat box (bottom left).",
     "The game saves your climb: where a gift throws you is where your save continues.",
     "Steam leaderboard uploads are off while the mod is installed (no fake times); achievements keep working."
@@ -4645,7 +4645,7 @@
     "Click Install, then Start: it opens MetalSlugGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
     "Play a mission as player 1.",
     "Airstrike and grenade barrage press your grenade key for you (read from the game's key settings): keep the game window in front.",
-    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Gifts & triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Gifts that arrive while you are dead or respawning wait up to 60 seconds.",
     "The score is never changed by the mod."
    ],
@@ -5011,7 +5011,7 @@
    "after_install": "Click Start: it opens ADGACGift.exe and the game.",
    "howto": [
     "Click Install, then Start: it opens ADGACGift.exe and the game. It runs in the background (no window) and stops after you close the game.",
-    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Gifts & triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Every effect shows the viewer's name on screen; timed effects count down on the left.",
     "The game saves your climb every 20 seconds: where a gift throws you is where your save continues.",
     "Fall and Rescue use spots you held on to this session; right after the game starts Fall drops you for real.",
@@ -5449,13 +5449,13 @@
   "lynk": ""
  },
  "launcher": {
-  "version": "3.2.0",
-  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v3.2.0/VankhaMods-Launcher.exe",
+  "version": "3.3.0",
+  "url": "https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v3.3.0/VankhaMods-Launcher.exe",
   "updated": "2026-12-25",
-  "sha256": "6ef3a942e7c1e5148d5b2f4d2f4487d7f9fc933ddd4ebc4f4a414bb9e97f9701",
-  "size": 24234181,
+  "sha256": "df9250816a52db6f0eaf37be83642e540d6e5d944414fdd86e13a586a950265a",
+  "size": 24238896,
   "min_version": "2.3.3",
-  "mirror": "https://vankhamods-dl.vankhamods.workers.dev/VankhaMods-Launcher-3.2.0.exe"
+  "mirror": "https://vankhamods-dl.vankhamods.workers.dev/VankhaMods-Launcher-3.3.0.exe"
  },
  "apps": [
   {
@@ -5511,7 +5511,7 @@
     "Get SKSE64 once (free, Nexus Mods): the Setup list has a Get it button.",
     "Click Install, then Start (opens SkyrimGift.exe and Skyrim through SKSE). It runs in the background (no window) and stops after you close the game.",
     "The launcher switches VankhaGift.esp on in your load order by itself.",
-    "Triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
+    "Gifts & triggers tab: link TikTok gifts, follows, shares, likes or chat commands to effects, then connect your LIVE.",
     "Effects run while you play; the viewer's name shows in the corner and on spawned enemies.",
     "Gold, items and skill levels stay in your save if you save the game."
    ],
