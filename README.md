@@ -3,7 +3,7 @@
 Your TikTok viewers control your PC game: gifts, follows, shares, likes and chat commands trigger effects while you play, with the name of the viewer on screen.
 
 **Website:** https://vankhamods.github.io/  
-**Free launcher for Windows 10 / 11:** [download v3.3.1](https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v3.3.1/VankhaMods-Launcher.exe)
+**Free launcher for Windows 10 / 11:** [download v3.3.2](https://github.com/vankhamods/vankhamods.github.io/releases/download/launcher-v3.3.2/VankhaMods-Launcher.exe)
 
 ## Games
 
